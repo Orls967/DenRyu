@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Neutral CAD Clay Design Review",
+  "shader": "shaders/w5/denryu-depth-fog-valley.glsl",
+  "uniforms": {
+    "modelDir": "models/cad-clay/",
+    "uIntensity": 0.6
+  }
+}

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 662" width="840" height="662" role="img" aria-label="ISO 128 Print CAD Blueprint - Switchyard">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="662" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="634" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="622" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#9A3412" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">SWITCHYARD — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: ELECTRICAL TRANSMISSION  |  AKA: High-Voltage Substation, Outdoor Switchyard </text>
+  <text x="808" y="39" text-anchor="end" fill="#9A3412" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-031</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-switchyard</text>
+
+  
+  <rect x="32" y="76" width="466" height="384" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+        <line x1="66" y1="184" x2="456" y2="184" stroke="#0F1E2E" stroke-width="2.2" />
+        <line x1="66" y1="240" x2="456" y2="240" stroke="#124E89" stroke-width="2.2" />
+        <line x1="66" y1="312" x2="456" y2="312" stroke="#B45309" stroke-width="2.2" />
+        <rect x="164" y="138" width="198" height="204" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F1E2E" stroke-width="2" />
+        <circle cx="222" cy="240" r="24" fill="none" stroke="#124E89" stroke-width="2.2" />
+        <circle cx="304" cy="240" r="24" fill="none" stroke="#B45309" stroke-width="2.2" />
+        <line x1="246" y1="240" x2="280" y2="240" stroke="#0F1E2E" stroke-width="2.5" />
+        <text x="106" y="160" fill="#0F1E2E" font-family="monospace" font-size="9">PHASE A (L1)</text>
+        <text x="106" y="232" fill="#124E89" font-family="monospace" font-size="9">PHASE B (L2)</text>
+        <text x="106" y="288" fill="#B45309" font-family="monospace" font-size="9">PHASE C (L3)</text>
+        <text x="263" y="374" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">IEC 60617 3-PHASE HIGH-VOLTAGE SECTION · 50 Hz</text>
+        
+
+  
+  <rect x="506" y="76" width="308" height="384" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#9A3412" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_Switchyard · R=9.0m</text>
+  
+            <rect x="514" y="128" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Nominal system voltage</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Nominal system voltage (132 kV / 220 kV</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">class, plant-dependent)</text>
+  <rect x="514" y="198" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="214" fill="#4A6075" font-family="monospace" font-size="8.8">phase-to-phase air clearance</text>
+            <text x="524" y="232" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">phase-to-phase air clearance</text>
+            
+            <rect x="514" y="252" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="268" fill="#4A6075" font-family="monospace" font-size="8.8">ground-grid resistance</text>
+            <text x="524" y="286" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">ground-grid resistance (&lt; 1 Ω typical</text>
+  <text x="524" y="300.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">target)</text>
+  <rect x="514" y="322" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="338" fill="#4A6075" font-family="monospace" font-size="8.8">BIL rating</text>
+            <text x="524" y="356" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">BIL rating (550–950 kV class).</text>
+            
+  <text x="518" y="388" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="404" fill="#0F1E2E" font-family="sans-serif" font-size="10">Safely switch, meter, protect, and route high-voltage power</text>
+  <text x="524" y="418" fill="#0F1E2E" font-family="sans-serif" font-size="10">from the step-up transformer onto outgoing regional</text>
+  <text x="524" y="432" fill="#0F1E2E" font-family="sans-serif" font-size="10">transmission lines while providing lightning surge arrest</text>
+  <text x="524" y="446" fill="#0F1E2E" font-family="sans-serif" font-size="10">and visible maintenance isolation.</text>
+  <rect x="20" y="474" width="800" height="168" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="553" x2="820" y2="553" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="604" x2="820" y2="604" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="474" x2="480" y2="642" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="474" x2="650" y2="642" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="490" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="505" fill="#0F1E2E" font-family="sans-serif" font-size="10">Crushed stone grounding grid surface (controls step-and-touch fault potentials), galvanized</text>
+  <text x="32" y="519.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">steel lattice portal gantries and equipment support stands, HV circuit breakers, motorized</text>
+  <text x="32" y="533.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">air-break disconnect switches, surge arresters, CTs, CVTs, aluminum tubular busbars, and</text>
+  <text x="32" y="547.6" fill="#0F1E2E" font-family="sans-serif" font-size="10">protective ground mat.</text>
+  <text x="32" y="569" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="584" fill="#0F1E2E" font-family="sans-serif" font-size="10">Fenced gravel-surfaced outdoor high-voltage yard adjacent to the transformer bay and</text>
+  <text x="32" y="598.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">take-off transmission gantry.</text>
+  <text x="32" y="620" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="634" fill="#124E89" font-family="monospace" font-size="9.5">deliveredElectricalPowerW  |  stage-08-power-transmission</text>
+
+  <text x="492" y="490" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="505" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="569" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="584" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="620" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="634" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="490" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="505" fill="#9A3412" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-031</text>
+  <text x="662" y="569" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="584" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [0.0, 0.0, 0.0]</text>
+  <text x="662" y="620" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="634" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 31/36</text>
+</svg>

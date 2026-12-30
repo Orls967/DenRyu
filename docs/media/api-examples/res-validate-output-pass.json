@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "tolerance": 1e-05,
+  "maxRelativeError": 0.0,
+  "metrics": [
+    {
+      "metric": "hydraulicPowerW",
+      "clientValue": 50013915.0,
+      "referenceValue": 50013915.0,
+      "relativeError": 0.0,
+      "passed": true
+    },
+    {
+      "metric": "turbineMechanicalPowerW",
+      "clientValue": 45927671.41843223,
+      "referenceValue": 45927671.41843223,
+      "relativeError": 0.0,
+      "passed": true
+    },
+    {
+      "metric": "electricalGeneratedPowerW",
+      "clientValue": 44551816.33113002,
+      "referenceValue": 44551816.33113002,
+      "relativeError": 0.0,
+      "passed": true
+    },
+    {
+      "metric": "overallEfficiency",
+      "clientValue": 0.8907884202052573,
+      "referenceValue": 0.8907884202052573,
+      "relativeError": 0.0,
+      "passed": true
+    }
+  ],
+  "isSyntheticEducationalModel": true
+}

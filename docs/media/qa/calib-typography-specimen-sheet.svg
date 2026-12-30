@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460">
+  <rect width="840" height="460" rx="8" fill="#0B1016" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="28" y="42" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">DENRYU TYPOGRAPHY &amp; TABULAR-NUMS AUDIT SPECIMEN SHEET</text>
+  <line x1="28" y1="54" x2="812" y2="54" stroke="#2B3B4A"/>
+  <text x="28" y="102" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="34" font-weight="700">Space Grotesk Display — DENRYU Unit-01</text>
+  <text x="28" y="146" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="18">Inter Engineering Body — 36 Canonical Hydroelectric Components &amp; 9-Stage Journey</text>
+  <rect x="28" y="176" width="784" height="148" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+  <text x="46" y="206" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">JETBRAINS MONO TABULAR-NUMS ALIGNMENT CHECK (ZERO HORIZONTAL JITTER)</text>
+  <text x="46" y="242" fill="#2589D8" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700">H = 085.0 m   |   Q = 60.00 m³/s   |   P_h = 50.01 MW</text>
+  <text x="46" y="274" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700">T = 1.754 MN·m |   n = 250.0 rpm    |   P_m = 45.93 MW</text>
+  <text x="46" y="306" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700">f = 50.00 Hz  |   η = 89.08 %      |   P_e = 44.55 MW</text>
+  <rect x="28" y="344" width="784" height="86" rx="8" fill="#0E151E" stroke="#36C5D9" stroke-opacity="0.5"/>
+  <text x="46" y="374" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">KATEX SELF-HOSTED MATH FONT CHECK (/fonts/katex/*.woff2)</text>
+  <text x="46" y="408" fill="#F1F5F9" font-family="Georgia, serif" font-style="italic" font-size="22">P_e = min(P_e,max, ρ · g · Q_actual · H · η_t · η_g)     |     n_s = 120 f / N_p</text>
+</svg>

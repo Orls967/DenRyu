@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 606" width="840" height="606" role="img" aria-label="ISO 128 Print CAD Blueprint - Trash Rack">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="606" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="578" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="566" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#124E89" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">TRASH RACK — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: RESERVOIR &amp; DAM  |  AKA: Intake Screen, Debris Bar Screen</text>
+  <text x="808" y="39" text-anchor="end" fill="#124E89" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-004</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-trash-rack</text>
+
+  
+  <rect x="32" y="76" width="466" height="369" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+        <rect x="64" y="130" width="110" height="209" fill="#DBEAFE" fill-opacity="0.55" stroke="#124E89" stroke-width="1.4" />
+        <path d="M 174 130 L 210 130 L 210 176 Q 228 190 264 194 L 444 194 L 444 252 L 264 252 Q 228 256 210 270 L 210 318 L 174 318 Z" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="1.8" />
+        <rect x="176" y="207" width="18" height="94" fill="#FFFFFF" stroke="#124E89" stroke-width="2" />
+        <line x1="178" y1="213" x2="192" y2="213" stroke="#0F1E2E" stroke-width="1.2" /><line x1="178" y1="223" x2="192" y2="223" stroke="#0F1E2E" stroke-width="1.2" /><line x1="178" y1="233" x2="192" y2="233" stroke="#0F1E2E" stroke-width="1.2" /><line x1="178" y1="243" x2="192" y2="243" stroke="#0F1E2E" stroke-width="1.2" /><line x1="178" y1="253" x2="192" y2="253" stroke="#0F1E2E" stroke-width="1.2" /><line x1="178" y1="263" x2="192" y2="263" stroke="#0F1E2E" stroke-width="1.2" /><line x1="178" y1="273" x2="192" y2="273" stroke="#0F1E2E" stroke-width="1.2" /><line x1="178" y1="283" x2="192" y2="283" stroke="#0F1E2E" stroke-width="1.2" /><line x1="178" y1="293" x2="192" y2="293" stroke="#0F1E2E" stroke-width="1.2" />
+        <rect x="276" y="213" width="16" height="82" fill="#E4EFF8" stroke="#B45309" stroke-width="2" />
+        <line x1="284" y1="98" x2="284" y2="213" stroke="#0F1E2E" stroke-width="2.2" />
+        <rect x="264" y="80" width="40" height="20" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.8" />
+        <path d="M 110 223 L 418 223" fill="none" stroke="#124E89" stroke-width="2.2" marker-end="url(#arrDim)" transform="translate(0 31)" />
+        <text x="184" y="369" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="9.5">TRASH RACK</text>
+        <text x="284" y="72" text-anchor="middle" fill="#B45309" font-family="monospace" font-size="9.5">HOIST &amp; GATE</text>
+        <text x="366" y="215" text-anchor="middle" fill="#0F1E2E" font-family="monospace" font-size="9.5">BELLMOUTH → HEADRACE</text>
+        
+
+  
+  <rect x="506" y="76" width="308" height="369" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#124E89" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_TrashRack · R=3.5m</text>
+  
+            <rect x="514" y="128" width="292" height="77" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Clear bar spacing</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Clear bar spacing (plant-dependent,</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">typically 50–150 mm for medium-head Francis</text>
+  <text x="524" y="191" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">units)</text>
+  <rect x="514" y="213" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="229" fill="#4A6075" font-family="monospace" font-size="8.8">clean head loss</text>
+            <text x="524" y="247" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">clean head loss (&lt; 0.1–0.3 m)</text>
+            
+            <rect x="514" y="267" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="283" fill="#4A6075" font-family="monospace" font-size="8.8">allowable differential clogging limit</text>
+  <text x="524" y="301" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">allowable differential clogging limit </text>
+            
+  <text x="518" y="387" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="403" fill="#0F1E2E" font-family="sans-serif" font-size="10">Intercept logs, ice, rocks, aquatic vegetation, and solid</text>
+  <text x="524" y="417" fill="#0F1E2E" font-family="sans-serif" font-size="10">debris before water enters the hydraulic conveyance and</text>
+  <text x="524" y="431" fill="#0F1E2E" font-family="sans-serif" font-size="10">Francis runner passages.</text>
+  <rect x="20" y="459" width="800" height="127" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="510" x2="820" y2="510" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="548" x2="820" y2="548" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="459" x2="480" y2="586" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="459" x2="650" y2="586" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="475" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="490" fill="#0F1E2E" font-family="sans-serif" font-size="10">Galvanized or stainless structural steel flat/teardrop bars welded to horizontal support frames</text>
+  <text x="32" y="504.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">seated in concrete intake guides, often paired with mechanical trash-rack rakes.</text>
+  <text x="32" y="526" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="541" fill="#0F1E2E" font-family="sans-serif" font-size="10">Outer upstream entrance plane of comp-water-intake.</text>
+  <text x="32" y="564" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="578" fill="#124E89" font-family="monospace" font-size="9.5">actualFlowRateM3s, netHeadM  |  stage-02-water-intake</text>
+
+  <text x="492" y="475" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="490" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="526" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="541" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="564" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="578" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="475" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="490" fill="#124E89" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-004</text>
+  <text x="662" y="526" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="541" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [-4.0, 0.0, 0.0]</text>
+  <text x="662" y="564" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="578" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 04/36</text>
+</svg>

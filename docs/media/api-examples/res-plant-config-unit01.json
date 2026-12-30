@@ -1,0 +1,20 @@
+{
+  "plantId": "denryu-hydro-unit-01",
+  "waterDensityKgM3": 1000.0,
+  "gravityMS2": 9.80665,
+  "ratedNetHeadM": 85.0,
+  "minOperatingHeadM": 25.0,
+  "maxOperatingHeadM": 115.0,
+  "maxInputHeadM": 130.0,
+  "ratedGateCapacityFlowM3s": 72.0,
+  "ratedBepFlowM3s": 58.0,
+  "minStableFlowM3s": 12.0,
+  "maxInputFlowM3s": 80.0,
+  "ratedTurbineMechPowerW": 50000000.0,
+  "maxTurbineMechPowerW": 58000000.0,
+  "maxGeneratorElecPowerW": 55000000.0,
+  "gridFrequencyHz": 50,
+  "poleCount": 24,
+  "minTorqueAngularSpeedRadS": 0.5,
+  "startupRampDurationS": 30.0
+}

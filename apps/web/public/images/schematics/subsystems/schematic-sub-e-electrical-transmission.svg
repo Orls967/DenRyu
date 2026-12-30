@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#0B1016"/>
+  <rect x="8" y="8" width="784" height="464" rx="8" fill="#0E151E" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="24" y="34" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">SUBSYSTEM E · ELECTRICAL &amp; HV TRANSMISSION</text>
+  <text x="776" y="34" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">INTERACTIVE 2D SUBSYSTEM CUTAWAY · DENRYU UNIT-01</text>
+  <line x1="20" y1="44" x2="780" y2="44" stroke="#2B3B4A" stroke-width="1"/>
+  <g id="comp-generator-terminal" data-component-id="comp-generator-terminal">
+    <path d="M 30 215 L 115 215 L 115 285 L 30 285 Z" fill="#F5B942" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="72" y="200" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">11 kV Terminals</text>
+  </g>
+  <g id="comp-busbar" data-component-id="comp-busbar">
+    <path d="M 115 236 L 235 236 L 235 264 L 115 264 Z" fill="#9AA8B5" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="175" y="215" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Isolated-Phase Busbar</text>
+  </g>
+  <g id="comp-circuit-breaker" data-component-id="comp-circuit-breaker">
+    <path d="M 235 205 L 325 205 L 325 295 L 235 295 Z" fill="#EF4444" fill-opacity="0.72" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="280" y="188" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Sync Breaker</text>
+  </g>
+  <g id="comp-step-up-transformer" data-component-id="comp-step-up-transformer">
+    <path d="M 355 155 L 495 155 L 495 320 L 355 320 Z" fill="#3A4654" fill-opacity="0.9" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="425" y="138" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">GSU Transformer 11/132 kV</text>
+  </g>
+  <g id="comp-switchyard" data-component-id="comp-switchyard">
+    <path d="M 520 145 L 625 145 L 625 320 L 520 320 Z" fill="#7D8A97" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="572" y="128" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">132 kV Switchyard</text>
+  </g>
+  <g id="comp-transmission-line" data-component-id="comp-transmission-line">
+    <path d="M 635 85 L 725 85 L 725 320 L 635 320 Z" fill="#F5B942" fill-opacity="0.7" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="680" y="72" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Overhead ACSR HV Line</text>
+  </g>
+  <g id="comp-electrical-grid" data-component-id="comp-electrical-grid">
+    <path d="M 735 160 L 785 160 L 785 320 L 735 320 Z" fill="#32C786" fill-opacity="0.82" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="755" y="355" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Regional Grid</text>
+  </g>
+</svg>

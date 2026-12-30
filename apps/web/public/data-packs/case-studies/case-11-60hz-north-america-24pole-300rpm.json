@@ -1,0 +1,15 @@
+{
+  "id": "case-11-60hz-north-america-24pole-300rpm",
+  "name": "60 Hz Grid Variant (24-Pole -> 300 rpm)",
+  "turbineType": "francis",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 85.0,
+    "ratedFlowRateM3s": 60.0,
+    "ratedElectricalMW": 44.55,
+    "gridFrequencyHz": 60,
+    "poleCount": 24,
+    "synchronousSpeedRpm": 300.0
+  },
+  "comparisonNotes": "Direct comparison showing how 60 Hz lifts 24-pole sync speed to 300 rpm."
+}

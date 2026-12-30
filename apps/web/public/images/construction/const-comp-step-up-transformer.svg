@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 433" width="760" height="433" role="img" aria-label="Construction &amp; Materials - Step-Up Transformer">
+  <rect width="760" height="433" fill="#0B1016" />
+  <rect x="6" y="6" width="748" height="421" rx="10" fill="#141D26" stroke="#2B3C4E" stroke-width="1.5" />
+  <rect x="6" y="6" width="748" height="54" rx="10" fill="#1D2A37" />
+  <rect x="6" y="6" width="8" height="54" rx="4" fill="#FB923C" />
+  <text x="26" y="30" fill="#EEF4F8" font-family="sans-serif" font-size="15" font-weight="700">STEP-UP TRANSFORMER — CONSTRUCTION &amp; MATERIALS</text>
+  <text x="26" y="48" fill="#9FB1C2" font-family="monospace" font-size="9.5">TAB: CONSTRUCTION  ·  NODE: Node_Comp_StepUpTransformer  ·  W4-CNS-030</text>
+
+  <text x="30" y="88" fill="#FB923C" font-family="monospace" font-size="10.5" font-weight="700">STRUCTURAL / MATERIAL LAYERS</text>
+  
+            <rect x="30" y="104" width="320" height="44" rx="5" fill="#1D2A37" stroke="#FB923C" stroke-width="1.5" />
+            <rect x="30" y="104" width="28" height="44" rx="4" fill="#FB923C" fill-opacity="0.25" />
+            <text x="44" y="130" text-anchor="middle" fill="#FB923C" font-family="monospace" font-size="11" font-weight="700">L1</text>
+            <text x="68" y="130" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">Three-limb grain-oriented electrical steel core</text>
+  <rect x="30" y="158" width="320" height="56" rx="5" fill="#1D2A37" stroke="#36C5D9" stroke-width="1.5" />
+            <rect x="30" y="158" width="28" height="56" rx="4" fill="#36C5D9" fill-opacity="0.25" />
+            <text x="44" y="184" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="11" font-weight="700">L2</text>
+            <text x="68" y="184" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">concentric copper primary (Delta) and secondary</text>
+  <text x="68" y="200.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">(Wye-grounded) windings</text>
+  <rect x="30" y="224" width="320" height="73" rx="5" fill="#1D2A37" stroke="#F5B942" stroke-width="1.5" />
+            <rect x="30" y="224" width="28" height="73" rx="4" fill="#F5B942" fill-opacity="0.25" />
+            <text x="44" y="250" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">L3</text>
+            <text x="68" y="250" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">thermally upgraded Kraft paper insulation</text>
+  <text x="68" y="266.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">immersed in insulating mineral or ester</text>
+  <text x="68" y="282.6" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">transformer oil inside a heavy welded steel tank</text>
+  <rect x="30" y="307" width="320" height="56" rx="5" fill="#1D2A37" stroke="#32C786" stroke-width="1.5" />
+            <rect x="30" y="307" width="28" height="56" rx="4" fill="#32C786" fill-opacity="0.25" />
+            <text x="44" y="333" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">L4</text>
+            <text x="68" y="333" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">external radiator fin banks with cooling fans</text>
+  <text x="68" y="349.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">(ONAN/ONAF)</text>
+  <rect x="370" y="96" width="364" height="215" rx="8" fill="#101A23" stroke="#2B3C4E" />
+  <text x="386" y="116" fill="#F5B942" font-family="monospace" font-size="10" font-weight="700">ENGINEERING FABRICATION SPECIFICATION</text>
+  <text x="386" y="134" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">Three-limb grain-oriented electrical steel core, concentric</text>
+  <text x="386" y="154" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">copper primary (Delta) and secondary (Wye-grounded)</text>
+  <text x="386" y="174" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">windings, thermally upgraded Kraft paper insulation immersed</text>
+  <text x="386" y="194" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">in insulating mineral or ester transformer oil inside a heavy</text>
+  <text x="386" y="214" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">welded steel tank, external radiator fin banks with cooling fans</text>
+  <text x="386" y="234" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">(ONAN/ONAF), conservator expansion tank with Buchholz</text>
+  <text x="386" y="254" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">gas relay, HV porcelain/composite condenser bushings, and</text>
+  <text x="386" y="274" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">fire-containment oil pit.</text>
+  <rect x="370" y="323" width="364" height="84" rx="8" fill="#1D2A37" stroke="#FB923C" stroke-width="1.2" />
+  <text x="386" y="357" fill="#EEF4F8" font-family="monospace" font-size="10">BOUNDING RADIUS : 4.5 m</text>
+  <text x="386" y="377" fill="#36C5D9" font-family="monospace" font-size="10">CUTAWAY SHELL   : TRANSPARENCY SUPPORTED</text>
+  <text x="386" y="397" fill="#9FB1C2" font-family="monospace" font-size="10">EXPLODE VECTOR  : [0.0, 0.0, 0.0]</text>
+</svg>

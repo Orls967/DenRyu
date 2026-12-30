@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220" role="img" aria-label="Material Spec ACSR (Al / STEEL CORE)">
+  <rect width="420" height="220" rx="10" fill="#141D26" stroke="#FB923C" stroke-width="1.8"/>
+  <rect width="10" height="220" rx="5" fill="#FB923C"/>
+  <rect x="24" y="18" width="152" height="22" rx="4" fill="#FB923C" fill-opacity="0.18" stroke="#FB923C"/>
+  <text x="100" y="33" text-anchor="middle" fill="#FB923C" font-family="monospace" font-size="9.5" font-weight="700">OVERHEAD TRANSMISSION</text>
+  <text x="24" y="72" fill="#EEF4F8" font-family="sans-serif" font-size="16" font-weight="700">ACSR (Al / STEEL CORE)</text>
+  <rect x="24" y="92" width="376" height="44" rx="6" fill="#0F1822" stroke="#2B3C4E"/>
+  <text x="38" y="119" fill="#FB923C" font-family="monospace" font-size="12" font-weight="700">High Sag-Tension Ratio · 132 kV</text>
+  <text x="24" y="164" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU APPLICATION:</text>
+  <text x="24" y="186" fill="#EEF4F8" font-family="sans-serif" font-size="12.5">Transmission Line Spans to Grid</text>
+</svg>

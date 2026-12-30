@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "turbineType": "reversible_francis",
+  "ratedNetHeadM": 310.0,
+  "ratedFlowRateM3s": 110.0,
+  "ratedMechanicalPowerW": 300000000,
+  "gridFrequencyHz": 50,
+  "poleCount": 16,
+  "synchronousSpeedRpm": 375.0
+}

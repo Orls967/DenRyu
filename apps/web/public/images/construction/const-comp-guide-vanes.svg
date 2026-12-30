@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 486" width="760" height="486" role="img" aria-label="Construction &amp; Materials - Guide Vanes / Wicket Gates">
+  <rect width="760" height="486" fill="#0B1016" />
+  <rect x="6" y="6" width="748" height="474" rx="10" fill="#141D26" stroke="#2B3C4E" stroke-width="1.5" />
+  <rect x="6" y="6" width="748" height="54" rx="10" fill="#1D2A37" />
+  <rect x="6" y="6" width="8" height="54" rx="4" fill="#36C5D9" />
+  <text x="26" y="30" fill="#EEF4F8" font-family="sans-serif" font-size="15" font-weight="700">GUIDE VANES / WICKET GATES — CONSTRUCTION &amp; MATERIALS</text>
+  <text x="26" y="48" fill="#9FB1C2" font-family="monospace" font-size="9.5">TAB: CONSTRUCTION  ·  NODE: Node_Comp_GuideVanes  ·  W4-CNS-014</text>
+
+  <text x="30" y="88" fill="#36C5D9" font-family="monospace" font-size="10.5" font-weight="700">STRUCTURAL / MATERIAL LAYERS</text>
+  
+            <rect x="30" y="104" width="320" height="105" rx="5" fill="#1D2A37" stroke="#36C5D9" stroke-width="1.5" />
+            <rect x="30" y="104" width="28" height="105" rx="4" fill="#36C5D9" fill-opacity="0.25" />
+            <text x="44" y="130" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="11" font-weight="700">L1</text>
+            <text x="68" y="130" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">Precision-machined cast martensitic stainless</text>
+  <text x="68" y="146.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">steel (e.g., CA6NM / 13Cr-4Ni) hydrofoil blades</text>
+  <text x="68" y="162.6" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">with upper and lower integral trunnion stems</text>
+  <text x="68" y="178.9" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">rotating in bronze/self-lubricating bushings inside</text>
+  <text x="68" y="195.2" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">the head cover and bottom ring</text>
+  <rect x="30" y="219" width="320" height="89" rx="5" fill="#1D2A37" stroke="#36C5D9" stroke-width="1.5" />
+            <rect x="30" y="219" width="28" height="89" rx="4" fill="#36C5D9" fill-opacity="0.25" />
+            <text x="44" y="245" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="11" font-weight="700">L2</text>
+            <text x="68" y="245" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">CA6NM / 13Cr-4Ni) hydrofoil blades with upper</text>
+  <text x="68" y="261.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">and lower integral trunnion stems rotating in</text>
+  <text x="68" y="277.6" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">bronze/self-lubricating bushings inside the head</text>
+  <text x="68" y="293.9" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">cover and bottom ring</text>
+  <rect x="30" y="318" width="320" height="44" rx="5" fill="#1D2A37" stroke="#F5B942" stroke-width="1.5" />
+            <rect x="30" y="318" width="28" height="44" rx="4" fill="#F5B942" fill-opacity="0.25" />
+            <text x="44" y="344" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">L3</text>
+            <text x="68" y="344" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">linked via levers</text>
+            
+            <rect x="30" y="372" width="320" height="44" rx="5" fill="#1D2A37" stroke="#32C786" stroke-width="1.5" />
+            <rect x="30" y="372" width="28" height="44" rx="4" fill="#32C786" fill-opacity="0.25" />
+            <text x="44" y="398" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">L4</text>
+            <text x="68" y="398" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">breaking links/shear pins</text>
+            
+
+  <rect x="370" y="96" width="364" height="280" rx="8" fill="#101A23" stroke="#2B3C4E" />
+  <text x="386" y="116" fill="#F5B942" font-family="monospace" font-size="10" font-weight="700">ENGINEERING FABRICATION SPECIFICATION</text>
+  <text x="386" y="134" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">Precision-machined cast martensitic stainless steel (e.g.,</text>
+  <text x="386" y="154" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">CA6NM / 13Cr-4Ni) hydrofoil blades with upper and lower</text>
+  <text x="386" y="174" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">integral trunnion stems rotating in bronze/self-lubricating</text>
+  <text x="386" y="194" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">bushings inside the head cover and bottom ring; linked via</text>
+  <text x="386" y="214" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">levers, breaking links/shear pins, and twin hydraulic</text>
+  <text x="386" y="234" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">servomotors acting on the regulating ring.</text>
+  <rect x="370" y="388" width="364" height="72" rx="8" fill="#1D2A37" stroke="#36C5D9" stroke-width="1.2" />
+  <text x="386" y="410" fill="#EEF4F8" font-family="monospace" font-size="10">BOUNDING RADIUS : 2.3 m</text>
+  <text x="386" y="430" fill="#36C5D9" font-family="monospace" font-size="10">CUTAWAY SHELL   : SOLID STRUCTURAL BODY</text>
+  <text x="386" y="450" fill="#9FB1C2" font-family="monospace" font-size="10">EXPLODE VECTOR  : [0.0, 1.5, 0.0]</text>
+</svg>

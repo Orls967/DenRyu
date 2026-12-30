@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 272" width="512" height="272" role="img" aria-label="CAVITATION (THOMA σ) &amp; PART-LOAD VORTEX ROPE">
+  <defs>
+    <pattern id="g24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1B2836" stroke-width="0.7"/>
+    </pattern>
+    <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#36C5D9"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2589D8"/></marker>
+    <marker id="ae" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#F5B942"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#EF4444"/></marker>
+  </defs>
+  <rect width="512" height="272" fill="#0B1016"/>
+  <rect width="512" height="272" fill="url(#g24)" opacity="0.6"/>
+  <rect x="6" y="6" width="500" height="260" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <text x="24" y="34" fill="#36C5D9" font-family="monospace" font-size="11.5" font-weight="700">CAVITATION (THOMA σ) &amp; PART-LOAD VORTEX ROPE</text>
+  <line x1="18" y1="44" x2="494" y2="44" stroke="#2B3B4A"/>
+  
+            <path d="M 100 68 L 210 68 L 236 226 L 74 226 Z" fill="#151E27" stroke="#9FB1C2" stroke-width="2"/>
+            <!-- Helical vortex rope -->
+            <path d="M 155 76 C 195 104 115 138 188 172 C 130 198 185 215 155 224" fill="none" stroke="#F59E0B" stroke-width="7" stroke-opacity="0.78"/>
+            <circle cx="116" cy="92" r="2" fill="#36C5D9" fill-opacity="0.8"/><circle cx="135" cy="115" r="3" fill="#36C5D9" fill-opacity="0.8"/><circle cx="154" cy="138" r="4" fill="#36C5D9" fill-opacity="0.8"/><circle cx="173" cy="161" r="2" fill="#36C5D9" fill-opacity="0.8"/><circle cx="192" cy="184" r="3" fill="#36C5D9" fill-opacity="0.8"/><circle cx="133" cy="97" r="4" fill="#36C5D9" fill-opacity="0.8"/><circle cx="152" cy="120" r="2" fill="#36C5D9" fill-opacity="0.8"/><circle cx="171" cy="143" r="3" fill="#36C5D9" fill-opacity="0.8"/><circle cx="190" cy="166" r="4" fill="#36C5D9" fill-opacity="0.8"/><circle cx="131" cy="189" r="2" fill="#36C5D9" fill-opacity="0.8"/><circle cx="150" cy="102" r="3" fill="#36C5D9" fill-opacity="0.8"/><circle cx="169" cy="125" r="4" fill="#36C5D9" fill-opacity="0.8"/><circle cx="188" cy="148" r="2" fill="#36C5D9" fill-opacity="0.8"/><circle cx="129" cy="171" r="3" fill="#36C5D9" fill-opacity="0.8"/>
+            <text x="268" y="96" fill="#F59E0B" font-family="monospace" font-size="11" font-weight="700">p_local &lt; p_vapor → Bubbles Implode</text>
+            <text x="268" y="122" fill="#EEF4F8" font-family="monospace" font-size="10">σ = (H_atm − H_v − H_s) / H</text>
+            <text x="268" y="152" fill="#9FB1C2" font-family="monospace" font-size="9.5">• Triggered below ~45–60% Q_BEP</text>
+            <text x="268" y="172" fill="#9FB1C2" font-family="monospace" font-size="9.5">• Causes pressure pulsations &amp; pitting</text>
+            <text x="268" y="192" fill="#36C5D9" font-family="monospace" font-size="9.5">• Mitigated by submergence &amp; air injection</text>
+        
+</svg>

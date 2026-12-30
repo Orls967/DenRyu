@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Step-Up Transformer & I²R Line Loss Comparator — DENRYU Offline Widget</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#09111a;color:#e6eef7;line-height:1.5;padding:24px;min-height:100vh}
+.wrap{max-width:1040px;margin:0 auto}
+header{border-left:4px solid #36c5d9;padding-left:16px;margin-bottom:22px}
+.eyebrow{font:700 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:#36c5d9;text-transform:uppercase}
+h1{font-size:26px;font-weight:800;margin:6px 0 4px;color:#f8fafc}
+.sub{color:#94a3b8;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:#101b29;border:1px solid #223447;border-radius:12px;padding:18px}
+.card h2{font-size:14px;font-family:ui-monospace,monospace;color:#36c5d9;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+label{display:flex;justify-content:space-between;font-size:13px;color:#cbd5e1;margin:10px 0 4px}
+input[type=range]{width:100%;accent-color:#36c5d9;cursor:pointer}
+input[type=number],select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2c4157;background:#0b131e;color:#f8fafc;font-family:ui-monospace,monospace;font-size:14px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:12px}
+.kpi{background:#0b131e;border:1px solid #1e3144;border-radius:10px;padding:12px}
+.kpi .k{font:600 10px ui-monospace,monospace;color:#94a3b8;text-transform:uppercase}
+.kpi .v{font:800 20px ui-monospace,monospace;color:#36c5d9;margin-top:4px}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px ui-monospace,monospace}
+.ok{background:rgba(16,185,129,.18);color:#34d399;border:1px solid #10b981}
+.warn{background:rgba(245,185,66,.18);color:#f5b942;border:1px solid #f5b942}
+.err{background:rgba(239,68,68,.18);color:#f87171;border:1px solid #ef4444}
+button{background:#162739;color:#e6eef7;border:1px solid #36c5d9;border-radius:8px;padding:9px 14px;font:700 13px inherit;cursor:pointer}
+button:hover{background:#1e354d}
+button.primary{background:#36c5d9;color:#08111a;border-color:#36c5d9}
+canvas{width:100%;height:auto;background:#0a121c;border:1px solid #1f3145;border-radius:10px;display:block}
+footer{margin-top:20px;font:11px ui-monospace,monospace;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">DENRYU 50 MW HYDROPOWER LAB  •  WIDGET 05/12 • HIGH-VOLTAGE TRANSMISSION</div>
+    <h1>Step-Up Transformer & I²R Line Loss Comparator</h1>
+    <div class="sub">Discover why DENRYU steps 11 kV generator output up to 132 kV: 12× voltage cuts resistive line losses by 144×!</div>
+  </header>
+  <div class="grid">
+          <div class="card"><h2>Transmission Parameters</h2>
+            <label>Transmitted Power P <span id="vp">44.55 MW</span></label><input id="pw" type="range" min="10" max="60" step="0.5" value="44.55">
+            <label>Line Length (3-Phase) <span id="vl">60 km</span></label><input id="km" type="range" min="10" max="200" step="5" value="60">
+            <label>Power Factor cos(φ) <span id="vf">0.95</span></label><input id="pf" type="range" min="0.80" max="1.00" step="0.01" value="0.95">
+            <p style="margin-top:12px;font-size:12px;color:#94a3b8">Assumes ACSR conductor resistance R = 0.095 Ω/km per phase.</p>
+          </div>
+          <div class="card"><h2>Loss Comparison (11 kV vs 66 kV vs 132 kV vs 275 kV)</h2><canvas id="cv" width="520" height="290"></canvas></div>
+        </div>
+  <footer>
+    <span>DENRYU Reference Plant (Unit 01 — Francis 50 MW / 24-Pole / 50 Hz)</span>
+    <span>100% Offline Standalone HTML5 • Zero External CDN</span>
+  </footer>
+</div>
+<script>
+const cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+        function upd(){
+          const P=+pw.value*1e6, L=+km.value, PF=+pf.value, R=0.095*L;
+          vp.textContent=(P/1e6).toFixed(2)+' MW'; vl.textContent=L+' km'; vf.textContent=PF.toFixed(2);
+          const vs=[11e3,66e3,132e3,275e3], cols=['#ef4444','#f5b942','#10b981','#36c5d9'];
+          ctx.clearRect(0,0,520,290);
+          vs.forEach((V,i)=>{
+            const I=P/(Math.sqrt(3)*V*PF), Ploss=3*I*I*R, pct=Math.min(100,Ploss/P*100);
+            const y=26+i*64, w=Math.max(4,Math.min(100,pct)/100*280);
+            ctx.fillStyle='#f8fafc'; ctx.font='bold 13px monospace'; ctx.fillText((V/1000)+' kV',12,y+16);
+            ctx.fillStyle='#94a3b8'; ctx.font='11px monospace'; ctx.fillText(I.toFixed(0)+' A',12,y+34);
+            ctx.fillStyle='#132234'; ctx.fillRect(92,y+6,280,26);
+            ctx.fillStyle=cols[i]; ctx.fillRect(92,y+6,w,26);
+            ctx.fillStyle='#e2e8f0'; ctx.font='bold 12px monospace'; ctx.fillText((Ploss/1e6).toFixed(2)+' MW ('+pct.toFixed(2)+'%)',380,y+23);
+          });
+        }
+        ['pw','km','pf'].forEach(id=>document.getElementById(id).oninput=upd); upd();
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400">
+  <rect width="960" height="400" fill="#0B1016"/>
+  <rect x="10" y="10" width="940" height="380" rx="8" fill="#111922" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="28" y="38" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">DENRYU Unit-01 Nominal Energy Flow Sankey (Scenario A — H=85 m, Q=60 m³/s)</text>
+  <text x="28" y="56" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">Overall Efficiency η_overall = η_t (91.83%) × η_g (97.00%) = 89.08%</text>
+  <!-- Main power trunk bands (height proportional to MW: 3.6 px per MW) -->
+  <rect x="44" y="100" width="22" height="180" rx="3" fill="#2589D8"/>
+  <path d="M 66 100 C 170 100, 190 100, 290 100 L 290 265 C 190 265, 170 265, 66 265 Z" fill="#2589D8" fill-opacity="0.45"/>
+  <!-- Turbine loss branch (4.09 MW -> 15 px) -->
+  <path d="M 66 265 C 150 265, 180 315, 290 330 L 290 345 C 175 330, 145 280, 66 280 Z" fill="#F59E0B" fill-opacity="0.72"/>
+  <rect x="290" y="100" width="22" height="165" rx="3" fill="#36C5D9"/>
+  <!-- Shaft to Generator band (45.93 MW -> 165 px -> 160 px electrical + 5 px gen loss) -->
+  <path d="M 312 100 C 440 100, 460 100, 580 100 L 580 260 C 460 260, 440 260, 312 260 Z" fill="#36C5D9" fill-opacity="0.45"/>
+  <path d="M 312 260 C 420 260, 460 305, 580 322 L 580 329 C 455 312, 415 265, 312 265 Z" fill="#EF4444" fill-opacity="0.82"/>
+  <rect x="580" y="100" width="22" height="160" rx="3" fill="#F5B942"/>
+  <!-- Electrical to Grid Delivery (44.55 MW -> 42.0 MW delivered + 2.55 MW spinning reserve) -->
+  <path d="M 602 100 C 710 100, 740 100, 860 100 L 860 251 C 740 251, 710 251, 602 251 Z" fill="#F5B942" fill-opacity="0.48"/>
+  <path d="M 602 251 C 720 251, 745 284, 860 296 L 860 305 C 740 293, 715 260, 602 260 Z" fill="#32C786" fill-opacity="0.72"/>
+  <rect x="860" y="100" width="22" height="151" rx="3" fill="#32C786"/>
+  <!-- Labels -->
+  <text x="55" y="88" text-anchor="middle" fill="#60B2F5" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">P_h = 50.01 MW</text>
+  <text x="301" y="88" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">P_m = 45.93 MW</text>
+  <text x="591" y="88" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">P_e = 44.55 MW</text>
+  <text x="868" y="88" text-anchor="middle" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">DELIVERED 42.0 MW</text>
+  <text x="304" y="342" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Turbine Hydraulic &amp; Volumetric Loss: 4.09 MW (8.17%)</text>
+  <text x="594" y="330" fill="#EF4444" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Generator Core &amp; I²R Loss: 1.38 MW (2.75%)</text>
+  <text x="854" y="324" text-anchor="end" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="10">Spinning Reserve Margin: +2.55 MW</text>
+</svg>

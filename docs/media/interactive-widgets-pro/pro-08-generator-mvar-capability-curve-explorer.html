@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>60 MVA Synchronous Generator P–Q Capability Curve Explorer — DENRYU Pro Widget</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#081019;color:#e6eef7;line-height:1.5;padding:24px;min-height:100vh}
+.wrap{max-width:1080px;margin:0 auto}
+header{border-left:4px solid #36c5d9;padding-left:16px;margin-bottom:20px}
+.eyebrow{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.12em;color:#36c5d9;text-transform:uppercase}
+h1{font-size:25px;font-weight:800;margin:6px 0 4px;color:#f8fafc}
+.sub{color:#94a3b8;font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px}
+.card{background:#0f1b29;border:1px solid #223549;border-radius:12px;padding:18px}
+.card h2{font:700 13px ui-monospace,monospace;color:#36c5d9;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+label{display:flex;justify-content:space-between;font-size:13px;color:#cbd5e1;margin:9px 0 4px}
+input[type=range]{width:100%;accent-color:#36c5d9;cursor:pointer}
+input[type=number],input[type=text],select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2b4057;background:#0a121c;color:#f8fafc;font-family:ui-monospace,monospace;font-size:13.5px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-top:12px}
+.kpi{background:#0a131f;border:1px solid #1e3145;border-radius:10px;padding:11px}
+.kpi .k{font:600 10px ui-monospace,monospace;color:#94a3b8;text-transform:uppercase}
+.kpi .v{font:800 19px ui-monospace,monospace;color:#36c5d9;margin-top:4px}
+button{background:#152638;color:#e6eef7;border:1px solid #36c5d9;border-radius:8px;padding:8px 13px;font:700 12.5px inherit;cursor:pointer}
+button.primary{background:#36c5d9;color:#081019}
+button.danger{background:#3a1418;border-color:#ef4444;color:#fca5a5}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px ui-monospace,monospace}
+.ok{background:rgba(16,185,129,.18);color:#34d399;border:1px solid #10b981}
+.warn{background:rgba(245,185,66,.18);color:#f5b942;border:1px solid #f5b942}
+.err{background:rgba(239,68,68,.18);color:#f87171;border:1px solid #ef4444}
+canvas{width:100%;height:auto;background:#09111b;border:1px solid #1f3145;border-radius:10px;display:block}
+footer{margin-top:20px;font:11px ui-monospace,monospace;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style></head>
+<body><div class="wrap">
+<header><div class="eyebrow">DENRYU PRO ENGINEERING LAB  •  PRO WIDGET 08/12 • GENERATOR EXCITATION</div><h1>60 MVA Synchronous Generator P–Q Capability Curve Explorer</h1><div class="sub">Adjust Active Power (MW) and Reactive Power (MVAR) inside the 60 MVA armature & stability envelope.</div></header>
+<div class="grid">
+          <div class="card"><h2>Dispatch Setpoint</h2>
+            <label>Active Power P <span id="vp">44.5 MW</span></label><input id="pw" type="range" min="0" max="58" step="0.5" value="44.5">
+            <label>Reactive Power Q (+Lag / -Lead) <span id="vq">+15.0 MVAR</span></label><input id="qv" type="range" min="-28" max="40" step="0.5" value="15">
+            <div class="kpi-row">
+              <div class="kpi"><div class="k">Apparent S</div><div class="v" id="sv">47.0 MVA</div></div>
+              <div class="kpi"><div class="k">Power Factor</div><div class="v" id="pf">0.948</div></div>
+              <div class="kpi"><div class="k">Stator Current @11kV</div><div class="v" id="ia">2,465 A</div></div>
+            </div>
+            <div style="margin-top:12px"><span id="st" class="badge ok">WITHIN 60 MVA CAPABILITY</span></div>
+          </div>
+          <div class="card"><h2>P–Q Envelope Plot</h2><canvas id="cv" width="440" height="300"></canvas></div>
+        </div>
+<footer><span>DENRYU 50 MW Francis Unit 01 — Wave 6 Pro Offline Suite</span><span>100% Standalone HTML5 • Zero External CDN</span></footer>
+</div><script>const cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+        function upd(){
+          const P=+pw.value, Q=+qv.value, S=Math.hypot(P,Q), PF=S>0?P/S:1, I=S*1e6/(Math.sqrt(3)*11000);
+          vp.textContent=P.toFixed(1)+' MW'; vq.textContent=(Q>=0?'+':'')+Q.toFixed(1)+' MVAR'; sv.textContent=S.toFixed(1)+' MVA'; pf.textContent=PF.toFixed(3); ia.textContent=Math.round(I).toLocaleString()+' A';
+          const ok=S<=60 && P<=50 && Q>=-20 && Q<=35;
+          st.className=ok?'badge ok':'badge err'; st.textContent=ok?'SAFE — WITHIN CAPABILITY ENVELOPE':'LIMIT EXCEEDED (60 MVA / 50 MW / STABILITY)';
+          ctx.clearRect(0,0,440,300); const ox=200, oy=260, sc=3.6;
+          ctx.strokeStyle='#223549'; ctx.beginPath(); ctx.moveTo(20,oy); ctx.lineTo(420,oy); ctx.moveTo(ox,20); ctx.lineTo(ox,280); ctx.stroke();
+          ctx.strokeStyle='#36c5d9'; ctx.lineWidth=2.5; ctx.beginPath(); ctx.arc(ox,oy,60*sc,Math.PI*1.15,Math.PI*1.85); ctx.stroke();
+          ctx.fillStyle=ok?'#34d399':'#ef4444'; ctx.beginPath(); ctx.arc(ox+Q*sc,oy-P*sc,7,0,Math.PI*2); ctx.fill();
+          ctx.fillStyle='#94a3b8'; ctx.font='11px monospace'; ctx.fillText('P (MW) ↑',ox+6,30); ctx.fillText('-Q Lead   |   +Q Lag (MVAR)',110,290);
+        }
+        ['pw','qv'].forEach(i=>document.getElementById(i).oninput=upd); upd();</script></body></html>

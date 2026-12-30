@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-label="Energy Journey Stage 06">
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2C3A" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#36C5D9"/>
+    </marker>
+    <marker id="arrWat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2589D8"/>
+    </marker>
+    <marker id="arrEng" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5B942"/>
+    </marker>
+    <marker id="arrWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    </defs>
+  <rect width="600" height="220" fill="#0B1016"/>
+  <rect width="600" height="220" fill="url(#bpGrid)" opacity="0.65"/>
+  <rect x="6" y="6" width="588" height="208" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <rect x="16" y="16" width="568" height="34" rx="4" fill="#151E27" stroke="#2B3B4A"/>
+  <text x="28" y="37" fill="#F5B942" font-family="monospace" font-size="12" font-weight="700">STAGE 06 · ELECTRICAL GENERATION</text>
+  <text x="572" y="37" text-anchor="end" fill="#697D91" font-family="monospace" font-size="10">GENERATOR</text>
+
+  <!-- Input Energy Box -->
+  <rect x="22" y="68" width="174" height="74" rx="6" fill="#202C37" stroke="#2589D8" stroke-width="1.6"/>
+  <text x="109" y="88" text-anchor="middle" fill="#697D91" font-family="monospace" font-size="9">ENERGY FORM IN</text>
+  <text x="109" y="110" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="11" font-weight="600">Mechanical Rotational Po</text>
+  <text x="109" y="128" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="9">turbineMechanicalPowerW, generatorEfficiency</text>
+
+  <!-- Conversion Core -->
+  <line x1="196" y1="105" x2="232" y2="105" stroke="#F5B942" stroke-width="2.5" marker-end="url(#arrCyan)"/>
+  <rect x="236" y="64" width="128" height="82" rx="8" fill="#151E27" stroke="#F5B942" stroke-width="2"/>
+  <text x="300" y="96" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">CONVERSION</text>
+  <text x="300" y="116" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9">8 Active Units</text>
+  <text x="300" y="132" text-anchor="middle" fill="#697D91" font-family="monospace" font-size="8.5">Dwell 6.0 s</text>
+  <line x1="364" y1="105" x2="400" y2="105" stroke="#F5B942" stroke-width="2.5" marker-end="url(#arrEng)"/>
+
+  <!-- Output Energy Box -->
+  <rect x="404" y="68" width="174" height="74" rx="6" fill="#202C37" stroke="#F5B942" stroke-width="1.6"/>
+  <text x="491" y="88" text-anchor="middle" fill="#697D91" font-family="monospace" font-size="9">ENERGY FORM OUT</text>
+  <text x="491" y="110" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="11" font-weight="600">Three-Phase AC Electrica</text>
+  <text x="491" y="128" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="9">electricalGeneratedPowerW, generatorLossW</text>
+
+  <!-- Loss Branch -->
+  <line x1="300" y1="146" x2="300" y2="168" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrWarn)"/>
+  <rect x="64" y="172" width="472" height="32" rx="4" fill="#261D12" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="300" y="192" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="9.5">LOSS: Stator &amp; field I^2R copper heating, laminated silicon-steel core hysteresi</text>
+        
+</svg>

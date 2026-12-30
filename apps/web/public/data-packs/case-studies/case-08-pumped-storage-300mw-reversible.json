@@ -1,0 +1,15 @@
+{
+  "id": "case-08-pumped-storage-300mw-reversible",
+  "name": "Reversible Pumped-Storage Francis (300 MW)",
+  "turbineType": "pump_turbine",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 380.0,
+    "ratedFlowRateM3s": 92.0,
+    "ratedElectricalMW": 300.0,
+    "gridFrequencyHz": 50,
+    "poleCount": 16,
+    "synchronousSpeedRpm": 375.0
+  },
+  "comparisonNotes": "Grid-scale water battery shifting midday solar surplus to evening peak."
+}

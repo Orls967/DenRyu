@@ -1,0 +1,22 @@
+{
+  "assetId": "W3-DAT-023",
+  "type": "ui_theme_preset",
+  "name": "Classroom Bright Projector Preset",
+  "wcagTarget": "AAA",
+  "tokens": {
+    "bgPrimary": "#F8FAFC",
+    "bgSurface": "#FFFFFF",
+    "bgElevated": "#EDF2F7",
+    "textPrimary": "#0F172A",
+    "textSecondary": "#334155",
+    "borderSubtle": "#CBD5E1",
+    "accentCyan": "#0369A1",
+    "accentWater": "#1D4ED8",
+    "accentEnergy": "#B45309",
+    "statusOk": "#15803D",
+    "statusWarn": "#B45309",
+    "statusDanger": "#B91C1C",
+    "viewportBg": "#E2E8F0",
+    "labelFontScale": 1.15
+  }
+}

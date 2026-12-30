@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 437" width="760" height="437" role="img" aria-label="Construction &amp; Materials - Generator Terminal">
+  <rect width="760" height="437" fill="#0B1016" />
+  <rect x="6" y="6" width="748" height="425" rx="10" fill="#141D26" stroke="#2B3C4E" stroke-width="1.5" />
+  <rect x="6" y="6" width="748" height="54" rx="10" fill="#1D2A37" />
+  <rect x="6" y="6" width="8" height="54" rx="4" fill="#FB923C" />
+  <text x="26" y="30" fill="#EEF4F8" font-family="sans-serif" font-size="15" font-weight="700">GENERATOR TERMINAL — CONSTRUCTION &amp; MATERIALS</text>
+  <text x="26" y="48" fill="#9FB1C2" font-family="monospace" font-size="9.5">TAB: CONSTRUCTION  ·  NODE: Node_Comp_GeneratorTerminal  ·  W4-CNS-027</text>
+
+  <text x="30" y="88" fill="#FB923C" font-family="monospace" font-size="10.5" font-weight="700">STRUCTURAL / MATERIAL LAYERS</text>
+  
+            <rect x="30" y="104" width="320" height="89" rx="5" fill="#1D2A37" stroke="#FB923C" stroke-width="1.5" />
+            <rect x="30" y="104" width="28" height="89" rx="4" fill="#FB923C" fill-opacity="0.25" />
+            <text x="44" y="130" text-anchor="middle" fill="#FB923C" font-family="monospace" font-size="11" font-weight="700">L1</text>
+            <text x="68" y="130" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">Non-magnetic aluminum or stainless-steel</text>
+  <text x="68" y="146.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">terminal enclosure (prevents inductive</text>
+  <text x="68" y="162.6" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">eddy-current heating around heavy phase</text>
+  <text x="68" y="178.9" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">currents)</text>
+  <rect x="30" y="203" width="320" height="44" rx="5" fill="#1D2A37" stroke="#36C5D9" stroke-width="1.5" />
+            <rect x="30" y="203" width="28" height="44" rx="4" fill="#36C5D9" fill-opacity="0.25" />
+            <text x="44" y="229" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="11" font-weight="700">L2</text>
+            <text x="68" y="229" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">glazed porcelain or epoxy stand-off bushings</text>
+  <rect x="30" y="257" width="320" height="56" rx="5" fill="#1D2A37" stroke="#F5B942" stroke-width="1.5" />
+            <rect x="30" y="257" width="28" height="56" rx="4" fill="#F5B942" fill-opacity="0.25" />
+            <text x="44" y="283" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">L3</text>
+            <text x="68" y="283" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">bolted silver-plated copper terminal flags with</text>
+  <text x="68" y="299.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">flexible laminated copper expansion shunts</text>
+  <rect x="30" y="323" width="320" height="44" rx="5" fill="#1D2A37" stroke="#32C786" stroke-width="1.5" />
+            <rect x="30" y="323" width="28" height="44" rx="4" fill="#32C786" fill-opacity="0.25" />
+            <text x="44" y="349" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">L4</text>
+            <text x="68" y="349" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">ring-type protection/metering CTs</text>
+            
+
+  <rect x="370" y="96" width="364" height="231" rx="8" fill="#101A23" stroke="#2B3C4E" />
+  <text x="386" y="116" fill="#F5B942" font-family="monospace" font-size="10" font-weight="700">ENGINEERING FABRICATION SPECIFICATION</text>
+  <text x="386" y="134" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">Non-magnetic aluminum or stainless-steel terminal enclosure</text>
+  <text x="386" y="154" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">(prevents inductive eddy-current heating around heavy phase</text>
+  <text x="386" y="174" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">currents), glazed porcelain or epoxy stand-off bushings,</text>
+  <text x="386" y="194" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">bolted silver-plated copper terminal flags with flexible</text>
+  <text x="386" y="214" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">laminated copper expansion shunts, ring-type</text>
+  <text x="386" y="234" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">protection/metering CTs, and neutral-grounding</text>
+  <text x="386" y="254" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">transformer/resistor panel.</text>
+  <rect x="370" y="339" width="364" height="72" rx="8" fill="#1D2A37" stroke="#FB923C" stroke-width="1.2" />
+  <text x="386" y="361" fill="#EEF4F8" font-family="monospace" font-size="10">BOUNDING RADIUS : 2.2 m</text>
+  <text x="386" y="381" fill="#36C5D9" font-family="monospace" font-size="10">CUTAWAY SHELL   : SOLID STRUCTURAL BODY</text>
+  <text x="386" y="401" fill="#9FB1C2" font-family="monospace" font-size="10">EXPLODE VECTOR  : [0.0, 0.0, 0.0]</text>
+</svg>

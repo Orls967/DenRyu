@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" role="img" aria-label="No Component Selected">
+  <rect width="240" height="160" rx="8" fill="#0B1016" stroke="#2B3B4A"/>
+  <circle cx="110" cy="80" r="42" fill="none" stroke="#2B3B4A" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="110" cy="80" r="22" fill="#151E27" stroke="#36C5D9" stroke-width="1.8"/>
+  <polygon points="134,88 158,98 147,104 152,116 144,119 139,107 132,114" fill="#36C5D9"/>
+  <text x="120" y="144" text-anchor="middle" fill="#697D91" font-family="monospace" font-size="10">SELECT ANY OF 36 PLANT NODES</text>
+</svg>

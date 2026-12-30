@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 592" width="420" height="592" role="img" aria-label="Stay Vanes flashcard">
+<rect width="420" height="592" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM C · comp-stay-vanes</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Stay Vanes</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Fixed annular ring forming the inner throat of comp-spiral-casing</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">immediately outside comp-guide-vanes.</text>
+<text x="20" y="182" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="202" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Perform a dual mechanical and hydraulic role: structurally transfer</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">massive axial hydraulic pressure and generator/concrete foundation</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">loads across the water passage, while pre-guiding swirling spiral</text>
+<text x="20" y="253" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">water smoothly toward the movable guide vanes.</text>
+<rect x="16" y="274" width="388" height="104" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="296" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="320" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Number of stay vanes (typically matches or is half the guide vane</text>
+<text x="38" y="336" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">count, avoiding harmonic resonance multiples)</text>
+<text x="28" y="357" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• leading-edge inlet angle matching spiral flow angle</text>
+<rect x="16" y="392" width="388" height="109" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="414" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="438" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Trailing-edge fatigue cracking from Von Kármán vortex shedding</text>
+<text x="28" y="459" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• abrasive sand erosion on leading edges</text>
+<text x="28" y="480" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• cavitation pitting in separated wakes</text>
+<text x="210" y="574" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

@@ -1,0 +1,5 @@
+{
+  "maxRelativeTolerance": 1e-12,
+  "engineA": "rust_wasm_denryu_engine",
+  "engineB": "python_reference_physics"
+}

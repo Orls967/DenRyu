@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img" aria-label="Spillway Chute &amp; Hydraulic Jump">
+  <style>
+    .flow { animation: dashMove 1.4s linear infinite; }
+    .spin { transform-origin: 280px 145px; animation: rotSpin 5s linear infinite; }
+    .pulse { transform-origin: 280px 145px; animation: pulseAnim 1.8s ease-in-out infinite; }
+    .bob { animation: bobAnim 2.4s ease-in-out infinite; }
+    @keyframes dashMove { to { stroke-dashoffset: -48; } }
+    @keyframes rotSpin { to { transform: rotate(360deg); } }
+    @keyframes pulseAnim { 0%,100% { opacity: 0.65; } 50% { opacity: 1.0; } }
+    @keyframes bobAnim { 0%,100% { transform: translateY(-10px); } 50% { transform: translateY(12px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .spin, .pulse, .bob { animation: none !important; }
+    }
+  </style>
+  <rect width="560" height="240" rx="10" fill="#0B1016" stroke="#2B3C4E" stroke-width="1.5"/>
+  <text x="20" y="32" fill="#2589D8" font-family="monospace" font-size="12" font-weight="700">SPILLWAY CHUTE &amp; HYDRAULIC JUMP</text>
+  <text x="540" y="32" text-anchor="end" fill="#6A8095" font-family="monospace" font-size="9.5">CSS LIVE · REDUCED-MOTION SAFE</text>
+  <path d="M 40 82 Q 140 86 210 198 L 520 198" fill="none" stroke="#2589D8" stroke-width="10" stroke-dasharray="18 10" class="flow"/><circle cx="320" cy="176" r="24" fill="none" stroke="#EEF4F8" stroke-width="3" stroke-dasharray="8 6" class="spin"/>
+</svg>

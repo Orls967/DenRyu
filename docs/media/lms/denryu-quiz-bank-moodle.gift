@@ -1,0 +1,349 @@
+::DENRYU-Q01:: What is the nominal rated net head of DENRYU Unit 01? {
+  =85.0 m
+  ~45.0 m
+  ~132.0 m
+  ~250.0 m
+}
+
+::DENRYU-Q02:: What is the synchronous speed of a 24-pole generator on a 50 Hz grid? {
+  =250 rpm
+  ~150 rpm
+  ~300 rpm
+  ~500 rpm
+}
+
+::DENRYU-Q03:: How many double-curved blades are on the DENRYU Francis runner? {
+  =15 blades
+  ~8 blades
+  ~20 blades
+  ~24 blades
+}
+
+::DENRYU-Q04:: How many pivoting guide vanes (wicket gates) surround the Francis runner? {
+  =20 guide vanes
+  ~12 guide vanes
+  ~15 guide vanes
+  ~24 guide vanes
+}
+
+::DENRYU-Q05:: What is the primary purpose of the surge tank? {
+  =Absorb Joukowsky water-hammer pressure waves
+  ~Store seasonal river water
+  ~Cool stator copper windings
+  ~Filter floating logs
+}
+
+::DENRYU-Q06:: What happens to synchronous rotor RPM in Scenario E when grid load exceeds generation? {
+  =Remains strictly locked at 250 rpm
+  ~Drops to 180 rpm
+  ~Accelerates to 350 rpm
+  ~Trips immediately to 0 rpm
+}
+
+::DENRYU-Q07:: Why does the GSU transformer step voltage up from 11 kV to 132 kV? {
+  =Cut line current 12× and I²R losses 144×
+  ~Increase turbine head
+  ~Raise grid frequency to 60 Hz
+  ~Spin the rotor faster
+}
+
+::DENRYU-Q08:: What fraction of river water volume is consumed during hydroelectric generation? {
+  =0% — 100% mass is conserved downstream
+  ~15% evaporated in runner
+  ~50% converted to electrons
+  ~5% lost in draft tube
+}
+
+::DENRYU-Q09:: Which WarningCode triggers when Q/Q_BEP drops below 0.45? {
+  =DEEP_PART_LOAD_CAVITATION_RISK
+  ~HIGH_HEAD_STRUCTURAL_LIMIT
+  ~ZERO_FLOW_MOTORING_RISK
+  ~POWER_CEILING_CLAMPED
+}
+
+::DENRYU-Q10:: Which ANSI protection relay trips a synchronized unit drawing reverse power at zero flow? {
+  =ANSI 32 Reverse Power Relay
+  ~ANSI 25 Synchrocheck
+  ~ANSI 87T Transformer Diff
+  ~ANSI 51 Overcurrent
+}
+
+::DENRYU-Q11:: Which DENRYU subsystem contains the canonical component 'Reservoir'? {
+  =sub-reservoir-dam
+  ~sub-turbine
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q12:: Which DENRYU subsystem contains the canonical component 'Dam'? {
+  =sub-reservoir-dam
+  ~sub-turbine
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q13:: Which DENRYU subsystem contains the canonical component 'Water Intake'? {
+  =sub-reservoir-dam
+  ~sub-turbine
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q14:: Which DENRYU subsystem contains the canonical component 'Trash Rack'? {
+  =sub-reservoir-dam
+  ~sub-turbine
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q15:: Which DENRYU subsystem contains the canonical component 'Intake Gate'? {
+  =sub-reservoir-dam
+  ~sub-turbine
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q16:: Which DENRYU subsystem contains the canonical component 'Spillway'? {
+  =sub-reservoir-dam
+  ~sub-turbine
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q17:: Which DENRYU subsystem contains the canonical component 'Headrace'? {
+  =sub-water-conveyance
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q18:: Which DENRYU subsystem contains the canonical component 'Pressure Tunnel'? {
+  =sub-water-conveyance
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q19:: Which DENRYU subsystem contains the canonical component 'Surge Tank'? {
+  =sub-water-conveyance
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q20:: Which DENRYU subsystem contains the canonical component 'Penstock'? {
+  =sub-water-conveyance
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q21:: Which DENRYU subsystem contains the canonical component 'Main Inlet Valve'? {
+  =sub-water-conveyance
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q22:: Which DENRYU subsystem contains the canonical component 'Spiral Casing'? {
+  =sub-turbine
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q23:: Which DENRYU subsystem contains the canonical component 'Stay Vanes'? {
+  =sub-turbine
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q24:: Which DENRYU subsystem contains the canonical component 'Guide Vanes / Wicket Gates'? {
+  =sub-turbine
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q25:: Which DENRYU subsystem contains the canonical component 'Runner'? {
+  =sub-turbine
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q26:: Which DENRYU subsystem contains the canonical component 'Runner Blades'? {
+  =sub-turbine
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q27:: Which DENRYU subsystem contains the canonical component 'Main Shaft'? {
+  =sub-turbine
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q28:: Which DENRYU subsystem contains the canonical component 'Draft Tube'? {
+  =sub-turbine
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q29:: Which DENRYU subsystem contains the canonical component 'Rotor'? {
+  =sub-generator
+  ~sub-reservoir-dam
+  ~sub-discharge
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q30:: Which DENRYU subsystem contains the canonical component 'Stator'? {
+  =sub-generator
+  ~sub-reservoir-dam
+  ~sub-discharge
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q31:: Which DENRYU subsystem contains the canonical component 'Field Winding'? {
+  =sub-generator
+  ~sub-reservoir-dam
+  ~sub-discharge
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q32:: Which DENRYU subsystem contains the canonical component 'Stator Winding'? {
+  =sub-generator
+  ~sub-reservoir-dam
+  ~sub-discharge
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q33:: Which DENRYU subsystem contains the canonical component 'Excitation System'? {
+  =sub-generator
+  ~sub-reservoir-dam
+  ~sub-discharge
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q34:: Which DENRYU subsystem contains the canonical component 'Bearings'? {
+  =sub-generator
+  ~sub-reservoir-dam
+  ~sub-discharge
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q35:: Which DENRYU subsystem contains the canonical component 'Cooling System'? {
+  =sub-generator
+  ~sub-reservoir-dam
+  ~sub-discharge
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q36:: Which DENRYU subsystem contains the canonical component 'Generator Housing'? {
+  =sub-generator
+  ~sub-reservoir-dam
+  ~sub-discharge
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q37:: Which DENRYU subsystem contains the canonical component 'Generator Terminal'? {
+  =sub-electrical-transmission
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-water-conveyance
+}
+
+::DENRYU-Q38:: Which DENRYU subsystem contains the canonical component 'Busbar'? {
+  =sub-electrical-transmission
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-water-conveyance
+}
+
+::DENRYU-Q39:: Which DENRYU subsystem contains the canonical component 'Circuit Breaker'? {
+  =sub-electrical-transmission
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-water-conveyance
+}
+
+::DENRYU-Q40:: Which DENRYU subsystem contains the canonical component 'Step-Up Transformer'? {
+  =sub-electrical-transmission
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-water-conveyance
+}
+
+::DENRYU-Q41:: Which DENRYU subsystem contains the canonical component 'Switchyard'? {
+  =sub-electrical-transmission
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-water-conveyance
+}
+
+::DENRYU-Q42:: Which DENRYU subsystem contains the canonical component 'Transmission Line'? {
+  =sub-electrical-transmission
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-water-conveyance
+}
+
+::DENRYU-Q43:: Which DENRYU subsystem contains the canonical component 'Electrical Grid'? {
+  =sub-electrical-transmission
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-water-conveyance
+}
+
+::DENRYU-Q44:: Which DENRYU subsystem contains the canonical component 'Draft Tube Outlet'? {
+  =sub-discharge
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q45:: Which DENRYU subsystem contains the canonical component 'Tailrace'? {
+  =sub-discharge
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q46:: Which DENRYU subsystem contains the canonical component 'Downstream Channel'? {
+  =sub-discharge
+  ~sub-reservoir-dam
+  ~sub-generator
+  ~sub-electrical-transmission
+}
+
+::DENRYU-Q47:: What is the approximate electrical power generated P_e in DENRYU Scenario A? {
+  =44.55 MW
+  ~50.01 MW
+  ~12.50 MW
+  ~58.00 MW
+}
+
+::DENRYU-Q48:: What is the approximate electrical power generated P_e in DENRYU Scenario B? {
+  =20.99 MW
+  ~50.01 MW
+  ~12.50 MW
+  ~58.00 MW
+}
+
+::DENRYU-Q49:: What is the approximate electrical power generated P_e in DENRYU Scenario C? {
+  =23.06 MW
+  ~50.01 MW
+  ~12.50 MW
+  ~58.00 MW
+}
+
+::DENRYU-Q50:: What is the approximate electrical power generated P_e in DENRYU Scenario D? {
+  =34.42 MW
+  ~50.01 MW
+  ~12.50 MW
+  ~58.00 MW
+}

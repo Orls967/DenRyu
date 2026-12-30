@@ -1,0 +1,66 @@
+{
+  "assetId": "W3-DAT-020",
+  "type": "camera_tour",
+  "name": "Francis Runner Macro Orbit",
+  "loop": true,
+  "durationSec": 18,
+  "keyframes": [
+    {
+      "t": 0,
+      "pos": [
+        -7.5,
+        4.5,
+        8.5
+      ],
+      "target": [
+        -1.5,
+        0,
+        0
+      ],
+      "label": "Spiral Casing Entry"
+    },
+    {
+      "t": 6,
+      "pos": [
+        5.2,
+        3.6,
+        5.6
+      ],
+      "target": [
+        0,
+        0.3,
+        0
+      ],
+      "label": "20 Wicket Gates Ring"
+    },
+    {
+      "t": 12,
+      "pos": [
+        3.2,
+        1.4,
+        3.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "label": "15 Double-Curved Runner Blades"
+    },
+    {
+      "t": 18,
+      "pos": [
+        -7.5,
+        4.5,
+        8.5
+      ],
+      "target": [
+        -1.5,
+        0,
+        0
+      ],
+      "label": "Loop Reset"
+    }
+  ],
+  "coordinateFrame": "apps/web/src/components-3d/presets.ts (+Y up, +X downstream, runner at origin)"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "case-12-island-grid-frequency-regulation-unit",
+  "name": "Island Grid Spinning-Reserve Unit (35 MW)",
+  "turbineType": "francis",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 75.0,
+    "ratedFlowRateM3s": 54.0,
+    "ratedElectricalMW": 35.0,
+    "gridFrequencyHz": 50,
+    "poleCount": 24,
+    "synchronousSpeedRpm": 250.0
+  },
+  "comparisonNotes": "Operated at 78% gate with rapid governor droop to stabilize island frequency."
+}

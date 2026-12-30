@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120" width="380" height="120">
+  <rect width="380" height="120" rx="8" fill="#111922" stroke="#2B3B4A" stroke-width="1.6"/>
+  <rect x="14" y="16" width="128" height="24" rx="4" fill="#F5B942" fill-opacity="0.16" stroke="#F5B942" stroke-width="1.2"/>
+  <text x="78" y="32" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">USBR Engineering M</text>
+  <text x="364" y="32" text-anchor="end" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">1954 (rev. 1976)</text>
+  <text x="16" y="64" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700">Selecting Hydraulic Reaction Turbines</text>
+  <text x="16" y="84" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">U.S. Department of the Interior, Bureau of Reclamation</text>
+  <text x="16" y="104" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9">ref-usbr-20 · GOVERNMENT MANUAL</text>
+</svg>

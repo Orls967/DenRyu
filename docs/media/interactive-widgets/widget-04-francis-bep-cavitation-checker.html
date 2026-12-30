@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Francis BEP & Thoma Cavitation Margin Checker — DENRYU Offline Widget</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#09111a;color:#e6eef7;line-height:1.5;padding:24px;min-height:100vh}
+.wrap{max-width:1040px;margin:0 auto}
+header{border-left:4px solid #36c5d9;padding-left:16px;margin-bottom:22px}
+.eyebrow{font:700 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:#36c5d9;text-transform:uppercase}
+h1{font-size:26px;font-weight:800;margin:6px 0 4px;color:#f8fafc}
+.sub{color:#94a3b8;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:#101b29;border:1px solid #223447;border-radius:12px;padding:18px}
+.card h2{font-size:14px;font-family:ui-monospace,monospace;color:#36c5d9;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+label{display:flex;justify-content:space-between;font-size:13px;color:#cbd5e1;margin:10px 0 4px}
+input[type=range]{width:100%;accent-color:#36c5d9;cursor:pointer}
+input[type=number],select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2c4157;background:#0b131e;color:#f8fafc;font-family:ui-monospace,monospace;font-size:14px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:12px}
+.kpi{background:#0b131e;border:1px solid #1e3144;border-radius:10px;padding:12px}
+.kpi .k{font:600 10px ui-monospace,monospace;color:#94a3b8;text-transform:uppercase}
+.kpi .v{font:800 20px ui-monospace,monospace;color:#36c5d9;margin-top:4px}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px ui-monospace,monospace}
+.ok{background:rgba(16,185,129,.18);color:#34d399;border:1px solid #10b981}
+.warn{background:rgba(245,185,66,.18);color:#f5b942;border:1px solid #f5b942}
+.err{background:rgba(239,68,68,.18);color:#f87171;border:1px solid #ef4444}
+button{background:#162739;color:#e6eef7;border:1px solid #36c5d9;border-radius:8px;padding:9px 14px;font:700 13px inherit;cursor:pointer}
+button:hover{background:#1e354d}
+button.primary{background:#36c5d9;color:#08111a;border-color:#36c5d9}
+canvas{width:100%;height:auto;background:#0a121c;border:1px solid #1f3145;border-radius:10px;display:block}
+footer{margin-top:20px;font:11px ui-monospace,monospace;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">DENRYU 50 MW HYDROPOWER LAB  •  WIDGET 04/12 • TURBOMACHINERY SAFETY</div>
+    <h1>Francis BEP & Thoma Cavitation Margin Checker</h1>
+    <div class="sub">Check plant Thoma sigma (σ_plant) vs critical Francis cavitation sigma (σ_crit) and part-load vortex risk.</div>
+  </header>
+  <div class="grid">
+          <div class="card"><h2>Hydraulic & Elevation Inputs</h2>
+            <label>Net Head H <span id="vh">85 m</span></label><input id="h" type="range" min="35" max="125" value="85">
+            <label>Flow Ratio Q / Q_BEP <span id="vq">1.00</span></label><input id="qr" type="range" min="0.25" max="1.25" step="0.01" value="1.00">
+            <label>Runner Submergence H_s (below tailwater, +safe) <span id="vs">3.5 m</span></label><input id="hs" type="range" min="-4" max="8" step="0.2" value="3.5">
+            <div style="margin-top:14px"><span id="st" class="badge ok">SAFE — CAVITATION FREE</span></div>
+          </div>
+          <div class="card"><h2>Cavitation & Efficiency Diagnostics</h2>
+            <div class="kpi-row">
+              <div class="kpi"><div class="k">Plant Sigma σ_p</div><div class="v" id="sp">0.156</div></div>
+              <div class="kpi"><div class="k">Critical Sigma σ_c</div><div class="v" id="sc">0.088</div></div>
+              <div class="kpi"><div class="k">Safety Ratio σ_p/σ_c</div><div class="v" id="sr">1.77×</div></div>
+              <div class="kpi"><div class="k">Est. Francis η_t</div><div class="v" id="et">92.0%</div></div>
+            </div>
+            <p id="msg" style="margin-top:14px;font-size:13px;color:#cbd5e1"></p>
+          </div>
+        </div>
+  <footer>
+    <span>DENRYU Reference Plant (Unit 01 — Francis 50 MW / 24-Pole / 50 Hz)</span>
+    <span>100% Offline Standalone HTML5 • Zero External CDN</span>
+  </footer>
+</div>
+<script>
+// Same efficiency model as the DENRYU engine (operating curve, eta refs 0.92 / 0.975).
+function denryuEtaT(H,Q){if(H<=0||Q<=0)return 0;const q=Q/(58*Math.sqrt(H/85)),h=H/85;const kq=q<=1?Math.max(0.15,1-0.55*(1-q)**2-0.35*Math.max(0,0.65-q)**2):Math.max(0.35,1-0.85*(q-1)**2);return Math.max(0,Math.min(0.96,0.92*kq*(q*q/(q*q+0.0009))*Math.max(0.75,1-0.18*(h-1)**2)));}
+function denryuPe(H,Q){const pm=Math.min(58e6,1000*9.80665*Q*H*denryuEtaT(H,Q)),l=pm/50e6;return pm<=0?0:Math.min(55e6,pm*Math.max(0,Math.min(0.99,1-0.01/Math.max(0.02,l)-0.015*l/0.7225)));}
+function upd(){
+          const H=+h.value, q=+qr.value, Hs=+hs.value;
+          vh.textContent=H+' m'; vq.textContent=q.toFixed(2)+'× BEP'; vs.textContent=Hs.toFixed(1)+' m';
+          const sp=(10.1-0.24+Hs)/H, sc=0.075*(1+0.9*Math.pow(q-1,2))+0.013, ratio=sp/sc;
+          const eff=100*denryuEtaT(H,q*58*Math.sqrt(H/85));
+          sp_el.textContent=sp.toFixed(3); sc_el.textContent=sc.toFixed(3); sr_el.textContent=ratio.toFixed(2)+'×'; et_el.textContent=eff.toFixed(1)+'%';
+          if(ratio<1.05){st.className='badge err'; st.textContent='DANGER — CAVITATION PITTING'; msg.textContent='Local pressure drops below vapor pressure! Increase submergence H_s or throttle head/flow.';}
+          else if(q<0.45){st.className='badge warn'; st.textContent='CAUTION — PART-LOAD VORTEX ROPE'; msg.textContent='Draft tube helical vortex rope (~1.2 Hz) causes pressure pulsations at Q < 45% BEP.';}
+          else{st.className='badge ok'; st.textContent='SAFE — OPTIMAL FRANCIS ENVELOPE'; msg.textContent='Adequate Thoma cavitation margin and smooth axial swirl recovery inside the draft tube.';}
+        }
+        const sp_el=document.getElementById('sp'), sc_el=document.getElementById('sc'), sr_el=document.getElementById('sr'), et_el=document.getElementById('et');
+        ['h','qr','hs'].forEach(id=>document.getElementById(id).oninput=upd); upd();
+</script>
+</body>
+</html>

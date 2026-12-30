@@ -1,0 +1,70 @@
+{
+  "name": "DENRYU — Power Plant Anatomy & Energy Systems Explorer",
+  "short_name": "DENRYU",
+  "description": "Interactive 3D Francis hydroelectric power plant anatomy explorer, 9-stage energy journey, and deterministic Rust/WASM generation simulator.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B1016",
+  "theme_color": "#0B1016",
+  "icons": [
+    {
+      "src": "icons/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "media/store-assets/store-desktop-01-overview-1280x800.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "media/store-assets/store-desktop-02-anatomy-1280x800.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "media/store-assets/store-desktop-03-simulator-1280x800.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "media/store-assets/store-desktop-04-insights-1280x800.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "media/store-assets/store-mobile-01-journey-750x1334.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "media/store-assets/store-mobile-02-simulator-750x1334.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}

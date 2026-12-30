@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 344" width="560" height="344" role="img" aria-label="Tailrace Engineering Blueprint">
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2C3A" stroke-width="0.7" />
+    </pattern>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#36C5D9" />
+    </marker>
+    <marker id="arrWat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2589D8" />
+    </marker>
+    <marker id="arrEng" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5B942" />
+    </marker>
+    <marker id="arrWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B" />
+    </marker>
+    </defs>
+  <rect width="560" height="344" fill="#0B1016" />
+  <rect width="560" height="344" fill="url(#bpGrid)" opacity="0.65" />
+  <rect x="6" y="6" width="548" height="332" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2" />
+  
+  <rect x="14" y="14" width="532" height="36" rx="4" fill="#151E27" stroke="#2B3B4A" />
+  <text x="26" y="36" fill="#EEF4F8" font-family="sans-serif" font-size="13" font-weight="700">TAILRACE — TECHNICAL BLUEPRINT</text>
+  <text x="534" y="36" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="10">comp-tailrace</text>
+  
+      <rect x="44" y="88" width="256" height="172" rx="6" fill="#151E27" stroke="#32C786" stroke-width="2" />
+      <line x1="22" y1="168" x2="72" y2="168" stroke="#32C786" stroke-width="2.5" marker-end="url(#arrCyan)" />
+      <line x1="276" y1="168" x2="318" y2="168" stroke="#32C786" stroke-width="2.5" marker-end="url(#arrEng)" />
+      <circle cx="172" cy="168" r="46" fill="#202C37" stroke="#32C786" stroke-width="1.8" stroke-dasharray="6 4" />
+      <circle cx="172" cy="168" r="24" fill="none" stroke="#EEF4F8" stroke-width="1.8" />
+      <line x1="172" y1="112" x2="172" y2="236" stroke="#2B3B4A" stroke-dasharray="3 3" />
+      <line x1="116" y1="168" x2="228" y2="168" stroke="#2B3B4A" stroke-dasharray="3 3" />
+      <text x="172" y="248" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9.5">NODE: Node_Comp_Tailrace</text>
+      <rect x="330" y="88" width="204" height="44" rx="4" fill="#202C37" stroke="#2B3B4A" /><text x="342" y="106" fill="#9FB1C2" font-family="monospace" font-size="9">Tailwater elevation</text><text x="342" y="123" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">Tailwater elevation (Z_tw, illustrative ~395 m ASL, 90 m below 485 m headwater)</text><rect x="330" y="144" width="204" height="44" rx="4" fill="#202C37" stroke="#2B3B4A" /><text x="342" y="162" fill="#9FB1C2" font-family="monospace" font-size="9">channel width &amp; roughness</text><text x="342" y="179" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">channel width &amp; roughness</text><rect x="330" y="200" width="204" height="56" rx="4" fill="#202C37" stroke="#2B3B4A" /><text x="342" y="218" fill="#9FB1C2" font-family="monospace" font-size="9">tailwater rise curve vs.</text>
+  <text x="342" y="230.8" fill="#9FB1C2" font-family="monospace" font-size="9">discharge</text>
+  <text x="342" y="247" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">tailwater rise curve vs. discharge (Z_tw(Q))</text>
+    
+  <line x1="18" y1="308" x2="542" y2="308" stroke="#2B3B4A" />
+  <text x="24" y="328" fill="#697D91" font-family="monospace" font-size="9">R_bound: 14.0 m  ·  Cutaway: YES  ·  Explode: [0.0, 0.0, 0.0]</text>
+  <text x="536" y="328" text-anchor="end" fill="#9FB1C2" font-family="monospace" font-size="9">DENRYU UNIT 01</text>
+        
+</svg>

@@ -1,0 +1,66 @@
+{
+  "assetId": "W3-DAT-022",
+  "type": "camera_tour",
+  "name": "Generator Stator to 132 kV Grid Tour",
+  "loop": true,
+  "durationSec": 20,
+  "keyframes": [
+    {
+      "t": 0,
+      "pos": [
+        9.5,
+        14.5,
+        10.5
+      ],
+      "target": [
+        0,
+        9.8,
+        0
+      ],
+      "label": "24-Pole Rotor & Stator"
+    },
+    {
+      "t": 7,
+      "pos": [
+        18,
+        15,
+        3
+      ],
+      "target": [
+        8.6,
+        9.6,
+        -6.4
+      ],
+      "label": "IPB Busbar & Circuit Breaker"
+    },
+    {
+      "t": 13,
+      "pos": [
+        26,
+        18,
+        4
+      ],
+      "target": [
+        14.5,
+        9,
+        -11.5
+      ],
+      "label": "60 MVA Step-Up Transformer"
+    },
+    {
+      "t": 20,
+      "pos": [
+        36,
+        24,
+        14
+      ],
+      "target": [
+        34,
+        10,
+        -12
+      ],
+      "label": "Switchyard & 132 kV Transmission"
+    }
+  ],
+  "coordinateFrame": "apps/web/src/components-3d/presets.ts (+Y up, +X downstream, runner at origin)"
+}

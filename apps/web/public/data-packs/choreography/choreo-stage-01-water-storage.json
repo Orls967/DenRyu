@@ -1,0 +1,33 @@
+{
+  "id": "choreo-stage-01-water-storage",
+  "stageId": "stage-01-water-storage",
+  "title": "Water Storage",
+  "cameraPresetKey": "cam-preset-dam-overview",
+  "durationSeconds": 4.5,
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "highlightedComponentIds": [
+    "comp-reservoir",
+    "comp-dam"
+  ],
+  "transparentShellIds": [],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -18.0,
+      "flowMode": "storage"
+    },
+    {
+      "t": 0.5,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 0.0,
+      "flowMode": "storage"
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 18.0,
+      "flowMode": "storage"
+    }
+  ]
+}

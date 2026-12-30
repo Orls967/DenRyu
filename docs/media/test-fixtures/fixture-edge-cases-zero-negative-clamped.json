@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "name": "zero_head",
+      "netHeadM": 0,
+      "expectedPeW": 0,
+      "expectedRpm": 250
+    },
+    {
+      "name": "shutdown",
+      "operatingCondition": "shutdown",
+      "expectedPeW": 0,
+      "expectedRpm": 0
+    },
+    {
+      "name": "ceiling_clamp",
+      "netHeadM": 125,
+      "requestedFlowRateM3s": 80,
+      "guideVaneOpeningPct": 100,
+      "expectedPeCapW": 55000000
+    }
+  ]
+}

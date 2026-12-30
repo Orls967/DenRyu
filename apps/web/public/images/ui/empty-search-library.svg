@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" role="img" aria-label="No Matching Library Terms">
+  <rect width="240" height="160" rx="8" fill="#0B1016" stroke="#2B3B4A"/>
+  <rect x="64" y="34" width="76" height="84" rx="4" fill="#151E27" stroke="#2B3B4A" stroke-width="1.6"/>
+  <line x1="78" y1="54" x2="124" y2="54" stroke="#697D91" stroke-width="2"/>
+  <line x1="78" y1="70" x2="116" y2="70" stroke="#2B3B4A" stroke-width="2"/>
+  <circle cx="148" cy="86" r="22" fill="#0B1016" stroke="#36C5D9" stroke-width="2.2"/>
+  <line x1="164" y1="102" x2="180" y2="118" stroke="#36C5D9" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="144" text-anchor="middle" fill="#697D91" font-family="monospace" font-size="10">NO MATCHING ENGINEERING TERMS</text>
+</svg>

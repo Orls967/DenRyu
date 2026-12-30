@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="KINGSBURY TILTING-PAD THRUST BEARING HYDRODYNAMIC OIL WEDGE">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">KINGSBURY TILTING-PAD THRUST BEARING HYDRODYNAMIC OIL WEDGE</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Supports 380-tonne combined rotor weight + vertical hydraulic thrust at 250 rpm on a 60 µm oil film</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-006 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">∂/∂x(h³ ∂p/∂x) = 6 μ U ∂h/∂x</text>
+  
+        <rect x="74" y="114" width="752" height="46" fill="#1D2A38" stroke="#EEF4F8" stroke-width="2"/>
+        <text x="450" y="142" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="12" font-weight="700">ROTATING THRUST RUNNER COLLAR  →→→  U = ω · r_mean ≈ 19.6 m/s</text>
+        <path d="M 110 218 L 740 182 L 740 246 L 110 246 Z" fill="#3D3118" stroke="#F5B942" stroke-width="2"/>
+        <path d="M 110 160 L 740 160 L 740 182 L 110 218 Z" fill="#F5B942" fill-opacity="0.28" stroke="#F5B942" stroke-width="1.5"/>
+        <path d="M 120 160 Q 490 74 735 160" fill="none" stroke="#36C5D9" stroke-width="3" stroke-dasharray="6 3"/>
+        <polygon points="440,246 472,246 456,282" fill="#9FB1C2" stroke="#EEF4F8"/>
+        <rect x="74" y="282" width="752" height="36" fill="#1A2633" stroke="#2B3C4E" stroke-width="1.5"/>
+        <text x="450" y="304" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="11">BABBITT-LINED PIVOT PAD SUPPORT RING · ISO VG 46 OIL BATH</text>
+        <text x="520" y="102" fill="#36C5D9" font-family="monospace" font-size="11" font-weight="700">PEAK OIL FILM PRESSURE p_max ≈ 4.2 MPa</text>
+        <text x="128" y="348" fill="#32C786" font-family="monospace" font-size="10.5">h_in ≈ 140 µm (Leading)</text>
+        <text x="720" y="348" text-anchor="end" fill="#F59E0B" font-family="monospace" font-size="10.5">h_min ≈ 55 µm (Trailing Wedge)</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-006</text>
+</svg>

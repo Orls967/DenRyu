@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 592" width="420" height="592" role="img" aria-label="Intake Gate flashcard">
+<rect width="420" height="592" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM A · comp-intake-gate</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Intake Gate</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Vertical gate shaft immediately downstream of the intake bellmouth</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">inside the dam or intake tower.</text>
+<text x="20" y="182" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="202" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Isolate the headrace tunnel and penstock from the reservoir for</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">dewatering, maintenance, and emergency overspeed/pipe-rupture</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">closure.</text>
+<rect x="16" y="257" width="388" height="125" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="279" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="303" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Design hydrostatic pressure head</text>
+<text x="28" y="324" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• closure time (plant-dependent, emergency shutoff typically</text>
+<text x="38" y="340" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">30–120 s)</text>
+<text x="28" y="361" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• hoist lifting capacity</text>
+<rect x="16" y="396" width="388" height="130" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="418" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="442" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Damaged elastomer seals causing leakage</text>
+<text x="28" y="463" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• gate jamming in debris-fouled slots</text>
+<text x="28" y="484" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• hydraulic hoist cylinder leakage</text>
+<text x="28" y="505" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• failure to seat during emergency shutdown</text>
+<text x="210" y="574" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

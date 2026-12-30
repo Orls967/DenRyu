@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-label="ANSI 38 — Kingsbury Thrust &amp; Guide Bearing RTDs">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A121C"/>
+      <stop offset="100%" stop-color="#132030"/>
+    </linearGradient>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2F42" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="860" height="440" rx="12" fill="url(#bg)"/>
+  <rect width="860" height="440" rx="12" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="438.5" rx="11.5" fill="none" stroke="#25384D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="860" height="4" rx="2" fill="#36C5D9"/>
+  <text x="32" y="38" fill="#36C5D9" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">ANSI / IEEE ELECTRICAL PROTECTION SUITE  •  12/16</text>
+  <text x="32" y="72" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="23" font-weight="700">ANSI 38 — Kingsbury Thrust &amp; Guide Bearing RTDs</text>
+  <text x="32" y="98" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="13.5">Dual Pt100 Sensors Embedded in Babbitt Shoes</text>
+  <text x="32" y="152" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Normal Oil Film (58 °C)</text>
+  <rect x="300" y="137" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="300" y="137" width="243" height="24" rx="6" fill="#10B981"/>
+  <text x="738" y="154" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="700">58%</text>
+  <text x="32" y="208" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">High Temp Alarm (80 °C)</text>
+  <rect x="300" y="193" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="300" y="193" width="336" height="24" rx="6" fill="#F5B942"/>
+  <text x="738" y="210" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="700">80%</text>
+  <text x="32" y="264" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Emergency Trip (90 °C)</text>
+  <rect x="300" y="249" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="300" y="249" width="378" height="24" rx="6" fill="#EF4444"/>
+  <text x="738" y="266" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="700">90%</text>
+  <text x="32" y="320" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Oil Lift Pump Interlock</text>
+  <rect x="300" y="305" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="300" y="305" width="399" height="24" rx="6" fill="#36C5D9"/>
+  <text x="738" y="322" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="700">95%</text>
+  <text x="32" y="416" fill="#64748B" font-family="JetBrains Mono,monospace" font-size="10.5">DENRYU 50 MW Unit 01 • IEEE Std C37.102 / C50.12 Educational Protection Reference</text>
+</svg>

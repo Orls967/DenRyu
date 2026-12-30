@@ -1,0 +1,15 @@
+{
+  "id": "case-06-large-francis-250mw-deep-gorge",
+  "name": "Deep Gorge Storage Francis (250 MW)",
+  "turbineType": "francis",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 145.0,
+    "ratedFlowRateM3s": 195.0,
+    "ratedElectricalMW": 250.0,
+    "gridFrequencyHz": 50,
+    "poleCount": 32,
+    "synchronousSpeedRpm": 187.5
+  },
+  "comparisonNotes": "Large multipurpose canyon dam with underground powerhouse."
+}

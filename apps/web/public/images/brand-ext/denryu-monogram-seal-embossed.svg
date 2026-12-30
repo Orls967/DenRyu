@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="DENRYU Embossed Monogram Seal">
+  <defs>
+    <radialGradient id="goldEmboss" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCE39D"/><stop offset="55%" stop-color="#D99B2B"/><stop offset="100%" stop-color="#784D0C"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="118" fill="url(#goldEmboss)" stroke="#F5B942" stroke-width="4"/>
+  <circle cx="128" cy="128" r="102" fill="#0B1016" stroke="#F5B942" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="128" cy="128" r="82" fill="none" stroke="#36C5D9" stroke-width="2.5"/>
+  <path d="M 96 76 L 138 76 Q 176 76 176 128 Q 176 180 138 180 L 96 180 Z M 114 96 L 114 160 L 136 160 Q 156 160 156 128 Q 156 96 136 96 Z" fill="#F5B942"/>
+  <path d="M 122 104 L 142 128 L 122 152" fill="none" stroke="#36C5D9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="216" text-anchor="middle" fill="#FCE39D" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3">DENRYU · 50MW</text>
+</svg>

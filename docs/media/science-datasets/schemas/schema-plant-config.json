@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://denryu.local/schemas/schema-plant-config.json",
+  "title": "DENRYU PlantConfiguration",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "turbineType",
+    "nominalSpecs",
+    "subsystemIds"
+  ],
+  "properties": {
+    "id": {
+      "description": "Canonical DENRYU field 'id'"
+    },
+    "name": {
+      "description": "Canonical DENRYU field 'name'"
+    },
+    "turbineType": {
+      "description": "Canonical DENRYU field 'turbineType'"
+    },
+    "nominalSpecs": {
+      "description": "Canonical DENRYU field 'nominalSpecs'"
+    },
+    "subsystemIds": {
+      "description": "Canonical DENRYU field 'subsystemIds'"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+  <rect width="360" height="190" rx="10" fill="#0E151E" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.8"/>
+  <rect x="86" y="46" width="76" height="62" rx="6" fill="#151E27" stroke="#F59E0B" stroke-width="2"/><path d="M170 77 L206 77" stroke="#36C5D9" stroke-width="3" stroke-dasharray="5 3"/><rect x="214" y="46" width="76" height="62" rx="6" fill="#0E151E" stroke="#36C5D9" stroke-width="2"/>
+  <text x="180" y="144" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">WEBGL2 CONTEXT SWITCHOVER</text>
+  <text x="180" y="166" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10.5">Gracefully downgraded to interactive 2D plant schematic</text>
+</svg>

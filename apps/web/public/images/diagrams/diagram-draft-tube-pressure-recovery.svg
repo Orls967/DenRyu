@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380">
+  <rect width="900" height="380" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="364" rx="8" fill="#111922" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="24" y="36" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Draft Tube Diffuser Bernoulli Pressure Recovery &amp; Cavitation Floor (p_v)</text>
+  <rect x="64" y="68" width="790" height="252" rx="6" fill="#0E151E" stroke="#2B3B4A"/>
+  <!-- Atmospheric reference & vapor pressure cavitation floor -->
+  <line x1="64" y1="150" x2="854" y2="150" stroke="#94A3B8" stroke-dasharray="6 4" stroke-width="1.5"/>
+  <text x="844" y="144" text-anchor="end" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">p_atm = 101.3 kPa (Tailwater Surface)</text>
+  <rect x="65" y="272" width="788" height="47" fill="#EF4444" fill-opacity="0.16"/>
+  <line x1="64" y1="272" x2="854" y2="272" stroke="#EF4444" stroke-dasharray="5 3" stroke-width="2"/>
+  <text x="844" y="298" text-anchor="end" fill="#EF4444" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">CAVITATION VAPOR FLOOR p_v ≈ 2.3 kPa (20°C)</text>
+  <!-- Static pressure curve rising from sub-atmospheric at runner exit up to tailrace hydrostatic -->
+  <path d="M 90 242 C 240 238, 430 185, 620 145 L 830 128" fill="none" stroke="#36C5D9" stroke-width="3.5"/>
+  <!-- Velocity head falling as diffuser expands -->
+  <path d="M 90 105 C 240 122, 430 205, 620 245 L 830 256" fill="none" stroke="#F5B942" stroke-width="3" stroke-dasharray="7 4"/>
+  <text x="108" y="232" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Static Pressure p(s) — Sub-Atmospheric Suction</text>
+  <text x="108" y="98" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Velocity Head v²/2g (Decelerates 8.5 → 1.8 m/s)</text>
+  <text x="130" y="348" text-anchor="middle" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="10">Runner Exit</text>
+  <text x="380" y="348" text-anchor="middle" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="10">Conical Diffuser &amp; Elbow</text>
+  <text x="640" y="348" text-anchor="middle" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="10">Submerged Outlet Bay</text>
+  <text x="810" y="348" text-anchor="middle" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="10">Tailrace</text>
+</svg>

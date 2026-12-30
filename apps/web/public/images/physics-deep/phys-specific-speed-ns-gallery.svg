@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="SPECIFIC SPEED (N_s) RUNNER GEOMETRY EVOLUTION GALLERY">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">SPECIFIC SPEED (N_s) RUNNER GEOMETRY EVOLUTION GALLERY</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">DENRYU operates at H = 85 m, P = 50 MW, n = 250 rpm → Medium-Head Francis N_s ≈ 158 (SI-kW)</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-003 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">N_s = n · √P / H^(5/4)</text>
+  
+        <rect x="34" y="96" width="194" height="284" rx="8" fill="#1D2A38" stroke="#2B3C4E"/>
+        <text x="131" y="122" text-anchor="middle" fill="#2589D8" font-family="monospace" font-size="12" font-weight="700">PELTON (IMPULSE)</text>
+        <circle cx="131" cy="212" r="54" fill="none" stroke="#2589D8" stroke-width="3"/>
+        <circle cx="131" cy="212" r="16" fill="#141D26" stroke="#EEF4F8" stroke-width="2"/>
+        <line x1="48" y1="266" x2="108" y2="266" stroke="#36C5D9" stroke-width="3" marker-end="url(#aC)"/>
+        <text x="131" y="314" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="11">N_s: 10 – 50</text>
+        <text x="131" y="336" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">H &gt; 300 m · Low Q</text>
+
+        <rect x="246" y="96" width="212" height="284" rx="8" fill="#132934" stroke="#36C5D9" stroke-width="2.5"/>
+        <text x="352" y="122" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="12" font-weight="700">FRANCIS (DENRYU)</text>
+        <path d="M 288 164 L 416 164 L 392 254 L 312 254 Z" fill="#36C5D9" fill-opacity="0.25" stroke="#36C5D9" stroke-width="2.5"/>
+        <path d="M 264 196 Q 320 196 332 270" fill="none" stroke="#F5B942" stroke-width="2.5" marker-end="url(#aE)"/>
+        <text x="352" y="314" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11.5" font-weight="700">N_s: 60 – 350 (DENRYU ≈ 158)</text>
+        <text x="352" y="336" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">H = 40–300 m · Radial→Axial</text>
+        <text x="352" y="362" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="10" font-weight="700">★ UNIT 01 DESIGN POINT</text>
+
+        <rect x="476" y="96" width="194" height="284" rx="8" fill="#1D2A38" stroke="#2B3C4E"/>
+        <text x="573" y="122" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="12" font-weight="700">KAPLAN (AXIAL)</text>
+        <ellipse cx="573" cy="212" rx="64" ry="18" fill="#32C786" fill-opacity="0.25" stroke="#32C786" stroke-width="2.5"/>
+        <line x1="573" y1="150" x2="573" y2="274" stroke="#EEF4F8" stroke-width="4"/>
+        <text x="573" y="314" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="11">N_s: 350 – 900</text>
+        <text x="573" y="336" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">H &lt; 50 m · High Q</text>
+
+        <rect x="688" y="96" width="180" height="284" rx="8" fill="#1D2A38" stroke="#2B3C4E"/>
+        <text x="778" y="122" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">TREND SUMMARY</text>
+        <text x="702" y="168" fill="#9FB1C2" font-family="sans-serif" font-size="11">As N_s increases:</text>
+        <text x="702" y="198" fill="#EEF4F8" font-family="sans-serif" font-size="11">• Head H decreases</text>
+        <text x="702" y="226" fill="#EEF4F8" font-family="sans-serif" font-size="11">• Discharge Q rises</text>
+        <text x="702" y="254" fill="#EEF4F8" font-family="sans-serif" font-size="11">• Flow shifts tangential</text>
+        <text x="702" y="274" fill="#EEF4F8" font-family="sans-serif" font-size="11">  → radial → axial</text>
+        <text x="702" y="308" fill="#36C5D9" font-family="sans-serif" font-size="11">• Cavitation sensitivity</text>
+        <text x="702" y="328" fill="#36C5D9" font-family="sans-serif" font-size="11">  increases (submerge!)</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-003</text>
+</svg>

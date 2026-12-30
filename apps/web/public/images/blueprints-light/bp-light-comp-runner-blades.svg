@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 688" width="840" height="688" role="img" aria-label="ISO 128 Print CAD Blueprint - Runner Blades">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="688" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="660" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="648" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#0F766E" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">RUNNER BLADES — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: TURBINE  |  AKA: Francis Buckets, Runner Vanes</text>
+  <text x="808" y="39" text-anchor="end" fill="#0F766E" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-016</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-runner-blades</text>
+
+  
+  <rect x="32" y="76" width="466" height="424" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+            <path d="M 132 126 Q 263 102 394 126 L 372 158 L 154 158 Z" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="2" />
+            <path d="M 154 158 L 190 158 Q 204 234 232 268 L 194 274 Q 166 232 154 158 Z" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2" />
+            <path d="M 372 158 L 336 158 Q 322 234 294 268 L 332 274 Q 360 232 372 158 Z" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2" />
+            <path d="M 242 158 Q 263 238 284 158 Z" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="2" />
+            <line x1="263" y1="90" x2="263" y2="396" stroke="#266CA9" stroke-dasharray="10 4 2 4" />
+            <path d="M 92 178 Q 198 182 236 304" fill="none" stroke="#124E89" stroke-width="2.4" marker-end="url(#arrDim)" transform="translate(0 16)" />
+            <path d="M 434 178 Q 328 182 290 304" fill="none" stroke="#124E89" stroke-width="2.4" marker-end="url(#arrDim)" transform="translate(0 16)" />
+            <line x1="132" y1="380" x2="394" y2="380" stroke="#266CA9" marker-start="url(#arrDim)" marker-end="url(#arrDim)" />
+            <text x="263" y="396" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">RUNNER Ø D₁ = 3.20 m · 15 DOUBLE-CURVED BLADES (CA6NM)</text>
+            <text x="263" y="100" text-anchor="middle" fill="#0F1E2E" font-family="monospace" font-size="9.5" font-weight="700">CROWN FLANGE</text>
+            <text x="418" y="288" fill="#B45309" font-family="monospace" font-size="9">BAND SHROUD</text>
+            
+
+  
+  <rect x="506" y="76" width="308" height="424" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#0F766E" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_RunnerBlades · R=1.5m</text>
+  
+            <rect x="514" y="128" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Blade count</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Blade count (15 illustrative vs. 20 guide</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">vanes)</text>
+  <rect x="514" y="198" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="214" fill="#4A6075" font-family="monospace" font-size="8.8">inlet/outlet blade angles</text>
+            <text x="524" y="232" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">inlet/outlet blade angles (β_1, β_2 varying</text>
+  <text x="524" y="246.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">spanwise from crown to band)</text>
+  <rect x="514" y="268" width="292" height="72" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="284" fill="#4A6075" font-family="monospace" font-size="8.8">minimum surface pressure margin against vapor</text>
+  <text x="524" y="296.5" fill="#4A6075" font-family="monospace" font-size="8.8">pressure</text>
+  <text x="524" y="312" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">minimum surface pressure margin against</text>
+  <text x="524" y="326.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">vapor pressure</text>
+  <text x="518" y="414" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="430" fill="#0F1E2E" font-family="sans-serif" font-size="10">Extract fluid energy smoothly through continuous</text>
+  <text x="524" y="444" fill="#0F1E2E" font-family="sans-serif" font-size="10">aerodynamic/hydrodynamic pressure differential between</text>
+  <text x="524" y="458" fill="#0F1E2E" font-family="sans-serif" font-size="10">the pressure (concave) face and suction (convex) face</text>
+  <text x="524" y="472" fill="#0F1E2E" font-family="sans-serif" font-size="10">while turning the water 90° from radial inward to axial</text>
+  <text x="524" y="486" fill="#0F1E2E" font-family="sans-serif" font-size="10">downward flow.</text>
+  <rect x="20" y="514" width="800" height="154" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="579" x2="820" y2="579" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="630" x2="820" y2="630" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="514" x2="480" y2="668" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="514" x2="650" y2="668" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="530" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="545" fill="#0F1E2E" font-family="sans-serif" font-size="10">13–17 double-curved hydrofoil blades (illustrative 15 blades—odd/prime-like relative to 20</text>
+  <text x="32" y="559.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">guide vanes to prevent synchronous pressure-pulse resonance) formed via 5-axis CNC</text>
+  <text x="32" y="573.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">milling or precision investment/sand casting in 13Cr-4Ni stainless steel.</text>
+  <text x="32" y="595" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="610" fill="#0F1E2E" font-family="sans-serif" font-size="10">Curved hydrofoil passages welded/cast between the upper crown and lower band of</text>
+  <text x="32" y="624.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">comp-runner.</text>
+  <text x="32" y="646" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="660" fill="#124E89" font-family="monospace" font-size="9.5">turbineEfficiency, turbineTorqueNm  |  stage-04-turbine-conversion</text>
+
+  <text x="492" y="530" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="545" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="595" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="610" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="646" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="660" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="530" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="545" fill="#0F766E" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-016</text>
+  <text x="662" y="595" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="610" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [0.0, -4.2, 0.0]</text>
+  <text x="662" y="646" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="660" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 16/36</text>
+</svg>

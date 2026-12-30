@@ -1,0 +1,59 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "color": {
+    "canvas": {
+      "$value": "#0B1016",
+      "$type": "color"
+    },
+    "surface": {
+      "$value": "#141D26",
+      "$type": "color"
+    },
+    "elevated": {
+      "$value": "#1D2A37",
+      "$type": "color"
+    },
+    "border-subtle": {
+      "$value": "#2B3C4E",
+      "$type": "color"
+    },
+    "cyan-accent": {
+      "$value": "#36C5D9",
+      "$type": "color"
+    },
+    "water-accent": {
+      "$value": "#2589D8",
+      "$type": "color"
+    },
+    "energy-accent": {
+      "$value": "#F5B942",
+      "$type": "color"
+    },
+    "status-success": {
+      "$value": "#32C786",
+      "$type": "color"
+    },
+    "status-warning": {
+      "$value": "#F59E0B",
+      "$type": "color"
+    },
+    "status-error": {
+      "$value": "#EF4444",
+      "$type": "color"
+    }
+  },
+  "typography": {
+    "display": {
+      "$value": "Space Grotesk",
+      "$type": "fontFamily"
+    },
+    "sans": {
+      "$value": "Inter",
+      "$type": "fontFamily"
+    },
+    "mono": {
+      "$value": "JetBrains Mono",
+      "$type": "fontFamily"
+    }
+  }
+}

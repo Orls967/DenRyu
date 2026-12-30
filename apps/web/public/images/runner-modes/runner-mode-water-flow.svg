@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img" aria-label="WATER FLOW PATH">
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2C3A" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#36C5D9"/>
+    </marker>
+    <marker id="arrWat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2589D8"/>
+    </marker>
+    <marker id="arrEng" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5B942"/>
+    </marker>
+    <marker id="arrWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    </defs>
+  <rect width="320" height="180" fill="#0B1016"/>
+  <rect width="320" height="180" fill="url(#bpGrid)" opacity="0.65"/>
+  <rect x="6" y="6" width="308" height="168" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <text x="16" y="26" fill="#F5B942" font-family="monospace" font-size="10.5" font-weight="700">WATER FLOW PATH</text>
+  
+            <circle cx="160" cy="96" r="52" fill="none" stroke="#9FB1C2" stroke-opacity="0.35" stroke-width="10"/>
+            <path d="M 72 78 Q 160 44 210 96 Q 200 136 160 138 L 160 156" fill="none" stroke="#2589D8" stroke-width="3" marker-end="url(#arrCyan)"/>
+            <text x="160" y="168" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="9.5">Spiral → Radial → Axial Swirl</text>
+        
+</svg>

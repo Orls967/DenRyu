@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-label="Operating Mechanism - Main Shaft">
+  <defs>
+    <marker id="oArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9" /></marker>
+  </defs>
+  <rect width="760" height="360" fill="#0B1016" />
+  <rect x="6" y="6" width="748" height="348" rx="10" fill="#141D26" stroke="#2B3C4E" stroke-width="1.5" />
+  <rect x="6" y="6" width="748" height="52" rx="10" fill="#1D2A37" />
+  <rect x="6" y="6" width="8" height="52" rx="4" fill="#36C5D9" />
+  <text x="26" y="29" fill="#EEF4F8" font-family="sans-serif" font-size="15" font-weight="700">MAIN SHAFT — OPERATING MECHANISM</text>
+  <text x="26" y="46" fill="#9FB1C2" font-family="monospace" font-size="9.5">TAB: OPERATION  ·  SIM VARS: turbineTorqueNm, turbineMechanicalPowerW +1 more  ·  W4-OPR-017</text>
+
+  
+  <rect x="26" y="76" width="210" height="62" rx="8" fill="#1D2A37" stroke="#2589D8" stroke-width="1.5" />
+  <text x="131" y="99" text-anchor="middle" fill="#2589D8" font-family="monospace" font-size="9.5" font-weight="700">1. INPUT / DRIVER</text>
+  <text x="131" y="120" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">Upstream Flow / Load</text>
+  <line x1="236" y1="107" x2="270" y2="107" stroke="#36C5D9" stroke-width="2.5" marker-end="url(#oArr)" />
+
+  <rect x="274" y="76" width="212" height="62" rx="8" fill="#102230" stroke="#36C5D9" stroke-width="2" />
+  <text x="380" y="99" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="9.5" font-weight="700">2. ACTIVE ACTION</text>
+  <text x="380" y="120" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="11.5" font-weight="700">Main Shaft</text>
+  <line x1="486" y1="107" x2="520" y2="107" stroke="#36C5D9" stroke-width="2.5" marker-end="url(#oArr)" />
+
+  <rect x="524" y="76" width="210" height="62" rx="8" fill="#1D2A37" stroke="#32C786" stroke-width="1.5" />
+  <text x="629" y="99" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="9.5" font-weight="700">3. REGULATED OUTPUT</text>
+  <text x="629" y="120" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">Stable Downstream Transfer</text>
+
+  
+  <rect x="26" y="156" width="708" height="92" rx="8" fill="#101A23" stroke="#2B3C4E" />
+  <text x="42" y="176" fill="#36C5D9" font-family="monospace" font-size="9.5" font-weight="700">PHYSICAL OPERATING SEQUENCE</text>
+  <text x="42" y="198" fill="#EEF4F8" font-family="sans-serif" font-size="12">Rotates synchronously with the runner and generator rotor (250 rpm</text><text x="42" y="216" fill="#EEF4F8" font-family="sans-serif" font-size="12">in DENRYU), transferring pure mechanical work upward across the</text><text x="42" y="234" fill="#EEF4F8" font-family="sans-serif" font-size="12">powerhouse floor boundary.</text>
+
+  
+  <rect x="26" y="260" width="708" height="76" rx="8" fill="#1E1B12" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="42" y="280" fill="#F59E0B" font-family="monospace" font-size="9.5" font-weight="700">OPERATOR WATCHPOINTS &amp; OPERATING ENVELOPE</text>
+  <text x="42" y="302" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">Maintain shaft alignment plumb within strict tolerances; monitor shaft vibration proximity probes (X-Y radial orbit); ensure</text>
+  <text x="42" y="320" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">turbine shaft seal prevents powerhouse flooding.</text>
+  </svg>

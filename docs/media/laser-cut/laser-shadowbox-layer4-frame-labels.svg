@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300mm" height="210mm" role="img" aria-label="LAYER 4 (FRONT FRAME): DENRYU 50 MW ENGRAVED BORDER">
+  <!-- RED #FF0000 = LASER VECTOR CUT | BLUE #0000FF = VECTOR ENGRAVE | MATERIAL: 3mm ACRYLIC / PLYWOOD -->
+  <rect x="10" y="10" width="280" height="190" fill="none" stroke="#FF0000" stroke-width="0.6"/><rect x="26" y="32" width="248" height="146" rx="4" fill="none" stroke="#FF0000" stroke-width="0.6"/><text x="150" y="25" text-anchor="middle" fill="none" stroke="#0000FF" stroke-width="0.4" font-family="monospace" font-size="9">DENRYU · 50 MW FRANCIS DIGITAL TWIN · 3mm ACRYLIC</text>
+  <text x="14" y="206" fill="#0000FF" font-family="monospace" font-size="4.5">LAYER 4 (FRONT FRAME): DENRYU 50 MW ENGRAVED BORDER · RED=CUT BLUE=ENGRAVE</text>
+</svg>

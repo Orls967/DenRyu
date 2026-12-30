@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410" role="img" aria-label="DENRYU Master 2D Cross-Section Schematic">
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2C3A" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#36C5D9"/>
+    </marker>
+    <marker id="arrWat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2589D8"/>
+    </marker>
+    <marker id="arrEng" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5B942"/>
+    </marker>
+    <marker id="arrWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    </defs>
+  <rect width="1000" height="410" fill="#0B1016"/>
+  <rect width="1000" height="410" fill="url(#bpGrid)" opacity="0.65"/>
+  <rect x="6" y="6" width="988" height="398" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <!-- Elevation Datum Lines -->
+  <line x1="18" y1="74" x2="982" y2="74" stroke="#2589D8" stroke-dasharray="5 4" stroke-opacity="0.45"/>
+  <text x="24" y="66" fill="#60B2F5" font-family="monospace" font-size="10">EL +86.0 m HEADWATER DATUM (FSL) · NET HEAD H ≈ 85.0 m</text>
+  <line x1="18" y1="336" x2="982" y2="336" stroke="#2589D8" stroke-dasharray="5 4" stroke-opacity="0.45"/>
+  <text x="24" y="396" fill="#697D91" font-family="monospace" font-size="10">EL -5.5 m TAILWATER DATUM (TWL) · MASS CONSERVED 100% · DENRYU UNIT 01 CROSS-SECTION</text>
+
+  <!-- Bedrock / Cutaway Ground Profile -->
+  <path d="M 18 320 L 200 320 L 268 320 L 420 265 L 515 365 L 982 365 L 982 385 L 18 385 Z" fill="#131C26" stroke="#2B3B4A" stroke-width="1"/>
+
+  <!-- SUBSYSTEM A: RESERVOIR & DAM -->
+  <g id="comp-reservoir" data-component-id="comp-reservoir">
+    <path d="M 20 74 L 204 74 L 204 205 L 194 316 L 20 316 Z" fill="#2589D8" fill-opacity="0.28" stroke="#2589D8" stroke-width="1.5"/>
+    <path d="M 24 88 Q 70 84 116 88 T 198 88" fill="none" stroke="#60B2F5" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="108" y="132" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="12" font-weight="600">RESERVOIR</text>
+    <text x="108" y="147" text-anchor="middle" fill="#60B2F5" font-family="monospace" font-size="9">E_p = ρVgH</text>
+  </g>
+  <g id="comp-dam" data-component-id="comp-dam">
+    <path d="M 204 54 L 234 54 L 274 316 L 194 316 L 204 205 Z" fill="#6D7680" fill-opacity="0.45" stroke="#9FB1C2" stroke-width="1.5"/>
+    <circle cx="222" cy="242" r="7" fill="#0B1016" stroke="#9FB1C2" stroke-width="1"/>
+    <text x="234" y="298" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="10" font-weight="600">DAM</text>
+  </g>
+  <g id="comp-spillway" data-component-id="comp-spillway">
+    <path d="M 232 58 Q 252 60 264 115 L 296 296 Q 304 312 320 304 L 320 316 L 274 316 L 234 68 Z" fill="#8C9BA8" fill-opacity="0.42" stroke="#C9D3DC" stroke-width="1.2"/>
+    <path d="M 228 54 A 18 18 0 0 1 246 68" fill="none" stroke="#F5B942" stroke-width="2.5"/>
+    <text x="275" y="50" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9">SPILLWAY</text>
+  </g>
+  <g id="comp-trash-rack" data-component-id="comp-trash-rack">
+    <rect x="184" y="144" width="16" height="40" rx="2" fill="#4E5E6E" stroke="#36C5D9" stroke-width="1.2"/>
+    <line x1="189" y1="146" x2="189" y2="182" stroke="#C9D3DC" stroke-width="1"/>
+    <line x1="194" y1="146" x2="194" y2="182" stroke="#C9D3DC" stroke-width="1"/>
+  </g>
+  <g id="comp-water-intake" data-component-id="comp-water-intake">
+    <path d="M 200 144 Q 214 152 232 154 L 232 174 Q 214 176 200 184 Z" fill="#36C5D9" fill-opacity="0.32" stroke="#36C5D9" stroke-width="1.2"/>
+  </g>
+  <g id="comp-intake-gate" data-component-id="comp-intake-gate">
+    <rect x="232" y="148" width="10" height="32" fill="#9FB1C2" stroke="#EEF4F8" stroke-width="1"/>
+    <line x1="237" y1="62" x2="237" y2="148" stroke="#C9D3DC" stroke-width="1.5"/>
+    <rect x="227" y="42" width="20" height="14" rx="2" fill="#202C37" stroke="#36C5D9" stroke-width="1"/>
+  </g>
+
+  <!-- SUBSYSTEM B: CONVEYANCE -->
+  <g id="comp-headrace" data-component-id="comp-headrace">
+    <rect x="244" y="155" width="76" height="18" fill="#4E5E6E" fill-opacity="0.55" stroke="#7E8F9F" stroke-width="1.2"/>
+    <text x="282" y="167" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="8.5">HEADRACE</text>
+  </g>
+  <g id="comp-pressure-tunnel" data-component-id="comp-pressure-tunnel">
+    <rect x="320" y="155" width="84" height="18" fill="#3D4E5E" fill-opacity="0.65" stroke="#7E8F9F" stroke-width="1.2"/>
+    <text x="362" y="167" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="8">TUNNEL</text>
+  </g>
+  <g id="comp-surge-tank" data-component-id="comp-surge-tank">
+    <rect x="392" y="64" width="24" height="92" rx="2" fill="#202C37" stroke="#9FB1C2" stroke-width="1.5"/>
+    <rect x="395" y="76" width="18" height="78" fill="#2589D8" fill-opacity="0.55"/>
+    <text x="404" y="56" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="9">SURGE TANK</text>
+  </g>
+  <g id="comp-penstock" data-component-id="comp-penstock">
+    <path d="M 404 156 L 420 156 L 512 276 L 512 296 L 496 296 L 404 173 Z" fill="#3D4E5E" fill-opacity="0.8" stroke="#36C5D9" stroke-width="1.4"/>
+    <line x1="414" y1="168" x2="496" y2="278" stroke="#2589D8" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrWat)"/>
+    <text x="470" y="216" fill="#EEF4F8" font-family="monospace" font-size="9.5" transform="rotate(52 470 216)">PENSTOCK</text>
+  </g>
+  <g id="comp-main-inlet-valve" data-component-id="comp-main-inlet-valve">
+    <rect x="504" y="272" width="24" height="28" rx="3" fill="#586878" stroke="#36C5D9" stroke-width="1.4"/>
+    <ellipse cx="516" cy="286" rx="3" ry="10" fill="#F5B942"/>
+  </g>
+
+  <!-- POWERHOUSE OUTLINE (Decorative) -->
+  <path d="M 526 98 L 664 98 L 664 365 L 526 365 Z" fill="#151E27" fill-opacity="0.5" stroke="#2B3B4A" stroke-dasharray="4 3"/>
+  <rect x="536" y="106" width="118" height="8" fill="#F5B942" fill-opacity="0.7"/>
+  <text x="595" y="92" text-anchor="middle" fill="#697D91" font-family="monospace" font-size="9">POWERHOUSE CUTAWAY</text>
+
+  <!-- SUBSYSTEM C: TURBINE -->
+  <g id="comp-spiral-casing" data-component-id="comp-spiral-casing">
+    <ellipse cx="585" cy="286" rx="44" ry="22" fill="#4E5E6E" fill-opacity="0.55" stroke="#9FB1C2" stroke-width="1.5"/>
+  </g>
+  <g id="comp-stay-vanes" data-component-id="comp-stay-vanes">
+    <rect x="551" y="274" width="8" height="24" fill="#7E8F9F" stroke="#EEF4F8" stroke-width="0.8"/>
+    <rect x="611" y="274" width="8" height="24" fill="#7E8F9F" stroke="#EEF4F8" stroke-width="0.8"/>
+  </g>
+  <g id="comp-guide-vanes" data-component-id="comp-guide-vanes">
+    <rect x="561" y="274" width="7" height="24" fill="#36C5D9" fill-opacity="0.7" stroke="#36C5D9" stroke-width="1"/>
+    <rect x="602" y="274" width="7" height="24" fill="#36C5D9" fill-opacity="0.7" stroke="#36C5D9" stroke-width="1"/>
+  </g>
+  <g id="comp-runner" data-component-id="comp-runner">
+    <path d="M 569 272 L 601 272 L 596 300 L 574 300 Z" fill="#B6C4D1" fill-opacity="0.7" stroke="#EEF4F8" stroke-width="1.2"/>
+  </g>
+  <g id="comp-runner-blades" data-component-id="comp-runner-blades">
+    <path d="M 573 276 Q 585 286 577 297 M 585 276 Q 593 286 585 297 M 596 276 Q 588 286 593 297" fill="none" stroke="#F5B942" stroke-width="2.2"/>
+  </g>
+  <g id="comp-main-shaft" data-component-id="comp-main-shaft">
+    <rect x="581" y="186" width="8" height="88" fill="#9AA8B5" stroke="#EEF4F8" stroke-width="1"/>
+  </g>
+  <g id="comp-draft-tube" data-component-id="comp-draft-tube">
+    <path d="M 574 300 L 596 300 L 600 326 Q 602 336 618 336 L 664 336 L 664 364 L 598 364 Q 570 364 570 330 Z" fill="#586878" fill-opacity="0.65" stroke="#9FB1C2" stroke-width="1.3"/>
+  </g>
+
+  <!-- SUBSYSTEM D: GENERATOR -->
+  <g id="comp-bearings" data-component-id="comp-bearings">
+    <rect x="564" y="210" width="42" height="16" rx="2" fill="#586776" stroke="#F5B942" stroke-width="1.2"/>
+  </g>
+  <g id="comp-generator-housing" data-component-id="comp-generator-housing">
+    <rect x="536" y="132" width="98" height="58" rx="4" fill="#2B3540" fill-opacity="0.7" stroke="#36C5D9" stroke-width="1.4"/>
+  </g>
+  <g id="comp-stator" data-component-id="comp-stator">
+    <rect x="544" y="140" width="82" height="42" fill="#46535F" stroke="#7E8F9F" stroke-width="1"/>
+  </g>
+  <g id="comp-stator-winding" data-component-id="comp-stator-winding">
+    <rect x="550" y="144" width="70" height="34" fill="#B86B35" fill-opacity="0.75" stroke="#F5B942" stroke-width="1"/>
+  </g>
+  <g id="comp-rotor" data-component-id="comp-rotor">
+    <rect x="559" y="147" width="52" height="28" fill="#8C9BA8" stroke="#EEF4F8" stroke-width="1"/>
+  </g>
+  <g id="comp-field-winding" data-component-id="comp-field-winding">
+    <rect x="564" y="151" width="42" height="20" fill="#C4773B" stroke="#F5B942" stroke-width="1"/>
+  </g>
+  <g id="comp-excitation-system" data-component-id="comp-excitation-system">
+    <rect x="572" y="114" width="26" height="18" rx="2" fill="#2A3644" stroke="#36C5D9" stroke-width="1.2"/>
+  </g>
+  <g id="comp-cooling-system" data-component-id="comp-cooling-system">
+    <rect x="634" y="140" width="18" height="40" rx="2" fill="#3A5166" stroke="#3FA6E6" stroke-width="1.2"/>
+  </g>
+
+  <!-- SUBSYSTEM E: ELECTRICAL TRANSMISSION -->
+  <g id="comp-generator-terminal" data-component-id="comp-generator-terminal">
+    <rect x="634" y="184" width="22" height="18" fill="#364454" stroke="#F5B942" stroke-width="1.2"/>
+  </g>
+  <g id="comp-busbar" data-component-id="comp-busbar">
+    <line x1="656" y1="190" x2="706" y2="190" stroke="#A4B0BB" stroke-width="4"/>
+    <line x1="656" y1="196" x2="706" y2="196" stroke="#F5B942" stroke-width="2"/>
+  </g>
+  <g id="comp-circuit-breaker" data-component-id="comp-circuit-breaker">
+    <rect x="706" y="178" width="26" height="28" rx="3" fill="#2B3540" stroke="#F5B942" stroke-width="1.6"/>
+    <line x1="712" y1="192" x2="726" y2="186" stroke="#32C786" stroke-width="2"/>
+  </g>
+  <g id="comp-step-up-transformer" data-component-id="comp-step-up-transformer">
+    <rect x="742" y="162" width="52" height="50" rx="3" fill="#4A5866" stroke="#F5B942" stroke-width="1.5"/>
+    <circle cx="760" cy="187" r="10" fill="none" stroke="#F5B942" stroke-width="1.8"/>
+    <circle cx="776" cy="187" r="10" fill="none" stroke="#36C5D9" stroke-width="1.8"/>
+    <text x="768" y="154" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="9">GSU 11/132kV</text>
+  </g>
+  <g id="comp-switchyard" data-component-id="comp-switchyard">
+    <rect x="804" y="160" width="56" height="52" rx="2" fill="#202C37" stroke="#7D8A97" stroke-width="1.4"/>
+    <path d="M 812 208 L 818 166 L 852 166 L 858 208 M 818 184 L 852 184" fill="none" stroke="#9FB1C2" stroke-width="1.3"/>
+    <text x="832" y="154" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="8.5">SWITCHYARD</text>
+  </g>
+  <g id="comp-transmission-line" data-component-id="comp-transmission-line">
+    <path d="M 886 212 L 896 122 L 906 212 M 880 144 L 912 144 M 886 168 L 906 168" fill="none" stroke="#9AA6B2" stroke-width="1.6"/>
+    <path d="M 852 168 Q 874 176 896 144 Q 920 166 948 156" fill="none" stroke="#F5B942" stroke-width="1.8" marker-end="url(#arrEng)"/>
+    <text x="896" y="114" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="8.5">132 kV ACSR</text>
+  </g>
+  <g id="comp-electrical-grid" data-component-id="comp-electrical-grid">
+    <rect x="942" y="144" width="40" height="62" rx="4" fill="#152822" stroke="#32C786" stroke-width="1.6"/>
+    <circle cx="962" cy="166" r="6" fill="#32C786"/>
+    <text x="962" y="192" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="9" font-weight="700">GRID</text>
+  </g>
+
+  <!-- SUBSYSTEM F: DISCHARGE -->
+  <g id="comp-draft-tube-outlet" data-component-id="comp-draft-tube-outlet">
+    <rect x="664" y="324" width="38" height="42" fill="#6D7680" fill-opacity="0.6" stroke="#9FB1C2" stroke-width="1.3"/>
+    <line x1="683" y1="324" x2="683" y2="366" stroke="#0B1016" stroke-width="2"/>
+  </g>
+  <g id="comp-tailrace" data-component-id="comp-tailrace">
+    <rect x="702" y="336" width="138" height="30" fill="#2589D8" fill-opacity="0.35" stroke="#2589D8" stroke-width="1.3"/>
+    <text x="771" y="355" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">TAILRACE</text>
+  </g>
+  <g id="comp-downstream-channel" data-component-id="comp-downstream-channel">
+    <rect x="840" y="338" width="140" height="28" fill="#1D6AA8" fill-opacity="0.35" stroke="#2589D8" stroke-width="1.3"/>
+    <text x="910" y="355" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="9.5">DOWNSTREAM RIVER</text>
+  </g>
+    
+</svg>

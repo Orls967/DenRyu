@@ -1,0 +1,6 @@
+{
+  "presetCount": 12,
+  "minDistanceM": 2.0,
+  "maxDistanceM": 300.0,
+  "defaultPreset": "cam-preset-full-plant"
+}

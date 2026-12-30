@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs><radialGradient id="dialBg" cx="50%" cy="42%" r="60%"><stop offset="0%" stop-color="#1A2634"/><stop offset="100%" stop-color="#0B1016"/></radialGradient></defs>
+  <circle cx="150" cy="150" r="144" fill="#151E27" stroke="#2B3B4A" stroke-width="3"/>
+  <circle cx="150" cy="150" r="134" fill="url(#dialBg)" stroke="#36C5D9" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M 73.63 230.37 A 108.00 108.00 0 0 1 69.47 82.03" fill="none" stroke="#EF4444" stroke-width="10" stroke-opacity="0.82"/>
+  <path d="M 69.47 82.03 A 108.00 108.00 0 0 1 202.24 59.48" fill="none" stroke="#F59E0B" stroke-width="10" stroke-opacity="0.82"/>
+  <path d="M 202.24 59.48 A 108.00 108.00 0 0 1 255.29 129.97" fill="none" stroke="#32C786" stroke-width="10" stroke-opacity="0.82"/>
+  <path d="M 255.29 129.97 A 108.00 108.00 0 0 1 226.37 230.37" fill="none" stroke="#F59E0B" stroke-width="10" stroke-opacity="0.82"/>
+  <line x1="82.1" y1="221.9" x2="68.0" y2="236.0" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="92.7" y="215.3" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">0</text>
+  <line x1="54.6" y1="164.7" x2="34.7" y2="167.0" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="69.5" y="167.1" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">20</text>
+  <line x1="78.4" y1="90.0" x2="63.5" y2="76.7" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="89.6" y="104.0" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">45</text>
+  <line x1="133.9" y1="59.4" x2="130.6" y2="39.6" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="136.4" y="78.1" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">65</text>
+  <line x1="196.4" y1="70.0" x2="206.1" y2="52.5" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="189.2" y="87.1" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">85</text>
+  <line x1="231.3" y1="102.9" x2="248.2" y2="92.3" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="218.6" y="114.9" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">100</text>
+  <line x1="245.4" y1="164.7" x2="265.3" y2="167.0" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="230.5" y="167.1" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">120</text>
+  <line x1="217.9" y1="221.9" x2="232.0" y2="236.0" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="207.3" y="215.3" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">140</text>
+  <circle cx="251.6" cy="90.2" r="4.5" fill="#36C5D9" stroke="#0B1016" stroke-width="1.5"/>
+  <text x="150" y="98" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Q / Q_BEP ENVELOPE</text>
+  <text x="150" y="218" text-anchor="middle" fill="#F1F5F9" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">103.4 %</text>
+  <text x="150" y="242" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">CAVITATION &amp; BEP ZONE</text>
+  <g id="needle" transform="rotate(424.4 150 154)">
+    <polygon points="150,56 145,170 155,170" fill="#F5B942" stroke="#0B1016" stroke-width="1"/>
+    <circle cx="150" cy="154" r="11" fill="#1E293B" stroke="#F5B942" stroke-width="3"/>
+  </g>
+</svg>

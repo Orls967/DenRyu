@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 648" width="420" height="648" role="img" aria-label="Runner flashcard">
+<rect width="420" height="648" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM C · comp-runner</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Runner</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Central rotating core inside the distributor throat</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">(comp-guide-vanes), bolted onto the bottom flange of</text>
+<text x="20" y="168" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">comp-main-shaft directly above comp-draft-tube.</text>
+<text x="20" y="199" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Convert the pressure energy and kinetic angular momentum of</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">incoming pressurized water into smooth mechanical shaft torque</text>
+<text x="20" y="253" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">and continuous rotational power.</text>
+<rect x="16" y="274" width="388" height="178" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="296" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="320" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Runner discharge diameter (D_2, illustrative ~2.4–2.8 m)</text>
+<text x="28" y="341" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• specific speed (N_s, medium-head Francis typically ~120–250</text>
+<text x="38" y="357" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">metric n_q equivalent ~35–75)</text>
+<text x="28" y="378" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• synchronous speed (250 rpm in DENRYU 50 Hz 24-pole</text>
+<text x="38" y="394" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">configuration)</text>
+<text x="28" y="415" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• runaway overspeed capability (~1.7–2.1× synchronous speed per</text>
+<text x="38" y="431" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">IEC/IEEE mechanical design margins)</text>
+<rect x="16" y="466" width="388" height="146" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="488" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="512" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Cavitation pitting on low-pressure suction side near trailing edge</text>
+<text x="28" y="533" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• high-cycle fatigue cracking at blade-to-crown/band fillets</text>
+<text x="38" y="549" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">(rotor-stator interaction pressure pulsations)</text>
+<text x="28" y="570" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• silt abrasion erosion</text>
+<text x="28" y="591" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• labyrinth seal wear increasing volumetric leakage loss</text>
+<text x="210" y="630" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "lang": "es",
+  "name": "Español",
+  "nav": {
+    "overview": "Resumen",
+    "anatomy": "Anatomía",
+    "journey": "Viaje Energético",
+    "simulator": "Simulador",
+    "insights": "Análisis",
+    "library": "Biblioteca Técnica"
+  },
+  "inspectorTabs": {
+    "overview": "Resumen",
+    "principle": "Principio",
+    "construction": "Construcción",
+    "operation": "Operación",
+    "relations": "Relaciones",
+    "parameters": "Parámetros",
+    "maintenance": "Fallas y Mant."
+  },
+  "controls": {
+    "run": "Ejecutar",
+    "pause": "Pausar",
+    "step": "Paso +1s",
+    "reset": "Reiniciar",
+    "netHead": "Salto Neto (H)",
+    "flow": "Caudal Solicitado (Q)",
+    "gate": "Apertura Directrices",
+    "load": "Demanda de Red"
+  }
+}

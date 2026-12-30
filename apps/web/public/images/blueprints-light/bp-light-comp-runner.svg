@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 729" width="840" height="729" role="img" aria-label="ISO 128 Print CAD Blueprint - Runner">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="729" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="701" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="689" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#0F766E" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">RUNNER — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: TURBINE  |  AKA: Francis Turbine Runner, Turbine Wheel</text>
+  <text x="808" y="39" text-anchor="end" fill="#0F766E" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-015</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-runner</text>
+
+  
+  <rect x="32" y="76" width="466" height="432" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+            <path d="M 132 126 Q 263 102 394 126 L 372 158 L 154 158 Z" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="2" />
+            <path d="M 154 158 L 190 158 Q 204 234 232 268 L 194 274 Q 166 232 154 158 Z" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2" />
+            <path d="M 372 158 L 336 158 Q 322 234 294 268 L 332 274 Q 360 232 372 158 Z" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2" />
+            <path d="M 242 158 Q 263 238 284 158 Z" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="2" />
+            <line x1="263" y1="90" x2="263" y2="432" stroke="#266CA9" stroke-dasharray="10 4 2 4" />
+            <path d="M 92 178 Q 198 182 236 304" fill="none" stroke="#124E89" stroke-width="2.4" marker-end="url(#arrDim)" transform="translate(0 16)" />
+            <path d="M 434 178 Q 328 182 290 304" fill="none" stroke="#124E89" stroke-width="2.4" marker-end="url(#arrDim)" transform="translate(0 16)" />
+            <line x1="132" y1="385" x2="394" y2="385" stroke="#266CA9" marker-start="url(#arrDim)" marker-end="url(#arrDim)" />
+            <text x="263" y="432" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">RUNNER Ø D₁ = 3.20 m · 15 DOUBLE-CURVED BLADES (CA6NM)</text>
+            <text x="263" y="100" text-anchor="middle" fill="#0F1E2E" font-family="monospace" font-size="9.5" font-weight="700">CROWN FLANGE</text>
+            <text x="418" y="303" fill="#B45309" font-family="monospace" font-size="9">BAND SHROUD</text>
+            
+
+  
+  <rect x="506" y="76" width="308" height="432" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#0F766E" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_Runner · R=1.8m</text>
+  
+            <rect x="514" y="128" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Runner discharge diameter</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Runner discharge diameter (D_2, illustrative</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">~2.4–2.8 m)</text>
+  <rect x="514" y="198" width="292" height="77" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="214" fill="#4A6075" font-family="monospace" font-size="8.8">specific speed</text>
+            <text x="524" y="232" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">specific speed (N_s, medium-head Francis</text>
+  <text x="524" y="246.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">typically ~120–250 metric n_q equivalent</text>
+  <text x="524" y="261" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">~35–75)</text>
+  <rect x="514" y="283" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="299" fill="#4A6075" font-family="monospace" font-size="8.8">synchronous speed</text>
+            <text x="524" y="317" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">synchronous speed (250 rpm in DENRYU 50 Hz</text>
+  <text x="524" y="331.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">24-pole configuration)</text>
+  <rect x="514" y="353" width="292" height="77" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="369" fill="#4A6075" font-family="monospace" font-size="8.8">runaway overspeed capability</text>
+            <text x="524" y="387" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">runaway overspeed capability (~1.7–2.1×</text>
+  <text x="524" y="401.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">synchronous speed per IEC/IEEE mechanical</text>
+  <text x="524" y="416" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">design margins)</text>
+  <text x="518" y="450" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="466" fill="#0F1E2E" font-family="sans-serif" font-size="10">Convert the pressure energy and kinetic angular</text>
+  <text x="524" y="480" fill="#0F1E2E" font-family="sans-serif" font-size="10">momentum of incoming pressurized water into smooth</text>
+  <text x="524" y="494" fill="#0F1E2E" font-family="sans-serif" font-size="10">mechanical shaft torque and continuous rotational power.</text>
+  <rect x="20" y="522" width="800" height="187" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="601" x2="820" y2="601" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="652" x2="820" y2="652" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="522" x2="480" y2="709" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="522" x2="650" y2="709" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="538" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="553" fill="#0F1E2E" font-family="sans-serif" font-size="10">Single-piece cast or fabricated/welded martensitic stainless steel (13Cr-4Ni / ASTM A743</text>
+  <text x="32" y="567.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">CA6NM) consisting of: (1) upper Crown (hub bolted to shaft), (2) lower Band (shroud ring</text>
+  <text x="32" y="581.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">encircling blade outer tips with labyrinth seal rings), and (3) 13–17 double-curved 3D Runner</text>
+  <text x="32" y="595.6" fill="#0F1E2E" font-family="sans-serif" font-size="10">Blades (comp-runner-blades) spanning between crown and band.</text>
+  <text x="32" y="617" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="632" fill="#0F1E2E" font-family="sans-serif" font-size="10">Central rotating core inside the distributor throat (comp-guide-vanes), bolted onto the bottom</text>
+  <text x="32" y="646.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">flange of comp-main-shaft directly above comp-draft-tube.</text>
+  <text x="32" y="668" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="682" fill="#124E89" font-family="monospace" font-size="9.5">turbineMechanicalPowerW, turbineTorqueNm, turbineEfficiency,</text>
+  <text x="32" y="695.5" fill="#124E89" font-family="monospace" font-size="9.5">rotationalSpeedRpm | stage-04-turbine-conversion</text>
+  <text x="492" y="538" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="553" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="617" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="632" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="668" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="682" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="538" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="553" fill="#0F766E" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-015</text>
+  <text x="662" y="617" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="632" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [0.0, -3.2, 0.0]</text>
+  <text x="662" y="668" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="682" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 15/36</text>
+</svg>

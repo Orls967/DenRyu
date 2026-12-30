@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "W3-DAT-014",
+  "plantId": "denryu-hydro-unit-01",
+  "title": "Challenge 02 \u2014 Severe Drought 22 m Floor",
+  "description": "Prolonged dry season drops net head to 22 m (below 25 m operating floor). Measure orifice flow cap and overall efficiency collapse.",
+  "input": {
+    "netHeadM": 22.0,
+    "requestedFlowRateM3s": 40.0,
+    "guideVaneOpeningPct": 85.0,
+    "turbineEfficiencyRef": 0.92,
+    "generatorEfficiencyRef": 0.975,
+    "requestedLoadW": 20000000,
+    "operatingCondition": "partial_load",
+    "efficiencyMode": "operating_curve"
+  },
+  "referenceOutput": {
+    "actualFlowRateM3s": 31.135318,
+    "hydraulicPowerMW": 6.71733,
+    "turbineMechanicalPowerMW": 5.549965,
+    "electricalGeneratedPowerMW": 5.037175,
+    "deliveredElectricalPowerMW": 5.037175,
+    "overallEfficiency": 0.749878,
+    "warningCodes": [
+      "FLOW_CONSTRAINED_BY_GATE_OR_HEAD",
+      "LOW_HEAD_OPERATING_LIMIT",
+      "INSUFFICIENT_GENERATION_FOR_LOAD"
+    ]
+  },
+  "learningObjectives": [
+    "Identify LOW_HEAD_OPERATING_LIMIT trigger",
+    "Calculate Q_avail = 72 * 0.85 * sqrt(22/85)"
+  ]
+}

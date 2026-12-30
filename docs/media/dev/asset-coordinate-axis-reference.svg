@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" rx="8" fill="#0B1016" stroke="#36C5D9" stroke-width="2"/>
+  <text x="24" y="34" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">DENRYU 3D Coordinate Axis Standard (ASSET_GUIDELINES.md §1)</text>
+  <line x1="260" y1="220" x2="260" y2="76" stroke="#32C786" stroke-width="4"/><polygon points="260,68 252,84 268,84" fill="#32C786"/>
+  <text x="274" y="88" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">+Y UP (Elevation / Generator Shaft Axis)</text>
+  <line x1="260" y1="220" x2="540" y2="220" stroke="#EF4444" stroke-width="4"/><polygon points="548,220 532,212 532,228" fill="#EF4444"/>
+  <text x="530" y="205" text-anchor="end" fill="#EF4444" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">+X DOWNSTREAM (Tailrace Flow →)</text>
+  <line x1="260" y1="220" x2="90" y2="220" stroke="#2589D8" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="90" y="205" fill="#60B2F5" font-family="JetBrains Mono, monospace" font-size="11">−X UPSTREAM (Reservoir)</text>
+  <line x1="260" y1="220" x2="170" y2="306" stroke="#36C5D9" stroke-width="4"/><polygon points="164,312 180,308 170,296" fill="#36C5D9"/>
+  <text x="192" y="318" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">+Z RIGHT / SOUTH (Front Cutaway Camera)</text>
+  <circle cx="260" cy="220" r="8" fill="#F5B942"/><text x="274" y="242" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="11">Origin (0, 0, 0) = Francis Runner Center · 1 unit = 1 meter</text>
+</svg>

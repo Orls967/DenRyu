@@ -1,0 +1,37 @@
+id,official_name,subsystem_id,elevation_m,supports_runner_modes,param_count
+comp-reservoir,Reservoir,sub-reservoir-dam,86.0,False,4
+comp-dam,Dam,sub-reservoir-dam,88.0,False,4
+comp-water-intake,Water Intake,sub-reservoir-dam,62.0,False,3
+comp-trash-rack,Trash Rack,sub-reservoir-dam,62.0,False,3
+comp-intake-gate,Intake Gate,sub-reservoir-dam,64.0,False,3
+comp-spillway,Spillway,sub-reservoir-dam,85.0,False,4
+comp-headrace,Headrace,sub-water-conveyance,62.0,False,4
+comp-pressure-tunnel,Pressure Tunnel,sub-water-conveyance,62.0,False,4
+comp-surge-tank,Surge Tank,sub-water-conveyance,76.0,False,3
+comp-penstock,Penstock,sub-water-conveyance,32.0,False,4
+comp-main-inlet-valve,Main Inlet Valve,sub-water-conveyance,0.0,False,3
+comp-spiral-casing,Spiral Casing,sub-turbine,0.0,False,3
+comp-stay-vanes,Stay Vanes,sub-turbine,0.0,False,2
+comp-guide-vanes,Guide Vanes / Wicket Gates,sub-turbine,0.0,False,3
+comp-runner,Runner,sub-turbine,0.0,True,4
+comp-runner-blades,Runner Blades,sub-turbine,0.0,True,3
+comp-main-shaft,Main Shaft,sub-turbine,5.2,False,4
+comp-draft-tube,Draft Tube,sub-turbine,-3.8,False,3
+comp-rotor,Rotor,sub-generator,10.0,False,4
+comp-stator,Stator,sub-generator,10.0,False,4
+comp-field-winding,Field Winding,sub-generator,10.0,False,3
+comp-stator-winding,Stator Winding,sub-generator,10.0,False,4
+comp-excitation-system,Excitation System,sub-generator,14.5,False,3
+comp-bearings,Bearings,sub-generator,7.5,False,3
+comp-cooling-system,Cooling System,sub-generator,10.2,False,3
+comp-generator-housing,Generator Housing,sub-generator,10.5,False,3
+comp-generator-terminal,Generator Terminal,sub-electrical-transmission,9.8,False,4
+comp-busbar,Busbar,sub-electrical-transmission,9.8,False,4
+comp-circuit-breaker,Circuit Breaker,sub-electrical-transmission,9.8,False,4
+comp-step-up-transformer,Step-Up Transformer,sub-electrical-transmission,10.5,False,4
+comp-switchyard,Switchyard,sub-electrical-transmission,11.5,False,4
+comp-transmission-line,Transmission Line,sub-electrical-transmission,17.0,False,4
+comp-electrical-grid,Electrical Grid,sub-electrical-transmission,17.0,False,4
+comp-draft-tube-outlet,Draft Tube Outlet,sub-discharge,-5.3,False,2
+comp-tailrace,Tailrace,sub-discharge,-5.3,False,3
+comp-downstream-channel,Downstream Channel,sub-discharge,-5.5,False,2

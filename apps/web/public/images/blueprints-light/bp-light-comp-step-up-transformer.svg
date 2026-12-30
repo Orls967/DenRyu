@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 676" width="840" height="676" role="img" aria-label="ISO 128 Print CAD Blueprint - Step-Up Transformer">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="676" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="648" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="636" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#9A3412" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">STEP-UP TRANSFORMER — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: ELECTRICAL TRANSMISSION  |  AKA: Generator Step-Up Transformer (GSU), Main Po</text>
+  <text x="808" y="39" text-anchor="end" fill="#9A3412" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-030</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-step-up-transformer</text>
+
+  
+  <rect x="32" y="76" width="466" height="384" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+            <rect x="118" y="120" width="234" height="228" rx="4" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="2.2" />
+            <rect x="156" y="142" width="158" height="182" fill="none" stroke="#0F1E2E" stroke-width="12" />
+            <line x1="235" y1="142" x2="235" y2="324" stroke="#0F1E2E" stroke-width="12" />
+            <rect x="142" y="162" width="28" height="142" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8" /><rect x="221" y="162" width="28" height="142" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8" /><rect x="300" y="162" width="28" height="142" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8" />
+            <rect x="162" y="86" width="12" height="34" fill="#FFFFFF" stroke="#124E89" stroke-width="1.6" /><rect x="229" y="86" width="12" height="34" fill="#FFFFFF" stroke="#124E89" stroke-width="1.6" /><rect x="296" y="86" width="12" height="34" fill="#FFFFFF" stroke="#124E89" stroke-width="1.6" />
+            <rect x="366" y="144" width="66" height="180" fill="#E4EFF8" stroke="#124E89" stroke-width="1.8" />
+            <text x="399" y="234" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="9.5" font-weight="700">ONAF</text>
+            <text x="399" y="264" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="9">RADS</text>
+            <text x="263" y="378" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">60 MVA · 11 kV (Δ) / 132 kV (YNd11) · 3-PHASE CORE</text>
+            
+
+  
+  <rect x="506" y="76" width="308" height="384" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#9A3412" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_StepUpTransformer · R=4.5m</text>
+  
+            <rect x="514" y="128" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">MVA rating</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">MVA rating (illustrative 50–55 MVA class</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">matching ~45 MW at 0.85–0.90 power factor)</text>
+  <rect x="514" y="198" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="214" fill="#4A6075" font-family="monospace" font-size="8.8">voltage ratio</text>
+            <text x="524" y="232" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">voltage ratio (illustrative 11 kV / 132 kV</text>
+  <text x="524" y="246.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">or 11 kV / 220 kV, plant-dependent)</text>
+  <rect x="514" y="268" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="284" fill="#4A6075" font-family="monospace" font-size="8.8">impedance %Z</text>
+            <text x="524" y="302" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">impedance %Z (~10–14% typical)</text>
+            
+            <rect x="514" y="322" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="338" fill="#4A6075" font-family="monospace" font-size="8.8">cooling class</text>
+            <text x="524" y="356" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">cooling class (ONAN/ONAF)</text>
+            
+  <text x="518" y="388" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="404" fill="#0F1E2E" font-family="sans-serif" font-size="10">Transform generated medium-voltage, high-current AC</text>
+  <text x="524" y="418" fill="#0F1E2E" font-family="sans-serif" font-size="10">(~11 kV) into high-voltage, low-current AC (~110–220 kV</text>
+  <text x="524" y="432" fill="#0F1E2E" font-family="sans-serif" font-size="10">class) so bulk power transmits long distances with</text>
+  <text x="524" y="446" fill="#0F1E2E" font-family="sans-serif" font-size="10">drastically reduced I^2R line losses.</text>
+  <rect x="20" y="474" width="800" height="182" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="567" x2="820" y2="567" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="618" x2="820" y2="618" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="474" x2="480" y2="656" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="474" x2="650" y2="656" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="490" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="505" fill="#0F1E2E" font-family="sans-serif" font-size="10">Three-limb grain-oriented electrical steel core, concentric copper primary (Delta) and</text>
+  <text x="32" y="519.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">secondary (Wye-grounded) windings, thermally upgraded Kraft paper insulation immersed in</text>
+  <text x="32" y="533.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">insulating mineral or ester transformer oil inside a heavy welded steel tank, external radiator</text>
+  <text x="32" y="547.6" fill="#0F1E2E" font-family="sans-serif" font-size="10">fin banks with cooling fans (ONAN/ONAF), conservator expansion tank with Buchholz gas</text>
+  <text x="32" y="561.8" fill="#0F1E2E" font-family="sans-serif" font-size="10">relay, HV porcelain/composite condenser bushings, and fire-containment oil pit.</text>
+  <text x="32" y="583" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="598" fill="#0F1E2E" font-family="sans-serif" font-size="10">Concrete outdoor transformer bay immediately outside the powerhouse wall, between the</text>
+  <text x="32" y="612.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">generator busbar exit and comp-switchyard.</text>
+  <text x="32" y="634" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="648" fill="#124E89" font-family="monospace" font-size="9.5">deliveredElectricalPowerW  |  stage-07-voltage-transformation</text>
+
+  <text x="492" y="490" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="505" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="583" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="598" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="634" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="648" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="490" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="505" fill="#9A3412" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-030</text>
+  <text x="662" y="583" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="598" fill="#0F1E2E" font-family="monospace" font-size="9.5">YES · [0.0, 0.0, 0.0]</text>
+  <text x="662" y="634" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="648" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 30/36</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 596" width="420" height="596" role="img" aria-label="Excitation System flashcard">
+<rect width="420" height="596" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM D · comp-excitation-system</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Excitation System</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Auxiliary floor cubicle beside/above the generator housing plus</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">collector slip-ring brush gear (or brushless exciter assembly) on top</text>
+<text x="20" y="168" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">of the shaft.</text>
+<text x="20" y="199" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Supply regulated DC current to comp-field-winding and</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">automatically control terminal voltage, reactive power factor, and</text>
+<text x="20" y="253" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">transient power-system stability via the Automatic Voltage Regulator</text>
+<text x="20" y="270" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">(AVR) and Power System Stabilizer (PSS).</text>
+<rect x="16" y="291" width="388" height="125" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="313" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="337" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Ceiling voltage ratio (typically 1.6–2.0× rated field voltage for</text>
+<text x="38" y="353" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">transient grid stability)</text>
+<text x="28" y="374" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• response time (&lt; 50 ms for static thyristor systems)</text>
+<text x="28" y="395" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• DC field current rating</text>
+<rect x="16" y="430" width="388" height="130" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="452" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="476" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Carbon brush arcing/rapid wear on collector rings</text>
+<text x="28" y="497" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• thyristor bridge fuse failure or cooling fan fault</text>
+<text x="28" y="518" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• AVR feedback PT loss causing dangerous over-excitation trip</text>
+<text x="28" y="539" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• field breaker contact welding</text>
+<text x="210" y="578" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

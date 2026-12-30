@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 732 336" width="732" height="336" role="img" aria-label="Educational Comparison — Stator Winding">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B121B" />
+      <stop offset="100%" stop-color="#131E2C" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5B942" />
+      <stop offset="100%" stop-color="#2589D8" />
+    </linearGradient>
+    <pattern id="gridPat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2D3E" stroke-width="0.6" opacity="0.5" />
+    </pattern>
+  </defs>
+  <rect width="732" height="336" rx="12" fill="url(#bgGrad)" />
+  <rect width="732" height="336" rx="12" fill="url(#gridPat)" />
+  <rect x="0.75" y="0.75" width="730.5" height="334.5" rx="11.5" fill="none" stroke="#25364A" stroke-width="1.5" />
+  <rect x="0" y="0" width="732" height="4" rx="2" fill="url(#accentGrad)" />
+  <text x="24" y="34" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">EDUCATIONAL TAKEAWAY  •  22/36  •  SUB D — SYNCHRONOUS GENERATOR</text>
+  <text x="24" y="64" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">Stator Winding</text>
+  <rect x="24" y="88" width="332" height="202" rx="10" fill="#0E1B2A" stroke="#10B981" stroke-width="1.2" />
+  <rect x="24" y="88" width="332" height="32" rx="10" fill="#10B981" fill-opacity="0.16" />
+  <text x="42" y="109" fill="#34D399" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">REAL-WORLD HYDROPOWER PHYSICS</text>
+  <text x="42" y="146" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">Why stator carries the high power instead of the</text>
+  <text x="42" y="166" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">rotor: Putting 11 kV and thousands of amperes on</text>
+  <text x="42" y="186" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">the stationary stator avoids pushing gigantic power</text>
+  <text x="42" y="206" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">currents through sliding carbon brushes—only</text>
+  <text x="42" y="226" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">modest DC excitation current goes to the spinning</text>
+  <text x="42" y="246" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">rotor!</text>
+  <rect x="376" y="88" width="332" height="202" rx="10" fill="#0E1B2A" stroke="#F5B942" stroke-width="1.2" />
+  <rect x="376" y="88" width="332" height="32" rx="10" fill="#F5B942" fill-opacity="0.16" />
+  <text x="394" y="109" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">DENRYU DIGITAL TWIN REPRESENTATION</text>
+  <text x="394" y="146" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">Stationary conductors carrying high-</text>
+  <text x="394" y="166" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">voltage alternating current (e.g.,</text>
+  <text x="394" y="186" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">10.5–13.8 kV line-to-line typical</text>
+  <text x="394" y="206" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">medium-high hydro generator class) out</text>
+  <text x="394" y="226" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">via collector phase rings to comp-</text>
+  <text x="394" y="246" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">generator-terminal.</text>
+
+  <text x="24" y="316" fill="#64748B" font-family="JetBrains Mono,monospace" font-size="10">ID: comp-stator-winding  •  Transparent educational abstraction boundary (Model Fidelity Policy)</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="FRANCIS HYDROFOIL BLADE PRESSURE COEFFICIENT (C_p) DISTRIBUTION">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">FRANCIS HYDROFOIL BLADE PRESSURE COEFFICIENT (C_p) DISTRIBUTION</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Pressure difference across Pressure Side (PS) vs Suction Side (SS) generates runner shaft torque T</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-005 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">C_p = (p - p_2) / (½ρW²)</text>
+  
+        <rect x="74" y="100" width="752" height="270" fill="#0F1822" stroke="#2B3C4E"/>
+        <line x1="74" y1="322" x2="826" y2="322" stroke="#EF4444" stroke-dasharray="6 4" stroke-width="1.8"/>
+        <polyline points="74.0,162.2 89.3,163.9 104.7,165.9 120.0,168.1 135.4,170.4 150.7,172.7 166.1,175.2 181.4,177.7 196.8,180.3 212.1,182.9 227.5,185.6 242.8,188.3 258.2,191.1 273.5,193.9 288.9,196.7 304.2,199.5 319.6,202.4 334.9,205.3 350.2,208.2 365.6,211.2 380.9,214.2 396.3,217.2 411.6,220.2 427.0,223.2 442.3,226.3 457.7,229.4 473.0,232.5 488.4,235.6 503.7,238.7 519.1,241.9 534.4,245.0 549.8,248.2 565.1,251.4 580.4,254.6 595.8,257.8 611.1,261.1 626.5,264.3 641.8,267.6 657.2,270.9 672.5,274.2 687.9,277.5 703.2,280.8 718.6,284.1 733.9,287.5 749.3,290.8 764.6,294.2 780.0,297.6 795.3,301.0 810.7,304.4 826.0,307.8" fill="none" stroke="#F5B942" stroke-width="3"/>
+        <polyline points="74.0,255.8 89.3,273.4 104.7,284.8 120.0,294.4 135.4,302.9 150.7,310.5 166.1,317.3 181.4,323.5 196.8,329.1 212.1,334.2 227.5,338.7 242.8,342.7 258.2,346.3 273.5,349.5 288.9,352.2 304.2,354.6 319.6,356.5 334.9,358.1 350.2,359.4 365.6,360.3 380.9,360.9 396.3,361.2 411.6,361.2 427.0,360.9 442.3,360.4 457.7,359.6 473.0,358.6 488.4,357.3 503.7,355.9 519.1,354.2 534.4,352.4 549.8,350.4 565.1,348.2 580.4,345.9 595.8,343.4 611.1,340.8 626.5,338.1 641.8,335.3 657.2,332.4 672.5,329.4 687.9,326.4 703.2,323.3 718.6,320.1 733.9,316.9 749.3,313.7 764.6,310.4 780.0,307.2 795.3,303.9 810.7,300.6 826.0,297.4" fill="none" stroke="#36C5D9" stroke-width="3"/>
+        <text x="440" y="182" fill="#F5B942" font-family="monospace" font-size="11.5" font-weight="700">PRESSURE SIDE (PS) — High Static Pressure</text>
+        <text x="350" y="284" fill="#36C5D9" font-family="monospace" font-size="11.5" font-weight="700">SUCTION SIDE (SS) — Low Pressure Cavitation Watchpoint</text>
+        <text x="816" y="315" text-anchor="end" fill="#EF4444" font-family="monospace" font-size="10">VAPOR PRESSURE THRESHOLD (p_v ≈ 2.3 kPa @ 20°C)</text>
+        <text x="450" y="398" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10.5">NORMALIZED BLADE CHORD (0.0 LEADING EDGE → 1.0 TRAILING EDGE)</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-005</text>
+</svg>

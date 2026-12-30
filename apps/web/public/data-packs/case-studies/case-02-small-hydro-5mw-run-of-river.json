@@ -1,0 +1,15 @@
+{
+  "id": "case-02-small-hydro-5mw-run-of-river",
+  "name": "Small Run-of-River Francis (5 MW)",
+  "turbineType": "francis",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 42.0,
+    "ratedFlowRateM3s": 14.5,
+    "ratedElectricalMW": 5.0,
+    "gridFrequencyHz": 50,
+    "poleCount": 12,
+    "synchronousSpeedRpm": 500.0
+  },
+  "comparisonNotes": "Diversion weir run-of-river plant without large reservoir."
+}

@@ -1,0 +1,12 @@
+{
+  "ruleIds": [
+    "diag-shutdown",
+    "diag-bep-optimal",
+    "diag-part-load-swirl",
+    "diag-high-flow-off-bep",
+    "diag-loss-split",
+    "diag-gate-constrained",
+    "diag-grid-deficit",
+    "diag-grid-reserve"
+  ]
+}

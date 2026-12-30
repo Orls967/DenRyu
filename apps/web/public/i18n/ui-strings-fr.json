@@ -1,0 +1,31 @@
+{
+  "lang": "fr",
+  "name": "Français",
+  "nav": {
+    "overview": "Aperçu",
+    "anatomy": "Anatomie",
+    "journey": "Chaîne d'Énergie",
+    "simulator": "Simulateur",
+    "insights": "Analyses",
+    "library": "Bibliothèque"
+  },
+  "inspectorTabs": {
+    "overview": "Aperçu",
+    "principle": "Principe",
+    "construction": "Construction",
+    "operation": "Fonctionnement",
+    "relations": "Relations",
+    "parameters": "Paramètres",
+    "maintenance": "Maintenance"
+  },
+  "controls": {
+    "run": "Démarrer",
+    "pause": "Pause",
+    "step": "Pas +1s",
+    "reset": "Réinitialiser",
+    "netHead": "Chute Nette (H)",
+    "flow": "Débit Demandé (Q)",
+    "gate": "Ouverture Directrices",
+    "load": "Charge Réseau"
+  }
+}

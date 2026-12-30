@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "modelUrl": "models/ar/ar-tabletop-dam-spillway-1-200.glb",
+  "title": "Gravity Dam & 3-Bay Spillway 1:200",
+  "tabletopScale": "1:200",
+  "maxSpanMeters": 0.45,
+  "fileSizeBytes": 12264,
+  "arPlacement": "floor_or_table",
+  "groundOriginY": 0,
+  "hotspots": [
+    {
+      "slot": "hotspot-fsl",
+      "pos": [
+        -0.14,
+        0.2,
+        0
+      ],
+      "label": "Headwater EL +86 m"
+    },
+    {
+      "slot": "hotspot-tainter",
+      "pos": [
+        0.05,
+        0.22,
+        0
+      ],
+      "label": "3 Radial Tainter Gates"
+    }
+  ],
+  "triangles": 180
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://denryu.local/schemas/schema-component.json",
+  "title": "DENRYU ComponentMetadata",
+  "type": "object",
+  "required": [
+    "id",
+    "officialName",
+    "subsystemId",
+    "physicalLocation",
+    "purpose",
+    "engineeringParameters"
+  ],
+  "properties": {
+    "id": {
+      "description": "Canonical DENRYU field 'id'"
+    },
+    "officialName": {
+      "description": "Canonical DENRYU field 'officialName'"
+    },
+    "subsystemId": {
+      "description": "Canonical DENRYU field 'subsystemId'"
+    },
+    "physicalLocation": {
+      "description": "Canonical DENRYU field 'physicalLocation'"
+    },
+    "purpose": {
+      "description": "Canonical DENRYU field 'purpose'"
+    },
+    "engineeringParameters": {
+      "description": "Canonical DENRYU field 'engineeringParameters'"
+    }
+  }
+}

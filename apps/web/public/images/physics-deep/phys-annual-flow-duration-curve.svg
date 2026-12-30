@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="HYDROLOGICAL FLOW-DURATION CURVE (FDC) &amp; ANNUAL ENERGY (GWh)">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">HYDROLOGICAL FLOW-DURATION CURVE (FDC) &amp; ANNUAL ENERGY (GWh)</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Integrates seasonal river discharge exceedance probability against DENRYU&#x27;s 72 m³/s design capacity</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-021 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">E_yr = ∫₀⁸⁷⁶⁰ P_e(Q(t)) dt ≈ 245 GWh</text>
+  
+        <rect x="74" y="100" width="752" height="270" fill="#0F1822" stroke="#2B3C4E"/>
+        <polygon points="74,370 74.0,179.2 89.3,179.2 104.7,179.2 120.0,179.2 135.4,179.2 150.7,179.2 166.1,184.2 181.4,193.4 196.8,201.9 212.1,209.9 227.5,217.5 242.8,224.6 258.2,231.2 273.5,237.4 288.9,243.3 304.2,248.8 319.6,253.9 334.9,258.8 350.2,263.3 365.6,267.6 380.9,271.6 396.3,275.3 411.6,278.9 427.0,282.2 442.3,285.3 457.7,288.2 473.0,291.0 488.4,293.5 503.7,295.9 519.1,298.2 534.4,300.3 549.8,302.3 565.1,304.2 580.4,306.0 595.8,307.6 611.1,309.2 626.5,310.6 641.8,312.0 657.2,313.3 672.5,314.5 687.9,315.6 703.2,316.7 718.6,317.7 733.9,318.6 749.3,319.5 764.6,320.3 780.0,321.1 795.3,321.8 810.7,322.5 826.0,323.1 826,370" fill="#2589D8" fill-opacity="0.30"/>
+        <polyline points="74.0,115.6 89.3,128.9 104.7,141.4 120.0,153.2 135.4,164.2 150.7,174.5 166.1,184.2 181.4,193.4 196.8,201.9 212.1,209.9 227.5,217.5 242.8,224.6 258.2,231.2 273.5,237.4 288.9,243.3 304.2,248.8 319.6,253.9 334.9,258.8 350.2,263.3 365.6,267.6 380.9,271.6 396.3,275.3 411.6,278.9 427.0,282.2 442.3,285.3 457.7,288.2 473.0,291.0 488.4,293.5 503.7,295.9 519.1,298.2 534.4,300.3 549.8,302.3 565.1,304.2 580.4,306.0 595.8,307.6 611.1,309.2 626.5,310.6 641.8,312.0 657.2,313.3 672.5,314.5 687.9,315.6 703.2,316.7 718.6,317.7 733.9,318.6 749.3,319.5 764.6,320.3 780.0,321.1 795.3,321.8 810.7,322.5 826.0,323.1" fill="none" stroke="#36C5D9" stroke-width="3"/>
+        <line x1="74" y1="180" x2="826" y2="180" stroke="#F5B942" stroke-dasharray="6 4" stroke-width="2"/>
+        <text x="816" y="172" text-anchor="end" fill="#F5B942" font-family="monospace" font-size="10.5">UNIT MAX CAPACITY Q_max = 72 m³/s (Spill Above)</text>
+        <text x="340" y="294" fill="#EEF4F8" font-family="monospace" font-size="12" font-weight="700">UTILIZED ANNUAL TURBINE ENERGY (~245 GWh/yr)</text>
+        <text x="150" y="136" fill="#EF4444" font-family="monospace" font-size="10">SPILLWAY FLOOD BYPASS</text>
+        <text x="450" y="398" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10.5">EXCEEDANCE PROBABILITY (% OF YEAR: 0% WETTEST → 100% DRIEST)</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-021</text>
+</svg>

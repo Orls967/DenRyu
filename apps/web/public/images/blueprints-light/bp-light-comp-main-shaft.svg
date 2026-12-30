@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 653" width="840" height="653" role="img" aria-label="ISO 128 Print CAD Blueprint - Main Shaft">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="653" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="625" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="613" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#0F766E" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">MAIN SHAFT — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: TURBINE  |  AKA: Turbine-Generator Shaft, Vertical Drive Shaf</text>
+  <text x="808" y="39" text-anchor="end" fill="#0F766E" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-017</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-main-shaft</text>
+
+  
+  <rect x="32" y="76" width="466" height="370" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+        <rect x="236" y="88" width="54" height="292" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2.2" />
+        <rect x="210" y="138" width="106" height="22" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="1.8" />
+        <rect x="176" y="192" width="174" height="44" fill="#F4F8FC" stroke="#124E89" stroke-width="2" />
+        <rect x="210" y="318" width="106" height="22" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="1.8" />
+        <line x1="263" y1="76" x2="263" y2="392" stroke="#266CA9" stroke-dasharray="10 4 2 4" />
+        <text x="366" y="154" fill="#0F1E2E" font-family="monospace" font-size="9.5">UPPER GUIDE BEARING</text>
+        <text x="366" y="218" fill="#124E89" font-family="monospace" font-size="9.5">THRUST BEARING / COOLER</text>
+        <text x="366" y="334" fill="#0F1E2E" font-family="monospace" font-size="9.5">TURBINE COUPLING FLANGE</text>
+        <text x="116" y="256" text-anchor="middle" fill="#B45309" font-family="monospace" font-size="9.5">SHAFT Ø 0.95 m</text>
+        
+
+  
+  <rect x="506" y="76" width="308" height="370" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#0F766E" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_MainShaft · R=4.5m</text>
+  
+            <rect x="514" y="128" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Shaft torque</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Shaft torque (T = P_m / ω, e.g., ~1.74 MN·m</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">at 45.5 MW, 250 rpm)</text>
+  <rect x="514" y="198" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="214" fill="#4A6075" font-family="monospace" font-size="8.8">outer diameter</text>
+            <text x="524" y="232" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">outer diameter (illustrative ~0.65–0.80 m</text>
+  <text x="524" y="246.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">solid or hollow-bored)</text>
+  <rect x="514" y="268" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="284" fill="#4A6075" font-family="monospace" font-size="8.8">mechanical shaft seal leakage tolerance</text>
+  <text x="524" y="302" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">mechanical shaft seal leakage tolerance</text>
+  <rect x="514" y="322" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="338" fill="#4A6075" font-family="monospace" font-size="8.8">lateral runout tolerance</text>
+            <text x="524" y="356" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">lateral runout tolerance (&lt; 0.05 mm).</text>
+            
+  <text x="518" y="388" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="404" fill="#0F1E2E" font-family="sans-serif" font-size="10">Transmit mechanical torque and rotational power reliably</text>
+  <text x="524" y="418" fill="#0F1E2E" font-family="sans-serif" font-size="10">from the submerged turbine runner to the generator rotor</text>
+  <text x="524" y="432" fill="#0F1E2E" font-family="sans-serif" font-size="10">while carrying axial hydraulic thrust and shaft weight.</text>
+  <rect x="20" y="460" width="800" height="173" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="525" x2="820" y2="525" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="576" x2="820" y2="576" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="460" x2="480" y2="633" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="460" x2="650" y2="633" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="476" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="491" fill="#0F1E2E" font-family="sans-serif" font-size="10">Heavy forged alloy steel (e.g., AISI 4140 / 34CrNiMo6 class) machined with integral forged</text>
+  <text x="32" y="505.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">coupling flanges joined by precision fitted tension bolts, replaceable stainless shaft sleeve</text>
+  <text x="32" y="519.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">through the turbine shaft seal, and polished bearing journals.</text>
+  <text x="32" y="541" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="556" fill="#0F1E2E" font-family="sans-serif" font-size="10">Vertical central axis extending from the Francis runner hub upward through the turbine head</text>
+  <text x="32" y="570.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">cover seal, intermediate flange coupling, and generator thrust/guide bearings to comp-rotor.</text>
+  <text x="32" y="592" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="606" fill="#124E89" font-family="monospace" font-size="9.5">turbineTorqueNm, turbineMechanicalPowerW, rotationalSpeedRpm |</text>
+  <text x="32" y="619.5" fill="#124E89" font-family="monospace" font-size="9.5">stage-05-mechanical-transmission</text>
+  <text x="492" y="476" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="491" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="541" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="556" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="592" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="606" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="476" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="491" fill="#0F766E" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-017</text>
+  <text x="662" y="541" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="556" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [0.0, 2.0, 0.0]</text>
+  <text x="662" y="592" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="606" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 17/36</text>
+</svg>

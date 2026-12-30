@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "CAD X-Ray Blueprint Inspection",
+  "shader": "shaders/w5/denryu-fresnel-selection-outline.glsl",
+  "uniforms": {
+    "uIntensity": 1.35,
+    "wireframeOverlay": true,
+    "opacity": 0.42
+  }
+}

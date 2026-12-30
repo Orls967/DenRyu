@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" role="img" aria-label="SUBSYSTEM E: IPB BUSBAR, BREAKER, 60 MVA GSU TRANSFORMER &amp; 132 kV SWITCHYARD 3-View Orthographic Plate">
+  <defs>
+    <pattern id="isoGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#E6EDF4" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2"/>
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="850" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1168" height="818" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.5"/>
+  <rect x="24" y="24" width="1152" height="802" fill="none" stroke="#0F1E2E" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="24" y="24" width="1152" height="54" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1.2"/>
+  <rect x="24" y="24" width="12" height="54" fill="#9A3412"/>
+  <text x="50" y="48" fill="#0F1E2E" font-family="sans-serif" font-size="18" font-weight="700">SUBSYSTEM E: IPB BUSBAR, BREAKER, 60 MVA GSU TRANSFORMER &amp; 132 kV SWITCHYARD</text>
+  <text x="50" y="68" fill="#4A6075" font-family="monospace" font-size="11">11 kV (Δ) → 132 kV (YNd11) · SF₆ Live-Tank Breakers · Overhead ACSR Transmission</text>
+  <text x="1162" y="47" text-anchor="end" fill="#9A3412" font-family="monospace" font-size="14" font-weight="700">W3-ORT-005</text>
+  <text x="1162" y="66" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="10">ISO 128 3-VIEW ORTHOGRAPHIC PLATE</text>
+
+  <!-- View 1: Front Elevation (+Z) -->
+  <g transform="translate(36, 92)">
+    <rect width="560" height="330" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="230" height="24" fill="#9A3412"/>
+    <text x="12" y="16" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">1. FRONT ELEVATION (+Z VIEW)</text>
+    <rect x="64" y="168" width="94" height="28" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+            <rect x="168" y="148" width="54" height="68" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2"/>
+            <rect x="242" y="118" width="110" height="128" fill="#FEF3C7" stroke="#0F1E2E" stroke-width="2.2"/>
+            <line x1="296" y1="84" x2="452" y2="84" stroke="#9A3412" stroke-width="2"/>
+            <path d="M 434 246 L 456 76 L 478 246 M 440 132 L 472 132" fill="none" stroke="#0F1E2E" stroke-width="2"/>
+            <text x="296" y="268" text-anchor="middle" fill="#9A3412" font-family="monospace" font-size="9.5">GSU 11/132 kV + TOWER</text>
+  </g>
+
+  <!-- View 2: Side Cross-Section (+X) -->
+  <g transform="translate(612, 92)">
+    <rect width="552" height="330" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="230" height="24" fill="#9A3412"/>
+    <text x="12" y="16" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">2. SIDE SECTION (+X PROFILE)</text>
+    <rect x="134" y="112" width="236" height="148" fill="#FEF3C7" stroke="#0F1E2E" stroke-width="2.2"/>
+            <rect x="164" y="72" width="14" height="40" fill="#FFFFFF" stroke="#124E89" stroke-width="1.8"/>
+            <rect x="245" y="72" width="14" height="40" fill="#FFFFFF" stroke="#124E89" stroke-width="1.8"/>
+            <rect x="326" y="72" width="14" height="40" fill="#FFFFFF" stroke="#124E89" stroke-width="1.8"/>
+            <text x="252" y="294" text-anchor="middle" fill="#9A3412" font-family="monospace" font-size="10">GSU END ELEVATION · HV BUSHINGS 132 kV</text>
+  </g>
+
+  <!-- View 3: Plan / Top View (+Y) -->
+  <g transform="translate(36, 438)">
+    <rect width="560" height="316" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="230" height="24" fill="#9A3412"/>
+    <text x="12" y="16" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">3. TOP PLAN VIEW (+Y AXIS)</text>
+    <rect x="54" y="148" width="110" height="44" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+            <rect x="194" y="114" width="112" height="112" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2"/>
+            <rect x="334" y="90" width="144" height="160" fill="#F4F8FC" stroke="#9A3412" stroke-width="1.8" stroke-dasharray="5 3"/>
+            <text x="406" y="174" text-anchor="middle" fill="#9A3412" font-family="monospace" font-size="9.5">132 kV SWITCHYARD</text>
+  </g>
+
+  <!-- Engineering Legend & Component Index Box -->
+  <g transform="translate(612, 438)">
+    <rect width="552" height="316" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="552" height="26" fill="#0F1E2E"/>
+    <text x="14" y="17" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">SUBSYSTEM COMPONENT INVENTORY &amp; REFERENCE NOTES</text>
+    <text x="18" y="54" fill="#9A3412" font-family="monospace" font-size="10.5" font-weight="700">INCLUDED CANONICAL COMPONENTS (7 UNITS):</text>
+    <text x="22" y="78" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[01] Generator Terminal</text><text x="22" y="100" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[02] Busbar</text><text x="22" y="122" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[03] Circuit Breaker</text><text x="22" y="144" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[04] Step-Up Transformer</text><text x="22" y="166" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[05] Switchyard</text><text x="22" y="188" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[06] Transmission Line</text><text x="22" y="210" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[07] Electrical Grid</text>
+    <line x1="18" y1="274" x2="534" y2="274" stroke="#CBD8E6"/>
+    <text x="18" y="294" fill="#4A6075" font-family="monospace" font-size="9.5">COORDINATE CONVENTION: +Y UP · +X DOWNSTREAM · 1 UNIT = 1 METER</text>
+  </g>
+
+  <!-- Footer Strip -->
+  <rect x="24" y="768" width="1152" height="58" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1.2"/>
+  <text x="40" y="792" fill="#0F1E2E" font-family="monospace" font-size="11" font-weight="700">DENRYU — POWER PLANT ANATOMY &amp; ENERGY SYSTEMS EXPLORER (50 MW FRANCIS UNIT 01)</text>
+  <text x="40" y="812" fill="#4A6075" font-family="monospace" font-size="9.5">COMPONENTS: Generator Terminal · Busbar · Circuit Breaker · Step-Up Transformer · Switchyard · Transmission Line · Electrical Grid</text>
+  <text x="1162" y="802" text-anchor="end" fill="#9A3412" font-family="monospace" font-size="11" font-weight="700">FIRST ANGLE PROJECTION · PRINT A3</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="ISOLATED-PHASE BUSBAR (IPB) MAGNETIC FLUX CANCELLATION">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">ISOLATED-PHASE BUSBAR (IPB) MAGNETIC FLUX CANCELLATION</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Induced opposite eddy currents in continuous aluminum sheaths cancel external magnetic fields by &gt; 95%</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-014 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">I_sheath ≈ -I_phase  ⇒  B_ext ≈ 0</text>
+  <circle cx="210" cy="240" r="84" fill="#1D2A38" stroke="#36C5D9" stroke-width="5"/><circle cx="210" cy="240" r="38" fill="#7C441E" stroke="#F5B942" stroke-width="3"/><text x="210" y="245" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="13" font-weight="700">L1 (+I)</text><text x="210" y="138" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10.5">Al ENCLOSURE (-I)</text><text x="210" y="354" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">Eliminates Phase-to-Phase Faults</text><circle cx="450" cy="240" r="84" fill="#1D2A38" stroke="#36C5D9" stroke-width="5"/><circle cx="450" cy="240" r="38" fill="#7C441E" stroke="#F5B942" stroke-width="3"/><text x="450" y="245" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="13" font-weight="700">L2 (+I)</text><text x="450" y="138" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10.5">Al ENCLOSURE (-I)</text><text x="450" y="354" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">Eliminates Phase-to-Phase Faults</text><circle cx="690" cy="240" r="84" fill="#1D2A38" stroke="#36C5D9" stroke-width="5"/><circle cx="690" cy="240" r="38" fill="#7C441E" stroke="#F5B942" stroke-width="3"/><text x="690" y="245" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="13" font-weight="700">L3 (+I)</text><text x="690" y="138" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10.5">Al ENCLOSURE (-I)</text><text x="690" y="354" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">Eliminates Phase-to-Phase Faults</text>
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-014</text>
+</svg>

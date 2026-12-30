@@ -1,0 +1,15 @@
+{
+  "id": "case-05-high-head-pelton-600m-150mw",
+  "name": "Alpine High-Head 6-Jet Pelton (150 MW)",
+  "turbineType": "pelton",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 600.0,
+    "ratedFlowRateM3s": 28.5,
+    "ratedElectricalMW": 150.0,
+    "gridFrequencyHz": 50,
+    "poleCount": 12,
+    "synchronousSpeedRpm": 500.0
+  },
+  "comparisonNotes": "Vertical 6-nozzle impulse Pelton under extreme alpine head."
+}

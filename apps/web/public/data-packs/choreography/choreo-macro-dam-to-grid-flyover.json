@@ -1,0 +1,32 @@
+{
+  "id": "choreo-macro-dam-to-grid-flyover",
+  "title": "Full Plant Headwater-to-132kV Flyover",
+  "cameraPresetKey": "cam-preset-full-plant",
+  "durationSeconds": 12.0,
+  "highlightedComponentIds": [
+    "comp-reservoir",
+    "comp-dam",
+    "comp-penstock",
+    "comp-runner",
+    "comp-step-up-transformer",
+    "comp-electrical-grid"
+  ],
+  "transparentShellIds": [],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -35.0
+    },
+    {
+      "t": 0.45,
+      "explodeFactor": 0.35,
+      "orbitOffsetDeg": 15.0
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 55.0
+    }
+  ]
+}

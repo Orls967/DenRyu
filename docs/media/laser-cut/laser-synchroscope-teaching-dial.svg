@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300mm" height="210mm" role="img" aria-label="SYNCHROSCOPE TEACHING DIAL &amp; ROTATING NEEDLE">
+  <!-- RED #FF0000 = LASER VECTOR CUT | BLUE #0000FF = VECTOR ENGRAVE | MATERIAL: 3mm ACRYLIC / PLYWOOD -->
+  <circle cx="105" cy="105" r="84" fill="none" stroke="#FF0000" stroke-width="0.6"/><circle cx="105" cy="105" r="4" fill="none" stroke="#FF0000" stroke-width="0.6"/><path d="M 220 105 L 285 95 L 285 115 Z" fill="none" stroke="#FF0000" stroke-width="0.6"/><text x="105" y="42" text-anchor="middle" fill="#0000FF" font-family="monospace" font-size="8">SYNC 12:00 (0°)</text>
+  <text x="14" y="206" fill="#0000FF" font-family="monospace" font-size="4.5">SYNCHROSCOPE TEACHING DIAL &amp; ROTATING NEEDLE · RED=CUT BLUE=ENGRAVE</text>
+</svg>

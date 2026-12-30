@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ANSI/IEEE Protection Relay Fault Injection & Trip Simulator — DENRYU Pro Widget</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#081019;color:#e6eef7;line-height:1.5;padding:24px;min-height:100vh}
+.wrap{max-width:1080px;margin:0 auto}
+header{border-left:4px solid #36c5d9;padding-left:16px;margin-bottom:20px}
+.eyebrow{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.12em;color:#36c5d9;text-transform:uppercase}
+h1{font-size:25px;font-weight:800;margin:6px 0 4px;color:#f8fafc}
+.sub{color:#94a3b8;font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px}
+.card{background:#0f1b29;border:1px solid #223549;border-radius:12px;padding:18px}
+.card h2{font:700 13px ui-monospace,monospace;color:#36c5d9;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+label{display:flex;justify-content:space-between;font-size:13px;color:#cbd5e1;margin:9px 0 4px}
+input[type=range]{width:100%;accent-color:#36c5d9;cursor:pointer}
+input[type=number],input[type=text],select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2b4057;background:#0a121c;color:#f8fafc;font-family:ui-monospace,monospace;font-size:13.5px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-top:12px}
+.kpi{background:#0a131f;border:1px solid #1e3145;border-radius:10px;padding:11px}
+.kpi .k{font:600 10px ui-monospace,monospace;color:#94a3b8;text-transform:uppercase}
+.kpi .v{font:800 19px ui-monospace,monospace;color:#36c5d9;margin-top:4px}
+button{background:#152638;color:#e6eef7;border:1px solid #36c5d9;border-radius:8px;padding:8px 13px;font:700 12.5px inherit;cursor:pointer}
+button.primary{background:#36c5d9;color:#081019}
+button.danger{background:#3a1418;border-color:#ef4444;color:#fca5a5}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px ui-monospace,monospace}
+.ok{background:rgba(16,185,129,.18);color:#34d399;border:1px solid #10b981}
+.warn{background:rgba(245,185,66,.18);color:#f5b942;border:1px solid #f5b942}
+.err{background:rgba(239,68,68,.18);color:#f87171;border:1px solid #ef4444}
+canvas{width:100%;height:auto;background:#09111b;border:1px solid #1f3145;border-radius:10px;display:block}
+footer{margin-top:20px;font:11px ui-monospace,monospace;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style></head>
+<body><div class="wrap">
+<header><div class="eyebrow">DENRYU PRO ENGINEERING LAB  •  PRO WIDGET 04/12 • PROTECTION SCADA</div><h1>ANSI/IEEE Protection Relay Fault Injection & Trip Simulator</h1><div class="sub">Inject realistic generator/transformer/hydraulic faults and inspect breaker 52G, field exciter, and wicket gate trip sequences.</div></header>
+<div class="grid">
+          <div class="card"><h2>Inject Fault Scenario</h2>
+            <div style="display:grid;gap:8px">
+              <button class="danger" onclick="trig('87G','Stator Phase-to-Phase Differential Fault','Instant (<20ms): Trip 52G + Trip Field 41 + Emergency Close Wicket Gates + CO2 Release')">Inject 87G Stator Differential</button>
+              <button class="danger" onclick="trig('87T/63','GSU Transformer Buchholz Oil Surge','Instant (<30ms): Trip 132 kV + 52G + Activate Transformer Deluge')">Inject 63 Buchholz Gas Surge</button>
+              <button onclick="trig('32','Reverse Power Motoring (-2.1% P_e)','10s Delay: Open Breaker 52G cleanly to protect Francis runner from windage heating')">Inject 32 Reverse Power Motoring</button>
+              <button onclick="trig('40','Loss of Rotor DC Field Excitation','0.5s Zone-1 Trip: Trip 52G + Field Breaker 41 to prevent pole slipping')">Inject 40 Loss of Excitation</button>
+              <button onclick="trig('12','Overspeed 135% (338 rpm)','Mechanical Trip: Dump HPU oil pressure + Emergency Drop Intake Guard Gate')">Inject 12 Mechanical Overspeed</button>
+              <button class="primary" onclick="rst()">Reset All Relays &amp; Restore Sync 52G</button>
+            </div>
+          </div>
+          <div class="card"><h2>SCADA Sequence-of-Events (SOE) Log</h2>
+            <div id="st" class="badge ok" style="margin-bottom:12px">UNIT 01 NORMAL — 44.55 MW • 250 RPM • 52G CLOSED</div>
+            <div id="log" style="font:12px ui-monospace,monospace;background:#070e17;border:1px solid #1e3145;border-radius:8px;padding:12px;min-height:210px;white-space:pre-line;color:#cbd5e1">00:00.000 [INFO] Protection relays 87G/87T/25/32/40/63 healthy.</div>
+          </div>
+        </div>
+<footer><span>DENRYU 50 MW Francis Unit 01 — Wave 6 Pro Offline Suite</span><span>100% Standalone HTML5 • Zero External CDN</span></footer>
+</div><script>function trig(code,name,act){
+          const ts=new Date().toTimeString().slice(0,8);
+          st.className='badge err'; st.textContent='TRIPPED BY ANSI '+code+' — 52G OPEN';
+          log.textContent=ts+' [ALARM] ANSI '+code+': '+name+'\n'+ts+' [TRIP ] '+act+'\n'+log.textContent;
+        }
+        function rst(){st.className='badge ok'; st.textContent='UNIT 01 NORMAL — 44.55 MW • 250 RPM • 52G CLOSED'; log.textContent=new Date().toTimeString().slice(0,8)+' [RESET] Relays cleared. Ready for ANSI 25 synchronization.\n'+log.textContent;}</script></body></html>

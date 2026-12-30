@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340">
+  <rect width="720" height="340" rx="8" fill="#0B1016" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="24" y="34" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">ARIA Landmark &amp; Keyboard Tab-Order Map (All 6 DENRYU Routes)</text>
+  <rect x="24" y="52" width="672" height="44" rx="6" fill="#151E27" stroke="#36C5D9" stroke-width="1.6"/>
+  <text x="40" y="79" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11.5">1. &lt;header&gt; + &lt;nav aria-label="Primary Navigation"&gt; + Reduced Motion Toggle</text>
+  <rect x="24" y="108" width="180" height="156" rx="6" fill="#151E27" stroke="#F5B942" stroke-width="1.6"/>
+  <text x="114" y="176" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="11">2. Left Rail</text>
+  <text x="114" y="196" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Hierarchy Tree / Controls</text>
+  <rect x="218" y="108" width="284" height="156" rx="6" fill="#0E151E" stroke="#32C786" stroke-width="1.6"/>
+  <text x="360" y="176" text-anchor="middle" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="11">3. &lt;main&gt; Viewport / 2D Fallback</text>
+  <text x="360" y="196" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Enter/Space on 36 SVG hotspots</text>
+  <rect x="516" y="108" width="180" height="156" rx="6" fill="#151E27" stroke="#36C5D9" stroke-width="1.6"/>
+  <text x="606" y="176" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11">4. &lt;aside&gt; Inspector</text>
+  <text x="606" y="196" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">7 Tabs / Stage Panel</text>
+  <rect x="24" y="276" width="672" height="44" rx="6" fill="#151E27" stroke="#64748B" stroke-width="1.5"/>
+  <text x="40" y="303" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="11">5. &lt;footer&gt; Energy Journey 9-Stage Timeline (ArrowLeft / ArrowRight) &amp; Status Live Regions</text>
+</svg>

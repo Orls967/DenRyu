@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1120" width="800" height="1120" role="img" aria-label="DENRYU Museum Exhibit Wall Plaque">
+  <rect width="800" height="1120" fill="#0B1016"/>
+  <rect x="24" y="24" width="752" height="1072" rx="16" fill="#111A24" stroke="#F5B942" stroke-width="3"/>
+  <rect x="40" y="40" width="720" height="1040" rx="10" fill="none" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="400" y="112" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="18" font-weight="700" letter-spacing="6">INTERACTIVE SCIENCE EXHIBIT</text>
+  <text x="400" y="182" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="56" font-weight="800" letter-spacing="6">DENRYU · 電流</text>
+  <text x="400" y="222" text-anchor="middle" fill="#F5B942" font-family="sans-serif" font-size="20" font-weight="600">50 MW Vertical-Shaft Francis Hydroelectric Digital Twin</text>
+  <line x1="80" y1="256" x2="720" y2="256" stroke="#2B3C4E" stroke-width="2"/>
+
+  <text x="80" y="308" fill="#36C5D9" font-family="monospace" font-size="15" font-weight="700">TECHNICAL NAMEPLATE — UNIT 01</text>
+  <rect x="80" y="328" width="640" height="312" rx="8" fill="#151E27" stroke="#2B3C4E"/>
+  <text x="108" y="370" fill="#9FB1C2" font-family="monospace" font-size="14">Rated Mechanical Power:</text><text x="692" y="370" text-anchor="end" fill="#F5B942" font-family="monospace" font-size="15" font-weight="700">50.0 MW (60 MVA Generator)</text>
+  <text x="108" y="412" fill="#9FB1C2" font-family="monospace" font-size="14">Design Net Head / Flow:</text><text x="692" y="412" text-anchor="end" fill="#EEF4F8" font-family="monospace" font-size="15" font-weight="700">85.0 m · 60.0 m³/s (BEP 58)</text>
+  <text x="108" y="454" fill="#9FB1C2" font-family="monospace" font-size="14">Turbine Architecture:</text><text x="692" y="454" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="15" font-weight="700">Francis · 15 Blades / 20 Vanes</text>
+  <text x="108" y="496" fill="#9FB1C2" font-family="monospace" font-size="14">Synchronous Generator:</text><text x="692" y="496" text-anchor="end" fill="#EEF4F8" font-family="monospace" font-size="15" font-weight="700">24 Poles · 250 rpm · 50 Hz</text>
+  <text x="108" y="538" fill="#9FB1C2" font-family="monospace" font-size="14">Voltage Transformation:</text><text x="692" y="538" text-anchor="end" fill="#EEF4F8" font-family="monospace" font-size="15" font-weight="700">11 kV (Δ) → 132 kV (YNd11)</text>
+  <text x="108" y="580" fill="#9FB1C2" font-family="monospace" font-size="14">Water Consumption:</text><text x="692" y="580" text-anchor="end" fill="#32C786" font-family="monospace" font-size="15" font-weight="700">0.0 L/s (100% Mass Conserved)</text>
+  <text x="108" y="622" fill="#9FB1C2" font-family="monospace" font-size="14">Canonical 3D Anatomy:</text><text x="692" y="622" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="15" font-weight="700">36 Inspectable Components</text>
+
+  <text x="80" y="698" fill="#F5B942" font-family="monospace" font-size="15" font-weight="700">HOW TO EXPLORE THIS KIOSK</text>
+  <rect x="80" y="718" width="640" height="244" rx="8" fill="#141D26" stroke="#36C5D9" stroke-width="1.4"/>
+  <text x="108" y="762" fill="#EEF4F8" font-family="sans-serif" font-size="16" font-weight="600">1. Tap any of the 36 components to isolate, cut away, or explode its 3D geometry.</text>
+  <text x="108" y="810" fill="#EEF4F8" font-family="sans-serif" font-size="16" font-weight="600">2. Follow the 9-Stage Energy Journey with EN / ID / JA / ES audio narration.</text>
+  <text x="108" y="858" fill="#EEF4F8" font-family="sans-serif" font-size="16" font-weight="600">3. Adjust Net Head, Flow, &amp; Wicket Gates in the live Rust/WASM physics lab.</text>
+  <text x="108" y="906" fill="#EEF4F8" font-family="sans-serif" font-size="16" font-weight="600">4. Compare Francis efficiency hills and 3D-printed turbine models beside this screen.</text>
+
+  <text x="400" y="1032" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="13">POWER PLANT ANATOMY &amp; ENERGY SYSTEMS EXPLORER  ·  OPEN EDUCATION EDITION</text>
+</svg>

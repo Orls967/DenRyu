@@ -1,0 +1,39 @@
+{
+  "id": "choreo-stage-03-water-conveyance",
+  "stageId": "stage-03-water-conveyance",
+  "title": "Water Conveyance",
+  "cameraPresetKey": "cam-preset-conveyance-profile",
+  "durationSeconds": 5.5,
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "highlightedComponentIds": [
+    "comp-penstock",
+    "comp-surge-tank",
+    "comp-pressure-tunnel",
+    "comp-main-inlet-valve"
+  ],
+  "transparentShellIds": [
+    "comp-penstock",
+    "comp-pressure-tunnel",
+    "comp-surge-tank"
+  ],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -18.0,
+      "flowMode": "conveyance"
+    },
+    {
+      "t": 0.5,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 0.0,
+      "flowMode": "conveyance"
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 18.0,
+      "flowMode": "conveyance"
+    }
+  ]
+}

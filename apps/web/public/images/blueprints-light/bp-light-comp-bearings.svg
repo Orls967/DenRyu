@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 696" width="840" height="696" role="img" aria-label="ISO 128 Print CAD Blueprint - Bearings">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="696" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="668" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="656" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#B45309" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">BEARINGS — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: GENERATOR  |  AKA: Thrust &amp; Guide Bearings (Tilting-Pad Hydrody</text>
+  <text x="808" y="39" text-anchor="end" fill="#B45309" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-024</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-bearings</text>
+
+  
+  <rect x="32" y="76" width="466" height="399" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+        <rect x="236" y="88" width="54" height="307" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2.2" />
+        <rect x="210" y="138" width="106" height="22" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="1.8" />
+        <rect x="176" y="192" width="174" height="44" fill="#F4F8FC" stroke="#124E89" stroke-width="2" />
+        <rect x="210" y="333" width="106" height="22" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="1.8" />
+        <line x1="263" y1="76" x2="263" y2="407" stroke="#266CA9" stroke-dasharray="10 4 2 4" />
+        <text x="366" y="154" fill="#0F1E2E" font-family="monospace" font-size="9.5">UPPER GUIDE BEARING</text>
+        <text x="366" y="218" fill="#124E89" font-family="monospace" font-size="9.5">THRUST BEARING / COOLER</text>
+        <text x="366" y="349" fill="#0F1E2E" font-family="monospace" font-size="9.5">TURBINE COUPLING FLANGE</text>
+        <text x="116" y="240" text-anchor="middle" fill="#B45309" font-family="monospace" font-size="9.5">SHAFT Ø 0.95 m</text>
+        
+
+  
+  <rect x="506" y="76" width="308" height="399" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#B45309" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_Bearings · R=2.4m</text>
+  
+            <rect x="514" y="128" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Axial thrust load capacity</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Axial thrust load capacity (hundreds of</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">metric tons, plant-dependent)</text>
+  <rect x="514" y="198" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="214" fill="#4A6075" font-family="monospace" font-size="8.8">normal Babbitt pad operating temperature</text>
+  <text x="524" y="232" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">normal Babbitt pad operating temperature</text>
+  <rect x="514" y="252" width="292" height="77" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="268" fill="#4A6075" font-family="monospace" font-size="8.8">mechanical friction loss</text>
+            <text x="524" y="286" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">mechanical friction loss (~0.2–0.5% of unit</text>
+  <text x="524" y="300.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">output, factored into generatorEfficiency /</text>
+  <text x="524" y="315" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">mechanical windage-friction).</text>
+  <text x="518" y="403" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="419" fill="#0F1E2E" font-family="sans-serif" font-size="10">Support the entire vertical axial weight of the rotating</text>
+  <text x="524" y="433" fill="#0F1E2E" font-family="sans-serif" font-size="10">assembly plus downward hydraulic water thrust on the</text>
+  <text x="524" y="447" fill="#0F1E2E" font-family="sans-serif" font-size="10">runner while maintaining concentric radial alignment of the</text>
+  <text x="524" y="461" fill="#0F1E2E" font-family="sans-serif" font-size="10">rotor inside the narrow stator air gap with ultra-low friction.</text>
+  <rect x="20" y="489" width="800" height="187" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="568" x2="820" y2="568" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="619" x2="820" y2="619" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="489" x2="480" y2="676" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="489" x2="650" y2="676" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="505" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="520" fill="#0F1E2E" font-family="sans-serif" font-size="10">Cast/fabricated steel bearing housing oil pot, mirror-finished forged steel thrust runner collar,</text>
+  <text x="32" y="534.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">pivoted Babbitt-lined (tin-antimony-copper alloy) or PTFE-faced tilting pads mounted on</text>
+  <text x="32" y="548.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">spherical pivots/springs, immersed water-cooled copper/stainless oil-cooler coils,</text>
+  <text x="32" y="562.6" fill="#0F1E2E" font-family="sans-serif" font-size="10">high-pressure startup oil-lift pump manifold, and embedded pad RTDs.</text>
+  <text x="32" y="584" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="599" fill="#0F1E2E" font-family="sans-serif" font-size="10">Upper/lower generator bearing brackets surrounding comp-main-shaft (combining an axial</text>
+  <text x="32" y="613.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">Thrust Bearing above or below the rotor and radial Guide Bearings along the shaft).</text>
+  <text x="32" y="635" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="649" fill="#124E89" font-family="monospace" font-size="9.5">rotationalSpeedRpm, generatorEfficiency | stage-05-mechanical-transmission,</text>
+  <text x="32" y="662.5" fill="#124E89" font-family="monospace" font-size="9.5">stag</text>
+  <text x="492" y="505" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="520" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="584" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="599" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="635" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="649" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="505" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="520" fill="#B45309" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-024</text>
+  <text x="662" y="584" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="599" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [0.0, 3.0, 0.0]</text>
+  <text x="662" y="635" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="649" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 24/36</text>
+</svg>

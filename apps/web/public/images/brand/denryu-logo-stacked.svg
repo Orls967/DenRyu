@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="DENRYU Stacked Logo">
+  <rect width="200" height="200" rx="16" fill="#0B1016" stroke="#2B3B4A" stroke-width="2"/>
+  <circle cx="100" cy="76" r="42" fill="none" stroke="#36C5D9" stroke-width="3" stroke-dasharray="22 14"/>
+  <circle cx="100" cy="76" r="24" fill="#151E27" stroke="#36C5D9" stroke-opacity="0.5" stroke-width="1.5"/>
+  <polygon points="103,48 86,78 99,78 94,104 114,72 101,72" fill="#F5B942"/>
+  <text x="100" y="148" text-anchor="middle" fill="#EEF4F8" font-family="'Space Grotesk',sans-serif" font-size="26" font-weight="700" letter-spacing="3">DENRYU</text>
+  <text x="100" y="170" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10" letter-spacing="1.6">ENERGY SYSTEMS EXPLORER</text>
+</svg>

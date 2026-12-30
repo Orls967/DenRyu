@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://denryu.local/schemas/schema-relationship.json",
+  "title": "DENRYU ComponentRelationship",
+  "type": "object",
+  "required": [
+    "id",
+    "fromComponentId",
+    "toComponentId",
+    "kind",
+    "directionality",
+    "description"
+  ],
+  "properties": {
+    "id": {
+      "description": "Canonical DENRYU field 'id'"
+    },
+    "fromComponentId": {
+      "description": "Canonical DENRYU field 'fromComponentId'"
+    },
+    "toComponentId": {
+      "description": "Canonical DENRYU field 'toComponentId'"
+    },
+    "kind": {
+      "description": "Canonical DENRYU field 'kind'"
+    },
+    "directionality": {
+      "description": "Canonical DENRYU field 'directionality'"
+    },
+    "description": {
+      "description": "Canonical DENRYU field 'description'"
+    }
+  }
+}

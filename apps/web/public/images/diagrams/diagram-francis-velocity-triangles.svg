@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+  <rect width="960" height="440" fill="#0B1016"/>
+  <rect x="10" y="10" width="940" height="420" rx="8" fill="#111922" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="28" y="40" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">Francis Runner Euler Velocity Triangles — Inlet (1) &amp; Outlet (2)</text>
+  <text x="28" y="60" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11">Euler Head Equation: g·H_e = u₁·c_u1 − u₂·c_u2   |   At BEP: c_u2 ≈ 0 (zero exit swirl)</text>
+  <!-- Panel 1: BEP Optimal -->
+  <rect x="28" y="80" width="286" height="328" rx="6" fill="#151E27" stroke="#32C786" stroke-width="1.5"/>
+  <text x="44" y="104" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">1. BEP OPTIMAL (Q/Q_BEP = 1.0)</text>
+  <polygon points="72,220 264,220 198,136" fill="none" stroke="#36C5D9" stroke-width="2.5"/>
+  <line x1="72" y1="220" x2="264" y2="220" stroke="#F5B942" stroke-width="3"/>
+  <line x1="72" y1="220" x2="198" y2="136" stroke="#2589D8" stroke-width="3"/>
+  <line x1="264" y1="220" x2="198" y2="136" stroke="#32C786" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <text x="165" y="238" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="11">u₁ (blade tangential)</text>
+  <text x="112" y="168" fill="#60B2F5" font-family="JetBrains Mono, monospace" font-size="11">c₁ (abs)</text>
+  <text x="242" y="172" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="11">w₁ (rel)</text>
+  <!-- Outlet right triangle (axial exit c2 perpendicular to u2) -->
+  <line x1="90" y1="355" x2="230" y2="355" stroke="#F5B942" stroke-width="3"/>
+  <line x1="90" y1="355" x2="90" y2="275" stroke="#2589D8" stroke-width="3"/>
+  <line x1="230" y1="355" x2="90" y2="275" stroke="#32C786" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <text x="160" y="375" text-anchor="middle" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="10">OUTLET: c₂ strictly axial (c_u2 = 0)</text>
+  <!-- Panel 2: Part Load Swirl -->
+  <rect x="336" y="80" width="286" height="328" rx="6" fill="#151E27" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="352" y="104" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">2. PART LOAD (&lt;65% Q_BEP)</text>
+  <line x1="380" y1="220" x2="572" y2="220" stroke="#F5B942" stroke-width="3"/>
+  <line x1="380" y1="220" x2="450" y2="168" stroke="#2589D8" stroke-width="3"/>
+  <line x1="572" y1="220" x2="450" y2="168" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <text x="478" y="238" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">High incidence shock at leading edge</text>
+  <line x1="400" y1="355" x2="540" y2="355" stroke="#F5B942" stroke-width="3"/>
+  <line x1="400" y1="355" x2="462" y2="292" stroke="#EF4444" stroke-width="3"/>
+  <line x1="540" y1="355" x2="462" y2="292" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <text x="478" y="375" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10">OUTLET: +c_u2 co-swirl → Vortex Rope</text>
+  <!-- Panel 3: High Flow Off-BEP -->
+  <rect x="644" y="80" width="286" height="328" rx="6" fill="#151E27" stroke="#36C5D9" stroke-width="1.5"/>
+  <text x="660" y="104" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">3. HIGH FLOW (&gt;110% Q_BEP)</text>
+  <line x1="688" y1="220" x2="880" y2="220" stroke="#F5B942" stroke-width="3"/>
+  <line x1="688" y1="220" x2="848" y2="120" stroke="#2589D8" stroke-width="3"/>
+  <line x1="880" y1="220" x2="848" y2="120" stroke="#36C5D9" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <text x="786" y="238" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">Excess c_m increases exit kinetic loss</text>
+  <line x1="720" y1="355" x2="860" y2="355" stroke="#F5B942" stroke-width="3"/>
+  <line x1="720" y1="355" x2="674" y2="270" stroke="#36C5D9" stroke-width="3"/>
+  <line x1="860" y1="355" x2="674" y2="270" stroke="#F5B942" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <text x="786" y="375" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="10">OUTLET: −c_u2 counter-swirl roll-off</text>
+</svg>

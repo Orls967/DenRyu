@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "modelUrl": "models/ar/ar-tabletop-francis-cutaway-1-15.glb",
+  "title": "Francis Turbine Cutaway 1:15",
+  "tabletopScale": "1:15",
+  "maxSpanMeters": 0.35,
+  "fileSizeBytes": 35424,
+  "arPlacement": "floor_or_table",
+  "groundOriginY": 0,
+  "hotspots": [
+    {
+      "slot": "hotspot-volute",
+      "pos": [
+        0.14,
+        0.18,
+        0
+      ],
+      "label": "Tapering Spiral Casing"
+    },
+    {
+      "slot": "hotspot-blades",
+      "pos": [
+        0,
+        0.18,
+        0.06
+      ],
+      "label": "15 Double-Curved Blades"
+    },
+    {
+      "slot": "hotspot-draft",
+      "pos": [
+        0,
+        0.05,
+        0
+      ],
+      "label": "Draft Tube Diffuser"
+    }
+  ],
+  "triangles": 884
+}

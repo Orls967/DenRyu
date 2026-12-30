@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" role="img" aria-label="SUBSYSTEM A: RESERVOIR, GRAVITY DAM, INTAKE &amp; SPILLWAY 3-View Orthographic Plate">
+  <defs>
+    <pattern id="isoGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#E6EDF4" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2"/>
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="850" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1168" height="818" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.5"/>
+  <rect x="24" y="24" width="1152" height="802" fill="none" stroke="#0F1E2E" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="24" y="24" width="1152" height="54" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1.2"/>
+  <rect x="24" y="24" width="12" height="54" fill="#124E89"/>
+  <text x="50" y="48" fill="#0F1E2E" font-family="sans-serif" font-size="18" font-weight="700">SUBSYSTEM A: RESERVOIR, GRAVITY DAM, INTAKE &amp; SPILLWAY</text>
+  <text x="50" y="68" fill="#4A6075" font-family="monospace" font-size="11">EL +86.0 m FSL · Dam Height 92 m · Base 68 m · 3 Tainter Spillway Bays</text>
+  <text x="1162" y="47" text-anchor="end" fill="#124E89" font-family="monospace" font-size="14" font-weight="700">W3-ORT-001</text>
+  <text x="1162" y="66" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="10">ISO 128 3-VIEW ORTHOGRAPHIC PLATE</text>
+
+  <!-- View 1: Front Elevation (+Z) -->
+  <g transform="translate(36, 92)">
+    <rect width="560" height="330" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="230" height="24" fill="#124E89"/>
+    <text x="12" y="16" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">1. FRONT ELEVATION (+Z VIEW)</text>
+    <path d="M 48 270 L 210 270 L 210 110 L 420 110 L 420 270 L 520 270" fill="none" stroke="#0F1E2E" stroke-width="2.2"/>
+            <rect x="210" y="110" width="210" height="160" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="2"/>
+            <rect x="242" y="110" width="40" height="36" fill="#DBEAFE" stroke="#124E89" stroke-width="1.6"/>
+            <rect x="295" y="110" width="40" height="36" fill="#DBEAFE" stroke="#124E89" stroke-width="1.6"/>
+            <rect x="348" y="110" width="40" height="36" fill="#DBEAFE" stroke="#124E89" stroke-width="1.6"/>
+            <rect x="234" y="176" width="52" height="46" fill="#F4F8FC" stroke="#B45309" stroke-width="1.8"/>
+            <text x="315" y="98" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="10">3 RADIAL SPILLWAY BAYS</text>
+            <text x="260" y="240" text-anchor="middle" fill="#B45309" font-family="monospace" font-size="9">INTAKE TRASH RACK</text>
+  </g>
+
+  <!-- View 2: Side Cross-Section (+X) -->
+  <g transform="translate(612, 92)">
+    <rect width="552" height="330" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="230" height="24" fill="#124E89"/>
+    <text x="12" y="16" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">2. SIDE SECTION (+X PROFILE)</text>
+    <rect x="44" y="114" width="144" height="162" fill="#DBEAFE" stroke="#124E89" stroke-width="1.5"/>
+            <path d="M 188 86 L 222 86 L 344 276 L 180 276 Z" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="2.2"/>
+            <path d="M 188 186 L 310 186 L 310 212 L 188 212 Z" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+            <line x1="44" y1="276" x2="452" y2="276" stroke="#0F1E2E" stroke-width="2.4"/>
+            <text x="260" y="302" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="10">CROSS-SECTION A-A · H = 92 m</text>
+  </g>
+
+  <!-- View 3: Plan / Top View (+Y) -->
+  <g transform="translate(36, 438)">
+    <rect width="560" height="316" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="230" height="24" fill="#124E89"/>
+    <text x="12" y="16" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">3. TOP PLAN VIEW (+Y AXIS)</text>
+    <rect x="64" y="54" width="220" height="220" fill="#DBEAFE" stroke="#124E89" stroke-width="1.8"/>
+            <rect x="284" y="44" width="42" height="240" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="2.2"/>
+            <rect x="326" y="110" width="128" height="106" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1.6"/>
+            <line x1="326" y1="145" x2="454" y2="145" stroke="#124E89" stroke-width="1.2"/>
+            <line x1="326" y1="180" x2="454" y2="180" stroke="#124E89" stroke-width="1.2"/>
+            <rect x="326" y="64" width="90" height="28" fill="#E4EFF8" stroke="#B45309" stroke-width="1.6"/>
+            <text x="174" y="170" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="11" font-weight="700">RESERVOIR BASIN</text>
+            <text x="390" y="168" text-anchor="middle" fill="#0F1E2E" font-family="monospace" font-size="9.5">SPILLWAY CHUTES</text>
+  </g>
+
+  <!-- Engineering Legend & Component Index Box -->
+  <g transform="translate(612, 438)">
+    <rect width="552" height="316" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="552" height="26" fill="#0F1E2E"/>
+    <text x="14" y="17" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">SUBSYSTEM COMPONENT INVENTORY &amp; REFERENCE NOTES</text>
+    <text x="18" y="54" fill="#124E89" font-family="monospace" font-size="10.5" font-weight="700">INCLUDED CANONICAL COMPONENTS (6 UNITS):</text>
+    <text x="22" y="78" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[01] Reservoir</text><text x="22" y="100" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[02] Dam</text><text x="22" y="122" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[03] Water Intake</text><text x="22" y="144" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[04] Trash Rack</text><text x="22" y="166" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[05] Intake Gate</text><text x="22" y="188" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[06] Spillway</text>
+    <line x1="18" y1="274" x2="534" y2="274" stroke="#CBD8E6"/>
+    <text x="18" y="294" fill="#4A6075" font-family="monospace" font-size="9.5">COORDINATE CONVENTION: +Y UP · +X DOWNSTREAM · 1 UNIT = 1 METER</text>
+  </g>
+
+  <!-- Footer Strip -->
+  <rect x="24" y="768" width="1152" height="58" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1.2"/>
+  <text x="40" y="792" fill="#0F1E2E" font-family="monospace" font-size="11" font-weight="700">DENRYU — POWER PLANT ANATOMY &amp; ENERGY SYSTEMS EXPLORER (50 MW FRANCIS UNIT 01)</text>
+  <text x="40" y="812" fill="#4A6075" font-family="monospace" font-size="9.5">COMPONENTS: Reservoir · Dam · Water Intake · Trash Rack · Intake Gate · Spillway</text>
+  <text x="1162" y="802" text-anchor="end" fill="#124E89" font-family="monospace" font-size="11" font-weight="700">FIRST ANGLE PROJECTION · PRINT A3</text>
+</svg>

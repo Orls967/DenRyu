@@ -1,0 +1,22 @@
+{
+  "assetId": "W3-DAT-024",
+  "type": "ui_theme_preset",
+  "name": "Okabe-Ito Colorblind-Safe Dark Lab",
+  "wcagTarget": "AA+",
+  "tokens": {
+    "bgPrimary": "#0B1016",
+    "bgSurface": "#141D26",
+    "bgElevated": "#1F2D3A",
+    "textPrimary": "#F1F5F9",
+    "textSecondary": "#CBD5E1",
+    "borderSubtle": "#334155",
+    "accentCyan": "#56B4E9",
+    "accentWater": "#0072B2",
+    "accentEnergy": "#E69F00",
+    "statusOk": "#009E73",
+    "statusWarn": "#F0E442",
+    "statusDanger": "#D55E00",
+    "patternOverlay": true,
+    "labelFontScale": 1.05
+  }
+}

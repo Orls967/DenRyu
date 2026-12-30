@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" role="img" aria-label="Turbine Specific Speed (n_q) Engineering Spectrum">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A121C"/>
+      <stop offset="100%" stop-color="#132030"/>
+    </linearGradient>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2F42" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="820" height="400" rx="12" fill="url(#bg)"/>
+  <rect width="820" height="400" rx="12" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="818.5" height="398.5" rx="11.5" fill="none" stroke="#25384D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="820" height="4" rx="2" fill="#10B981"/>
+  <text x="32" y="38" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">HYDROPOWER ENGINEERING COMPARISON  •  02/09</text>
+  <text x="32" y="72" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">Turbine Specific Speed (n_q) Engineering Spectrum</text>
+  <text x="32" y="98" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="13.5">Shape Evolution From Narrow High-Head Runner to Axial Propeller</text>
+  <text x="32" y="156" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Pelton Multi-Jet (n_q 10–30)</text>
+  <rect x="348" y="141" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="348" y="141" width="84" height="24" rx="6" fill="#F97316"/>
+  <text x="32" y="214" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">High-Head Francis (n_q 30–60)</text>
+  <rect x="348" y="199" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="348" y="199" width="189" height="24" rx="6" fill="#F5B942"/>
+  <text x="32" y="272" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">DENRYU Medium Francis (n_q 68) ★</text>
+  <rect x="348" y="257" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="348" y="257" width="260" height="24" rx="6" fill="#10B981"/>
+  <text x="32" y="330" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Kaplan Axial (n_q 150–300)</text>
+  <rect x="348" y="315" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="348" y="315" width="403" height="24" rx="6" fill="#36C5D9"/>
+</svg>

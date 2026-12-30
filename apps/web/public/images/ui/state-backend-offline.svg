@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120" role="img" aria-label="Optional Backend Offline Client WASM Active">
+  <rect width="200" height="120" rx="8" fill="#0B1016" stroke="#2B3B4A"/>
+  <rect x="20" y="36" width="54" height="44" rx="5" fill="#151E27" stroke="#32C786" stroke-width="1.8"/>
+  <text x="47" y="62" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="10" font-weight="700">WASM</text>
+  <line x1="74" y1="58" x2="126" y2="58" stroke="#697D91" stroke-dasharray="4 4" stroke-width="1.8"/>
+  <line x1="94" y1="50" x2="106" y2="66" stroke="#F59E0B" stroke-width="2.2"/>
+  <line x1="106" y1="50" x2="94" y2="66" stroke="#F59E0B" stroke-width="2.2"/>
+  <rect x="126" y="36" width="54" height="44" rx="5" fill="#151E27" stroke="#697D91" stroke-width="1.5"/>
+  <text x="153" y="62" text-anchor="middle" fill="#697D91" font-family="monospace" font-size="10">API</text>
+  <text x="100" y="102" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="8.5">CLIENT CORE 100% ACTIVE</text>
+</svg>

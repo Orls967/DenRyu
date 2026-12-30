@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="SYNCHRONOUS GENERATOR PHASOR DIAGRAM (LAGGING POWER FACTOR 0.85)">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">SYNCHRONOUS GENERATOR PHASOR DIAGRAM (LAGGING POWER FACTOR 0.85)</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Internal EMF E_f leads terminal voltage V_t by power angle δ; active power P ∝ (E_f V_t / X_s) sin δ</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-007 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">E_f = V_t + j I_a X_s + I_a R_a</text>
+  
+        <circle cx="240" cy="300" r="6" fill="#EEF4F8"/>
+        <line x1="240" y1="300" x2="620" y2="300" stroke="#36C5D9" stroke-width="3.5" marker-end="url(#aC)"/>
+        <line x1="240" y1="300" x2="540" y2="128" stroke="#F5B942" stroke-width="3.5" marker-end="url(#aE)"/>
+        <line x1="620" y1="300" x2="540" y2="128" stroke="#2589D8" stroke-width="3" marker-end="url(#aW)"/>
+        <line x1="240" y1="300" x2="430" y2="386" stroke="#32C786" stroke-width="3" marker-end="url(#aG)"/>
+        <path d="M 332 300 A 92 92 0 0 0 318 255" fill="none" stroke="#F5B942" stroke-width="2"/>
+        <path d="M 326 300 A 86 86 0 0 1 314 334" fill="none" stroke="#32C786" stroke-width="2"/>
+        <text x="632" y="304" fill="#36C5D9" font-family="monospace" font-size="13" font-weight="700">V_t (11 kV Terminal)</text>
+        <text x="556" y="128" fill="#F5B942" font-family="monospace" font-size="13" font-weight="700">E_f (Rotor Excitation EMF)</text>
+        <text x="598" y="210" fill="#2589D8" font-family="monospace" font-size="12" font-weight="700">j I_a X_s</text>
+        <text x="444" y="392" fill="#32C786" font-family="monospace" font-size="12" font-weight="700">I_a (Stator Current ≈ 2,950 A)</text>
+        <text x="342" y="280" fill="#F5B942" font-family="monospace" font-size="12">δ ≈ 28° (Torque Angle)</text>
+        <text x="336" y="330" fill="#32C786" font-family="monospace" font-size="11">φ ≈ 31.8° (PF 0.85)</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-007</text>
+</svg>

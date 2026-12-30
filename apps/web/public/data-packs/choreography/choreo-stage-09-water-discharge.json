@@ -1,0 +1,36 @@
+{
+  "id": "choreo-stage-09-water-discharge",
+  "stageId": "stage-09-water-discharge",
+  "title": "Water Discharge",
+  "cameraPresetKey": "cam-preset-tailrace-exit",
+  "durationSeconds": 5.0,
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "highlightedComponentIds": [
+    "comp-draft-tube-outlet",
+    "comp-tailrace",
+    "comp-downstream-channel"
+  ],
+  "transparentShellIds": [
+    "comp-tailrace"
+  ],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -18.0,
+      "flowMode": "discharge"
+    },
+    {
+      "t": 0.5,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 0.0,
+      "flowMode": "discharge"
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 18.0,
+      "flowMode": "discharge"
+    }
+  ]
+}

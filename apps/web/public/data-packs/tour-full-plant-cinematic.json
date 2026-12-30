@@ -1,0 +1,80 @@
+{
+  "assetId": "W3-DAT-019",
+  "type": "camera_tour",
+  "name": "Full Plant Cinematic Overview",
+  "loop": true,
+  "durationSec": 28,
+  "keyframes": [
+    {
+      "t": 0,
+      "pos": [
+        -150,
+        150,
+        150
+      ],
+      "target": [
+        -36,
+        36,
+        0
+      ],
+      "label": "Dam & Reservoir Panorama"
+    },
+    {
+      "t": 7,
+      "pos": [
+        -8,
+        42,
+        46
+      ],
+      "target": [
+        -14,
+        34,
+        -1
+      ],
+      "label": "Penstock & Surge Tank"
+    },
+    {
+      "t": 14,
+      "pos": [
+        17,
+        15,
+        21
+      ],
+      "target": [
+        0,
+        5,
+        0
+      ],
+      "label": "Powerhouse Cutaway"
+    },
+    {
+      "t": 21,
+      "pos": [
+        36,
+        24,
+        14
+      ],
+      "target": [
+        34,
+        10,
+        -12
+      ],
+      "label": "GSU Transformer & 132 kV Switchyard"
+    },
+    {
+      "t": 28,
+      "pos": [
+        -150,
+        150,
+        150
+      ],
+      "target": [
+        -36,
+        36,
+        0
+      ],
+      "label": "Loop Reset"
+    }
+  ],
+  "coordinateFrame": "apps/web/src/components-3d/presets.ts (+Y up, +X downstream, runner at origin)"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "W3-DAT-016",
+  "plantId": "denryu-hydro-unit-01",
+  "title": "Challenge 04 \u2014 Zero-Flow Reverse-Power Motoring Drill",
+  "description": "Guide vanes closed (0%) while breaker remains synchronized in normal mode\u2014demonstrating ANSI 32 motoring interlock condition.",
+  "input": {
+    "netHeadM": 85.0,
+    "requestedFlowRateM3s": 0.0,
+    "guideVaneOpeningPct": 0.0,
+    "turbineEfficiencyRef": 0.92,
+    "generatorEfficiencyRef": 0.975,
+    "requestedLoadW": 25000000,
+    "operatingCondition": "normal",
+    "efficiencyMode": "operating_curve"
+  },
+  "referenceOutput": {
+    "actualFlowRateM3s": 0.0,
+    "hydraulicPowerMW": 0.0,
+    "turbineMechanicalPowerMW": 0.0,
+    "electricalGeneratedPowerMW": 0.0,
+    "deliveredElectricalPowerMW": 0.0,
+    "overallEfficiency": 0.0,
+    "warningCodes": [
+      "INSUFFICIENT_GENERATION_FOR_LOAD",
+      "ZERO_FLOW_MOTORING_RISK"
+    ]
+  },
+  "learningObjectives": [
+    "Explain why rotor stays locked at 250 rpm despite 0 MW mechanical input",
+    "State ANSI 32 relay protection action"
+  ]
+}

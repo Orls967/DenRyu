@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "W3-DAT-013",
+  "plantId": "denryu-hydro-unit-01",
+  "title": "Challenge 01 \u2014 Monsoon Flood & 115 m Ceiling",
+  "description": "Extreme monsoon inflow raises net head to 120 m with 95% guide vanes. Observe HIGH_HEAD_STRUCTURAL_LIMIT and POWER_CEILING_CLAMPED.",
+  "input": {
+    "netHeadM": 120.0,
+    "requestedFlowRateM3s": 70.0,
+    "guideVaneOpeningPct": 95.0,
+    "turbineEfficiencyRef": 0.92,
+    "generatorEfficiencyRef": 0.975,
+    "requestedLoadW": 55000000,
+    "operatingCondition": "high_load",
+    "efficiencyMode": "operating_curve"
+  },
+  "referenceOutput": {
+    "actualFlowRateM3s": 70.0,
+    "hydraulicPowerMW": 82.37586,
+    "turbineMechanicalPowerMW": 58.0,
+    "electricalGeneratedPowerMW": 55.0,
+    "deliveredElectricalPowerMW": 55.0,
+    "overallEfficiency": 0.667671,
+    "warningCodes": [
+      "HIGH_HEAD_STRUCTURAL_LIMIT",
+      "POWER_CEILING_CLAMPED"
+    ]
+  },
+  "learningObjectives": [
+    "Throttle wicket gates to clear POWER_CEILING_CLAMPED",
+    "Explain why spillway bypass is required above 115 m"
+  ]
+}

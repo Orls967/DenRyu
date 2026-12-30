@@ -1,0 +1,35 @@
+{
+  "id": "choreo-stage-05-mechanical-transmission",
+  "stageId": "stage-05-mechanical-transmission",
+  "title": "Mechanical Transmission",
+  "cameraPresetKey": "cam-preset-shaft-coupling",
+  "durationSeconds": 4.5,
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "highlightedComponentIds": [
+    "comp-main-shaft",
+    "comp-bearings"
+  ],
+  "transparentShellIds": [
+    "comp-generator-housing"
+  ],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -18.0,
+      "flowMode": "shaft"
+    },
+    {
+      "t": 0.5,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 0.0,
+      "flowMode": "shaft"
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 18.0,
+      "flowMode": "shaft"
+    }
+  ]
+}

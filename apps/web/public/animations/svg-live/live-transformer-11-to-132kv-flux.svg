@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img" aria-label="GSU 11 kV (Δ) → 132 kV (YNd11) Core Flux">
+  <style>
+    .flow { animation: dashMove 1.4s linear infinite; }
+    .spin { transform-origin: 280px 145px; animation: rotSpin 5s linear infinite; }
+    .pulse { transform-origin: 280px 145px; animation: pulseAnim 1.8s ease-in-out infinite; }
+    .bob { animation: bobAnim 2.4s ease-in-out infinite; }
+    @keyframes dashMove { to { stroke-dashoffset: -48; } }
+    @keyframes rotSpin { to { transform: rotate(360deg); } }
+    @keyframes pulseAnim { 0%,100% { opacity: 0.65; } 50% { opacity: 1.0; } }
+    @keyframes bobAnim { 0%,100% { transform: translateY(-10px); } 50% { transform: translateY(12px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .spin, .pulse, .bob { animation: none !important; }
+    }
+  </style>
+  <rect width="560" height="240" rx="10" fill="#0B1016" stroke="#2B3C4E" stroke-width="1.5"/>
+  <text x="20" y="32" fill="#F5B942" font-family="monospace" font-size="12" font-weight="700">GSU 11 KV (Δ) → 132 KV (YND11) CORE FLUX</text>
+  <text x="540" y="32" text-anchor="end" fill="#6A8095" font-family="monospace" font-size="9.5">CSS LIVE · REDUCED-MOTION SAFE</text>
+  <rect x="150" y="76" width="260" height="138" fill="none" stroke="#9FB1C2" stroke-width="10"/><rect x="150" y="76" width="260" height="138" fill="none" stroke="#F5B942" stroke-width="3" stroke-dasharray="14 10" class="flow"/>
+</svg>

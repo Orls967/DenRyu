@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-label="Sustainability — 50-Year Hydropower Asset Lifecycle">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B121B"/>
+      <stop offset="100%" stop-color="#131E2C"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#2589D8"/>
+    </linearGradient>
+    <pattern id="gridPat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2D3E" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="860" height="440" rx="12" fill="url(#bgGrad)"/>
+  <rect width="860" height="440" rx="12" fill="url(#gridPat)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="438.5" rx="11.5" fill="none" stroke="#25364A" stroke-width="1.5"/>
+  <rect x="0" y="0" width="860" height="4" rx="2" fill="url(#accentGrad)"/>
+  <text x="36" y="38" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">DENRYU SUSTAINABILITY &amp; SAFETY  •  INFOGRAPHIC 14/16</text>
+  <text x="36" y="72" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">50-Year Hydropower Asset Lifecycle</text>
+  <text x="36" y="98" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="14">Civil 80+ yr • Runner 25 yr • Digital AVR 15 yr</text>
+  <text x="738" y="114" fill="#64748B" font-family="JetBrains Mono,monospace" font-size="10.5">Service Life (yrs)</text>
+  <text x="36" y="148" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Concrete Gravity Dam</text>
+  <rect x="260" y="133" width="464" height="24" rx="6" fill="#0D1622" stroke="#1E2F42"/>
+  <rect x="260" y="133" width="460" height="24" rx="6" fill="#64748B"/>
+  <text x="738" y="150" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">100</text>
+  <text x="36" y="198" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Steel Penstock Lining</text>
+  <rect x="260" y="183" width="464" height="24" rx="6" fill="#0D1622" stroke="#1E2F42"/>
+  <rect x="260" y="183" width="391" height="24" rx="6" fill="#2589D8"/>
+  <text x="738" y="200" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">85</text>
+  <text x="36" y="248" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Francis Runner Rehab</text>
+  <rect x="260" y="233" width="464" height="24" rx="6" fill="#0D1622" stroke="#1E2F42"/>
+  <rect x="260" y="233" width="253" height="24" rx="6" fill="#36C5D9"/>
+  <text x="738" y="250" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">55</text>
+  <text x="36" y="298" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Stator Rewind Cycle</text>
+  <rect x="260" y="283" width="464" height="24" rx="6" fill="#0D1622" stroke="#1E2F42"/>
+  <rect x="260" y="283" width="276" height="24" rx="6" fill="#F5B942"/>
+  <text x="738" y="300" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">60</text>
+  <text x="36" y="348" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">SCADA/AVR Upgrade</text>
+  <rect x="260" y="333" width="464" height="24" rx="6" fill="#0D1622" stroke="#1E2F42"/>
+  <rect x="260" y="333" width="138" height="24" rx="6" fill="#A855F7"/>
+  <text x="738" y="350" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">30</text>
+  <line x1="36" y1="396" x2="824" y2="396" stroke="#1E3042"/>
+  <text x="36" y="420" fill="#64748B" font-family="JetBrains Mono,monospace" font-size="10.5">DENRYU 50 MW Reference Plant  •  Illustrative engineering sustainability benchmark (IPCC / ICOLD / IEA methodology)</text>
+</svg>

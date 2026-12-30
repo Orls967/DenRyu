@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "turbineType": "crossflow",
+  "ratedNetHeadM": 32.0,
+  "ratedFlowRateM3s": 2.0,
+  "ratedMechanicalPowerW": 500000,
+  "gridFrequencyHz": 50,
+  "poleCount": 8,
+  "synchronousSpeedRpm": 750.0
+}

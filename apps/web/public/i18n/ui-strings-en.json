@@ -1,0 +1,31 @@
+{
+  "lang": "en",
+  "name": "English",
+  "nav": {
+    "overview": "Overview",
+    "anatomy": "Plant Anatomy",
+    "journey": "Energy Journey",
+    "simulator": "Simulator",
+    "insights": "Insights",
+    "library": "Technical Library"
+  },
+  "inspectorTabs": {
+    "overview": "Overview",
+    "principle": "Principle",
+    "construction": "Construction",
+    "operation": "Operation",
+    "relations": "Relations",
+    "parameters": "Parameters",
+    "maintenance": "Failure & Maint."
+  },
+  "controls": {
+    "run": "Run",
+    "pause": "Pause",
+    "step": "Step +1s",
+    "reset": "Reset",
+    "netHead": "Net Head (H)",
+    "flow": "Requested Flow (Q)",
+    "gate": "Guide Vane Opening",
+    "load": "Requested Grid Load"
+  }
+}

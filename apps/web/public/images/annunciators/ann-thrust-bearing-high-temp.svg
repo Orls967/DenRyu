@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 110" width="220" height="110" role="img" aria-label="Annunciator THRUST BEARING HIGH TEMP RTD">
+  <rect width="220" height="110" rx="8" fill="#0F141A" stroke="#EF4444" stroke-width="2.5"/>
+  <rect x="6" y="6" width="208" height="98" rx="5" fill="#EF4444" fill-opacity="0.16" stroke="#EF4444" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#EF4444"/>
+  <text x="198" y="26" text-anchor="end" fill="#EF4444" font-family="monospace" font-size="9" font-weight="700">ISA-18.2</text>
+  <text x="110" y="52" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="13" font-weight="700">THRUST BEARING</text>
+  <text x="110" y="72" text-anchor="middle" fill="#EF4444" font-family="monospace" font-size="12" font-weight="700">HIGH TEMP RTD</text>
+  <text x="110" y="94" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9.5">&gt; 75 °C ALARM</text>
+</svg>

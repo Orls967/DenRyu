@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 695" width="840" height="695" role="img" aria-label="ISO 128 Print CAD Blueprint - Penstock">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="695" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="667" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="655" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#0E6495" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">PENSTOCK — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: WATER CONVEYANCE  |  AKA: High-Pressure Penstock, Steel Pressure Pipe</text>
+  <text x="808" y="39" text-anchor="end" fill="#0E6495" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-010</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-penstock</text>
+
+  
+  <rect x="32" y="76" width="466" height="431" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+        <path d="M 66 132 L 180 132 L 348 286 L 456 286 L 456 322 L 332 322 L 166 168 L 66 168 Z" fill="#DBEAFE" stroke="#0F1E2E" stroke-width="2.2" />
+        <line x1="94" y1="150" x2="172" y2="150" stroke="#124E89" stroke-width="2.2" marker-end="url(#arrDim)" />
+        <line x1="200" y1="207" x2="322" y2="351" stroke="#124E89" stroke-width="2.2" marker-end="url(#arrDim)" />
+        <rect x="234" y="249" width="26" height="60" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="1.6" transform="rotate(42 247 240)" />
+        <line x1="166" y1="199" x2="166" y2="385" stroke="#266CA9" stroke-dasharray="4 3" />
+        <line x1="166" y1="385" x2="332" y2="385" stroke="#266CA9" stroke-dasharray="4 3" />
+        <text x="114" y="297" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">ΔZ = 85.0 m</text>
+        <text x="348" y="213" fill="#0F1E2E" font-family="monospace" font-size="10">STEEL LINER ASTM A516</text>
+        <text x="348" y="229" fill="#4A6075" font-family="monospace" font-size="9.5">D = 3.8 m · v ≈ 5.3 m/s</text>
+        
+
+  
+  <rect x="506" y="76" width="308" height="431" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#0E6495" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_Penstock · R=22.0m</text>
+  
+            <rect x="514" y="128" width="292" height="77" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Internal diameter</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Internal diameter (illustrative ~3.4 m,</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">accelerating velocity to ~6.6 m/s at 60</text>
+  <text x="524" y="191" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">m³/s)</text>
+  <rect x="514" y="213" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="229" fill="#4A6075" font-family="monospace" font-size="8.8">wall thickness</text>
+            <text x="524" y="247" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">wall thickness (increases toward bottom</text>
+  <text x="524" y="261.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">anchor)</text>
+  <rect x="514" y="283" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="299" fill="#4A6075" font-family="monospace" font-size="8.8">design internal pressure</text>
+            <text x="524" y="317" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">design internal pressure (~1.0–1.4 MPa class</text>
+  <text x="524" y="331.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">at ~85–100 m head)</text>
+  <rect x="514" y="353" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="369" fill="#4A6075" font-family="monospace" font-size="8.8">illustrative conveyance head loss</text>
+            <text x="524" y="387" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">illustrative conveyance head loss (Δ</text>
+  <text x="524" y="401.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">H_loss).</text>
+  <text x="518" y="435" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="451" fill="#0F1E2E" font-family="sans-serif" font-size="10">Channel pressurized water steeply downward into the</text>
+  <text x="524" y="465" fill="#0F1E2E" font-family="sans-serif" font-size="10">Francis turbine while safely containing full static + dynamic</text>
+  <text x="524" y="479" fill="#0F1E2E" font-family="sans-serif" font-size="10">hydrostatic pressure and accelerating flow toward the</text>
+  <text x="524" y="493" fill="#0F1E2E" font-family="sans-serif" font-size="10">spiral casing.</text>
+  <rect x="20" y="521" width="800" height="154" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="586" x2="820" y2="586" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="637" x2="820" y2="637" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="521" x2="480" y2="675" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="521" x2="650" y2="675" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="537" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="552" fill="#0F1E2E" font-family="sans-serif" font-size="10">High-tensile welded structural steel plates (e.g., ASTM A516/A537 or EN S355 equivalents,</text>
+  <text x="32" y="566.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">plant-dependent), circumferential external stiffener rings, concrete anchor blocks at bends,</text>
+  <text x="32" y="580.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">saddle supports, expansion joints, and internal epoxy anti-corrosion lining.</text>
+  <text x="32" y="602" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="617" fill="#0F1E2E" font-family="sans-serif" font-size="10">Inclined or vertical steel pressure conduit descending from the surge tank / tunnel transition</text>
+  <text x="32" y="631.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">down to the powerhouse main inlet valve.</text>
+  <text x="32" y="653" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="667" fill="#124E89" font-family="monospace" font-size="9.5">netHeadM, actualFlowRateM3s, hydraulicPowerW  |  stage-03-water-conveyance</text>
+
+  <text x="492" y="537" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="552" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="602" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="617" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="653" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="667" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="537" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="552" fill="#0E6495" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-010</text>
+  <text x="662" y="602" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="617" fill="#0F1E2E" font-family="monospace" font-size="9.5">YES · [0.0, 2.5, 0.0]</text>
+  <text x="662" y="653" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="667" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 10/36</text>
+</svg>

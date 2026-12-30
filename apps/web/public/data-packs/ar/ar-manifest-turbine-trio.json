@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "modelUrl": "models/ar/ar-tabletop-turbine-trio-1-20.glb",
+  "title": "Pelton · Francis · Kaplan Comparison Trio",
+  "tabletopScale": "1:20",
+  "maxSpanMeters": 0.48,
+  "fileSizeBytes": 20164,
+  "arPlacement": "floor_or_table",
+  "groundOriginY": 0,
+  "hotspots": [
+    {
+      "slot": "hotspot-pelton",
+      "pos": [
+        -0.16,
+        0.1,
+        0
+      ],
+      "label": "Pelton (High H > 300 m)"
+    },
+    {
+      "slot": "hotspot-francis",
+      "pos": [
+        0,
+        0.1,
+        0
+      ],
+      "label": "Francis (DENRYU H = 85 m)"
+    },
+    {
+      "slot": "hotspot-kaplan",
+      "pos": [
+        0.16,
+        0.1,
+        0
+      ],
+      "label": "Kaplan (Low H < 50 m)"
+    }
+  ],
+  "triangles": 444
+}

@@ -1,0 +1,790 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "DENRYU Engineering Analytics API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/health": {
+      "get": {
+        "summary": "Get Health",
+        "operationId": "get_health_api_v1_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Get Health Api V1 Health Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/plant/config": {
+      "get": {
+        "tags": [
+          "plant"
+        ],
+        "summary": "Get Plant Config",
+        "operationId": "get_plant_config_api_v1_plant_config_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SimulationConfigurationSchema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/analytics/sensitivity": {
+      "post": {
+        "tags": [
+          "analytics"
+        ],
+        "summary": "Post Sensitivity",
+        "operationId": "post_sensitivity_api_v1_analytics_sensitivity_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SensitivitySweepRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SensitivitySweepResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/analytics/compare-scenarios": {
+      "post": {
+        "tags": [
+          "analytics"
+        ],
+        "summary": "Post Compare Scenarios",
+        "operationId": "post_compare_scenarios_api_v1_analytics_compare_scenarios_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CompareScenariosRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CompareScenariosResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/analytics/validate-output": {
+      "post": {
+        "tags": [
+          "analytics"
+        ],
+        "summary": "Post Validate Output",
+        "operationId": "post_validate_output_api_v1_analytics_validate_output_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ValidateOutputRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidateOutputResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CompareScenariosRequest": {
+        "properties": {
+          "scenarios": {
+            "items": {
+              "$ref": "#/components/schemas/ScenarioInputItem"
+            },
+            "type": "array",
+            "maxItems": 6,
+            "minItems": 2,
+            "title": "Scenarios"
+          }
+        },
+        "type": "object",
+        "required": [
+          "scenarios"
+        ],
+        "title": "CompareScenariosRequest"
+      },
+      "CompareScenariosResponse": {
+        "properties": {
+          "plantId": {
+            "type": "string",
+            "title": "Plantid"
+          },
+          "baselineScenarioId": {
+            "type": "string",
+            "title": "Baselinescenarioid"
+          },
+          "comparisons": {
+            "items": {
+              "$ref": "#/components/schemas/ScenarioComparisonItem"
+            },
+            "type": "array",
+            "title": "Comparisons"
+          },
+          "isSyntheticEducationalModel": {
+            "type": "boolean",
+            "const": true,
+            "title": "Issyntheticeducationalmodel",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "plantId",
+          "baselineScenarioId",
+          "comparisons"
+        ],
+        "title": "CompareScenariosResponse"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "ParityMetricDiff": {
+        "properties": {
+          "metric": {
+            "type": "string",
+            "title": "Metric"
+          },
+          "clientValue": {
+            "type": "number",
+            "title": "Clientvalue"
+          },
+          "referenceValue": {
+            "type": "number",
+            "title": "Referencevalue"
+          },
+          "relativeError": {
+            "type": "number",
+            "title": "Relativeerror"
+          },
+          "passed": {
+            "type": "boolean",
+            "title": "Passed"
+          }
+        },
+        "type": "object",
+        "required": [
+          "metric",
+          "clientValue",
+          "referenceValue",
+          "relativeError",
+          "passed"
+        ],
+        "title": "ParityMetricDiff"
+      },
+      "ScenarioComparisonItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "hydraulicPowerW": {
+            "type": "number",
+            "title": "Hydraulicpowerw"
+          },
+          "turbineMechanicalPowerW": {
+            "type": "number",
+            "title": "Turbinemechanicalpowerw"
+          },
+          "electricalGeneratedPowerW": {
+            "type": "number",
+            "title": "Electricalgeneratedpowerw"
+          },
+          "deliveredElectricalPowerW": {
+            "type": "number",
+            "title": "Deliveredelectricalpowerw"
+          },
+          "overallEfficiency": {
+            "type": "number",
+            "title": "Overallefficiency"
+          },
+          "turbineTorqueNm": {
+            "type": "number",
+            "title": "Turbinetorquenm"
+          },
+          "deltaElectricalPowerVsBaselineW": {
+            "type": "number",
+            "title": "Deltaelectricalpowervsbaselinew"
+          },
+          "deltaOverallEfficiencyVsBaseline": {
+            "type": "number",
+            "title": "Deltaoverallefficiencyvsbaseline"
+          },
+          "warningCodes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warningcodes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "hydraulicPowerW",
+          "turbineMechanicalPowerW",
+          "electricalGeneratedPowerW",
+          "deliveredElectricalPowerW",
+          "overallEfficiency",
+          "turbineTorqueNm",
+          "deltaElectricalPowerVsBaselineW",
+          "deltaOverallEfficiencyVsBaseline",
+          "warningCodes"
+        ],
+        "title": "ScenarioComparisonItem"
+      },
+      "ScenarioInputItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "input": {
+            "$ref": "#/components/schemas/SimulationInputSchema"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "input"
+        ],
+        "title": "ScenarioInputItem"
+      },
+      "SensitivityAtBasePoint": {
+        "properties": {
+          "localDerivativeElecPowerPerUnit": {
+            "type": "number",
+            "title": "Localderivativeelecpowerperunit"
+          },
+          "unit": {
+            "type": "string",
+            "title": "Unit"
+          }
+        },
+        "type": "object",
+        "required": [
+          "localDerivativeElecPowerPerUnit",
+          "unit"
+        ],
+        "title": "SensitivityAtBasePoint"
+      },
+      "SensitivityPoint": {
+        "properties": {
+          "parameterValue": {
+            "type": "number",
+            "title": "Parametervalue"
+          },
+          "actualFlowRateM3s": {
+            "type": "number",
+            "title": "Actualflowratem3S"
+          },
+          "hydraulicPowerW": {
+            "type": "number",
+            "title": "Hydraulicpowerw"
+          },
+          "turbineMechanicalPowerW": {
+            "type": "number",
+            "title": "Turbinemechanicalpowerw"
+          },
+          "electricalGeneratedPowerW": {
+            "type": "number",
+            "title": "Electricalgeneratedpowerw"
+          },
+          "deliveredElectricalPowerW": {
+            "type": "number",
+            "title": "Deliveredelectricalpowerw"
+          },
+          "turbineEfficiency": {
+            "type": "number",
+            "title": "Turbineefficiency"
+          },
+          "generatorEfficiency": {
+            "type": "number",
+            "title": "Generatorefficiency"
+          },
+          "overallEfficiency": {
+            "type": "number",
+            "title": "Overallefficiency"
+          },
+          "turbineTorqueNm": {
+            "type": "number",
+            "title": "Turbinetorquenm"
+          },
+          "warningCount": {
+            "type": "integer",
+            "title": "Warningcount"
+          }
+        },
+        "type": "object",
+        "required": [
+          "parameterValue",
+          "actualFlowRateM3s",
+          "hydraulicPowerW",
+          "turbineMechanicalPowerW",
+          "electricalGeneratedPowerW",
+          "deliveredElectricalPowerW",
+          "turbineEfficiency",
+          "generatorEfficiency",
+          "overallEfficiency",
+          "turbineTorqueNm",
+          "warningCount"
+        ],
+        "title": "SensitivityPoint"
+      },
+      "SensitivitySweepRequest": {
+        "properties": {
+          "baseInput": {
+            "$ref": "#/components/schemas/SimulationInputSchema"
+          },
+          "sweepParameter": {
+            "type": "string",
+            "enum": [
+              "netHeadM",
+              "requestedFlowRateM3s",
+              "guideVaneOpeningPct",
+              "requestedLoadW"
+            ],
+            "title": "Sweepparameter"
+          },
+          "minValue": {
+            "type": "number",
+            "title": "Minvalue"
+          },
+          "maxValue": {
+            "type": "number",
+            "title": "Maxvalue"
+          },
+          "steps": {
+            "type": "integer",
+            "maximum": 201.0,
+            "minimum": 5.0,
+            "title": "Steps"
+          }
+        },
+        "type": "object",
+        "required": [
+          "baseInput",
+          "sweepParameter",
+          "minValue",
+          "maxValue",
+          "steps"
+        ],
+        "title": "SensitivitySweepRequest"
+      },
+      "SensitivitySweepResponse": {
+        "properties": {
+          "plantId": {
+            "type": "string",
+            "title": "Plantid"
+          },
+          "sweepParameter": {
+            "type": "string",
+            "enum": [
+              "netHeadM",
+              "requestedFlowRateM3s",
+              "guideVaneOpeningPct",
+              "requestedLoadW"
+            ],
+            "title": "Sweepparameter"
+          },
+          "isSyntheticEducationalModel": {
+            "type": "boolean",
+            "const": true,
+            "title": "Issyntheticeducationalmodel",
+            "default": true
+          },
+          "points": {
+            "items": {
+              "$ref": "#/components/schemas/SensitivityPoint"
+            },
+            "type": "array",
+            "title": "Points"
+          },
+          "sensitivityAtBasePoint": {
+            "$ref": "#/components/schemas/SensitivityAtBasePoint"
+          }
+        },
+        "type": "object",
+        "required": [
+          "plantId",
+          "sweepParameter",
+          "points",
+          "sensitivityAtBasePoint"
+        ],
+        "title": "SensitivitySweepResponse"
+      },
+      "SimulationConfigurationSchema": {
+        "properties": {
+          "plantId": {
+            "type": "string",
+            "title": "Plantid"
+          },
+          "waterDensityKgM3": {
+            "type": "number",
+            "title": "Waterdensitykgm3"
+          },
+          "gravityMS2": {
+            "type": "number",
+            "title": "Gravityms2"
+          },
+          "ratedNetHeadM": {
+            "type": "number",
+            "title": "Ratednetheadm"
+          },
+          "minOperatingHeadM": {
+            "type": "number",
+            "title": "Minoperatingheadm"
+          },
+          "maxOperatingHeadM": {
+            "type": "number",
+            "title": "Maxoperatingheadm"
+          },
+          "maxInputHeadM": {
+            "type": "number",
+            "title": "Maxinputheadm"
+          },
+          "ratedGateCapacityFlowM3s": {
+            "type": "number",
+            "title": "Ratedgatecapacityflowm3S"
+          },
+          "ratedBepFlowM3s": {
+            "type": "number",
+            "title": "Ratedbepflowm3S"
+          },
+          "minStableFlowM3s": {
+            "type": "number",
+            "title": "Minstableflowm3S"
+          },
+          "maxInputFlowM3s": {
+            "type": "number",
+            "title": "Maxinputflowm3S"
+          },
+          "ratedTurbineMechPowerW": {
+            "type": "number",
+            "title": "Ratedturbinemechpowerw"
+          },
+          "maxTurbineMechPowerW": {
+            "type": "number",
+            "title": "Maxturbinemechpowerw"
+          },
+          "maxGeneratorElecPowerW": {
+            "type": "number",
+            "title": "Maxgeneratorelecpowerw"
+          },
+          "gridFrequencyHz": {
+            "type": "integer",
+            "title": "Gridfrequencyhz"
+          },
+          "poleCount": {
+            "type": "integer",
+            "title": "Polecount"
+          },
+          "minTorqueAngularSpeedRadS": {
+            "type": "number",
+            "title": "Mintorqueangularspeedrads"
+          },
+          "startupRampDurationS": {
+            "type": "number",
+            "title": "Startuprampdurations"
+          }
+        },
+        "type": "object",
+        "required": [
+          "plantId",
+          "waterDensityKgM3",
+          "gravityMS2",
+          "ratedNetHeadM",
+          "minOperatingHeadM",
+          "maxOperatingHeadM",
+          "maxInputHeadM",
+          "ratedGateCapacityFlowM3s",
+          "ratedBepFlowM3s",
+          "minStableFlowM3s",
+          "maxInputFlowM3s",
+          "ratedTurbineMechPowerW",
+          "maxTurbineMechPowerW",
+          "maxGeneratorElecPowerW",
+          "gridFrequencyHz",
+          "poleCount",
+          "minTorqueAngularSpeedRadS",
+          "startupRampDurationS"
+        ],
+        "title": "SimulationConfigurationSchema"
+      },
+      "SimulationInputSchema": {
+        "properties": {
+          "netHeadM": {
+            "type": "number",
+            "maximum": 130.0,
+            "minimum": 0.0,
+            "title": "Netheadm"
+          },
+          "requestedFlowRateM3s": {
+            "type": "number",
+            "maximum": 80.0,
+            "minimum": 0.0,
+            "title": "Requestedflowratem3S"
+          },
+          "guideVaneOpeningPct": {
+            "type": "number",
+            "maximum": 100.0,
+            "minimum": 0.0,
+            "title": "Guidevaneopeningpct"
+          },
+          "turbineEfficiencyRef": {
+            "type": "number",
+            "maximum": 0.95,
+            "minimum": 0.4,
+            "title": "Turbineefficiencyref"
+          },
+          "generatorEfficiencyRef": {
+            "type": "number",
+            "maximum": 0.99,
+            "minimum": 0.6,
+            "title": "Generatorefficiencyref"
+          },
+          "requestedLoadW": {
+            "type": "number",
+            "maximum": 70000000.0,
+            "minimum": 0.0,
+            "title": "Requestedloadw"
+          },
+          "operatingCondition": {
+            "type": "string",
+            "enum": [
+              "startup",
+              "normal",
+              "partial_load",
+              "high_load",
+              "shutdown"
+            ],
+            "title": "Operatingcondition"
+          },
+          "efficiencyMode": {
+            "type": "string",
+            "enum": [
+              "operating_curve",
+              "fixed_manual"
+            ],
+            "title": "Efficiencymode"
+          }
+        },
+        "type": "object",
+        "required": [
+          "netHeadM",
+          "requestedFlowRateM3s",
+          "guideVaneOpeningPct",
+          "turbineEfficiencyRef",
+          "generatorEfficiencyRef",
+          "requestedLoadW",
+          "operatingCondition",
+          "efficiencyMode"
+        ],
+        "title": "SimulationInputSchema"
+      },
+      "ValidateOutputRequest": {
+        "properties": {
+          "input": {
+            "$ref": "#/components/schemas/SimulationInputSchema"
+          },
+          "clientOutput": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Clientoutput"
+          }
+        },
+        "type": "object",
+        "required": [
+          "input",
+          "clientOutput"
+        ],
+        "title": "ValidateOutputRequest"
+      },
+      "ValidateOutputResponse": {
+        "properties": {
+          "passed": {
+            "type": "boolean",
+            "title": "Passed"
+          },
+          "tolerance": {
+            "type": "number",
+            "title": "Tolerance"
+          },
+          "maxRelativeError": {
+            "type": "number",
+            "title": "Maxrelativeerror"
+          },
+          "metrics": {
+            "items": {
+              "$ref": "#/components/schemas/ParityMetricDiff"
+            },
+            "type": "array",
+            "title": "Metrics"
+          },
+          "isSyntheticEducationalModel": {
+            "type": "boolean",
+            "const": true,
+            "title": "Issyntheticeducationalmodel",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "passed",
+          "tolerance",
+          "maxRelativeError",
+          "metrics"
+        ],
+        "title": "ValidateOutputResponse"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

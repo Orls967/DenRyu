@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 272" width="512" height="272" role="img" aria-label="SYNCHRONOUS SPEED LOCK (n_s = 120f / N_p)">
+  <defs>
+    <pattern id="g24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1B2836" stroke-width="0.7"/>
+    </pattern>
+    <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#36C5D9"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2589D8"/></marker>
+    <marker id="ae" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#F5B942"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#EF4444"/></marker>
+  </defs>
+  <rect width="512" height="272" fill="#0B1016"/>
+  <rect width="512" height="272" fill="url(#g24)" opacity="0.6"/>
+  <rect x="6" y="6" width="500" height="260" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <text x="24" y="34" fill="#36C5D9" font-family="monospace" font-size="11.5" font-weight="700">SYNCHRONOUS SPEED LOCK (n_s = 120f / N_p)</text>
+  <line x1="18" y1="44" x2="494" y2="44" stroke="#2B3B4A"/>
+  
+            <circle cx="136" cy="148" r="66" fill="#202C37" stroke="#36C5D9" stroke-width="2"/>
+            <text x="136" y="142" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="16" font-weight="700">250 RPM</text>
+            <text x="136" y="164" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10">50 Hz · 24 Poles</text>
+            <!-- 3-phase sine wave locked to grid -->
+            <path d="M 232 148 Q 262 88 292 148 T 352 148 T 412 148 T 472 148" fill="none" stroke="#F5B942" stroke-width="2.5"/>
+            <path d="M 252 148 Q 282 88 312 148 T 372 148 T 432 148" fill="none" stroke="#36C5D9" stroke-width="2" stroke-opacity="0.75"/>
+            <path d="M 272 148 Q 302 88 332 148 T 392 148 T 452 148" fill="none" stroke="#32C786" stroke-width="2" stroke-opacity="0.75"/>
+            <text x="352" y="84" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">Locked 3-Phase Grid Frequency (50.00 Hz)</text>
+            <text x="352" y="218" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9.5">Load change varies Torque T &amp; Power Angle δ — NOT steady RPM</text>
+        
+</svg>

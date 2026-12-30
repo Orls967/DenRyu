@@ -1,0 +1,15 @@
+{
+  "id": "case-07-mega-hydro-700mw-itaipu-class",
+  "name": "Mega-Hydro Class Francis (700 MW)",
+  "turbineType": "francis",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 118.4,
+    "ratedFlowRateM3s": 690.0,
+    "ratedElectricalMW": 700.0,
+    "gridFrequencyHz": 60,
+    "poleCount": 78,
+    "synchronousSpeedRpm": 92.3
+  },
+  "comparisonNotes": "Ultra-large slow-speed generator unit inspired by Itaipu/Three Gorges scale."
+}

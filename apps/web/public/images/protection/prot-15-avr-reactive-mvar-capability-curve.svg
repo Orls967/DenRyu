@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-label="60 MVA Synchronous Generator P–Q Capability Envelope">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A121C"/>
+      <stop offset="100%" stop-color="#132030"/>
+    </linearGradient>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2F42" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="860" height="440" rx="12" fill="url(#bg)"/>
+  <rect width="860" height="440" rx="12" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="438.5" rx="11.5" fill="none" stroke="#25384D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="860" height="4" rx="2" fill="#A855F7"/>
+  <text x="32" y="38" fill="#A855F7" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">ANSI / IEEE ELECTRICAL PROTECTION SUITE  •  15/16</text>
+  <text x="32" y="72" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="23" font-weight="700">60 MVA Synchronous Generator P–Q Capability Envelope</text>
+  <text x="32" y="98" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="13.5">Stator Armature, Rotor Field &amp; Under-Excitation Limits</text>
+  <text x="32" y="152" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Rated Active Power 50 MW</text>
+  <rect x="300" y="137" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="300" y="137" width="348" height="24" rx="6" fill="#10B981"/>
+  <text x="738" y="154" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="700">83%</text>
+  <text x="32" y="208" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Over-Excited +30 MVAR</text>
+  <rect x="300" y="193" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="300" y="193" width="319" height="24" rx="6" fill="#F5B942"/>
+  <text x="738" y="210" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="700">76%</text>
+  <text x="32" y="264" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Under-Excited -18 MVAR</text>
+  <rect x="300" y="249" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="300" y="249" width="218" height="24" rx="6" fill="#36C5D9"/>
+  <text x="738" y="266" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="700">52%</text>
+  <text x="32" y="320" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">Apparent Limit 60 MVA</text>
+  <rect x="300" y="305" width="424" height="24" rx="6" fill="#0D1622" stroke="#1E3044"/>
+  <rect x="300" y="305" width="420" height="24" rx="6" fill="#A855F7"/>
+  <text x="738" y="322" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="700">100%</text>
+  <text x="32" y="416" fill="#64748B" font-family="JetBrains Mono,monospace" font-size="10.5">DENRYU 50 MW Unit 01 • IEEE Std C37.102 / C50.12 Educational Protection Reference</text>
+</svg>

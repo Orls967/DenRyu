@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "DENRYU Hydropower Analytics API v1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Reference Postman collection for DENRYU optional FastAPI analytics microservice (apps/api)."
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "GET Health Check",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/health"
+      }
+    },
+    {
+      "name": "POST Sensitivity Sweep (Net Head)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/analytics/sensitivity",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"baseInput\": {\n    \"netHeadM\": 85.0,\n    \"requestedFlowRateM3s\": 60.0,\n    \"guideVaneOpeningPct\": 85.0,\n    \"turbineEfficiencyRef\": 0.92,\n    \"generatorEfficiencyRef\": 0.975,\n    \"requestedLoadW\": 40000000,\n    \"operatingCondition\": \"normal\",\n    \"efficiencyMode\": \"operating_curve\"\n  },\n  \"sweepParameter\": \"netHeadM\",\n  \"minValue\": 40.0,\n  \"maxValue\": 110.0,\n  \"steps\": 15\n}"
+        }
+      }
+    },
+    {
+      "name": "POST Compare Scenarios A-F",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/analytics/compare-scenarios",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"scenarios\": [\n    {\n      \"id\": \"scenario-a-normal\",\n      \"name\": \"Scenario A — Normal Operation\",\n      \"input\": {\n        \"netHeadM\": 85.0,\n        \"requestedFlowRateM3s\": 60.0,\n        \"guideVaneOpeningPct\": 85.0,\n        \"turbineEfficiencyRef\": 0.92,\n        \"generatorEfficiencyRef\": 0.975,\n        \"requestedLoadW\": 40000000,\n        \"operatingCondition\": \"normal\",\n        \"efficiencyMode\": \"operating_curve\"\n      }\n    },\n    {\n      \"id\": \"scenario-b-reduced-flow\",\n      \"name\": \"Scenario B — Reduced Water Flow\",\n      \"input\": {\n        \"netHeadM\": 85.0,\n        \"requestedFlowRateM3s\": 32.0,\n        \"guideVaneOpeningPct\": 50.0,\n        \"turbineEfficiencyRef\": 0.92,\n        \"generatorEfficiencyRef\": 0.975,\n        \"requestedLoadW\": 35000000,\n        \"operatingCondition\": \"partial_load\",\n        \"efficiencyMode\": \"operating_curve\"\n      }\n    },\n    {\n      \"id\": \"scenario-c-reduced-head\",\n      \"name\": \"Scenario C — Reduced Head\",\n      \"input\": {\n        \"netHeadM\": 55.0,\n        \"requestedFlowRateM3s\": 60.0,\n        \"guideVaneOpeningPct\": 85.0,\n        \"turbineEfficiencyRef\": 0.92,\n        \"generatorEfficiencyRef\": 0.975,\n        \"requestedLoadW\": 40000000,\n        \"operatingCondition\": \"partial_load\",\n        \"efficiencyMode\": \"operating_curve\"\n      }\n    },\n    {\n      \"id\": \"scenario-d-efficiency-degradation\",\n      \"name\": \"Scenario D — Efficiency Degradation\",\n      \"input\": {\n        \"netHeadM\": 85.0,\n        \"requestedFlowRateM3s\": 60.0,\n        \"guideVaneOpeningPct\": 85.0,\n        \"turbineEfficiencyRef\": 0.78,\n        \"generatorEfficiencyRef\": 0.9,\n        \"requestedLoadW\": 40000000,\n        \"operatingCondition\": \"normal\",\n        \"efficiencyMode\": \"operating_curve\"\n      }\n    },\n    {\n      \"id\": \"scenario-e-load-variation\",\n      \"name\": \"Scenario E — Load Variation (High Demand)\",\n      \"input\": {\n        \"netHeadM\": 85.0,\n        \"requestedFlowRateM3s\": 60.0,\n        \"guideVaneOpeningPct\": 85.0,\n        \"turbineEfficiencyRef\": 0.92,\n        \"generatorEfficiencyRef\": 0.975,\n        \"requestedLoadW\": 48000000,\n        \"operatingCondition\": \"high_load\",\n        \"efficiencyMode\": \"operating_curve\"\n      }\n    },\n    {\n      \"id\": \"scenario-f-fixed-manual\",\n      \"name\": \"Scenario F — Fixed-Manual Textbook Verification\",\n      \"input\": {\n        \"netHeadM\": 85.0,\n        \"requestedFlowRateM3s\": 60.0,\n        \"guideVaneOpeningPct\": 85.0,\n        \"turbineEfficiencyRef\": 0.91,\n        \"generatorEfficiencyRef\": 0.97,\n        \"requestedLoadW\": 45000000,\n        \"operatingCondition\": \"normal\",\n        \"efficiencyMode\": \"fixed_manual\"\n      }\n    }\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "POST Validate Client-Server Parity",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/analytics/validate-output",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"input\": {\n    \"netHeadM\": 85.0,\n    \"requestedFlowRateM3s\": 60.0,\n    \"guideVaneOpeningPct\": 85.0,\n    \"turbineEfficiencyRef\": 0.92,\n    \"generatorEfficiencyRef\": 0.975,\n    \"requestedLoadW\": 40000000,\n    \"operatingCondition\": \"normal\",\n    \"efficiencyMode\": \"operating_curve\"\n  },\n  \"clientOutput\": {\n    \"hydraulicPowerW\": 50013915.0,\n    \"turbineMechanicalPowerW\": 45927671.41843223,\n    \"electricalGeneratedPowerW\": 44551816.33113002,\n    \"overallEfficiency\": 0.8907884202052573\n  }\n}"
+        }
+      }
+    }
+  ]
+}

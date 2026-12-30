@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760" role="img" aria-label="DENRYU Three-Language System Architecture">
+  <defs>
+    <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0L0 0 0 28" fill="none" stroke="#1A2633" stroke-width="0.8"/></pattern>
+    <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#36C5D9"/></marker>
+    <marker id="ae" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#F5B942"/></marker>
+  </defs>
+  <rect width="1400" height="760" fill="#0B1016"/>
+  <rect width="1400" height="760" fill="url(#g)"/>
+  <rect x="14" y="14" width="1372" height="732" rx="10" fill="none" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="44" y="62" fill="#EEF4F8" font-family="sans-serif" font-size="26" font-weight="700">DENRYU — THREE-LANGUAGE ENGINEERING ARCHITECTURE</text>
+  <text x="44" y="88" fill="#36C5D9" font-family="monospace" font-size="13">OFFLINE-CORE STATIC CLIENT (GITHUB PAGES)  +  OPTIONAL PYTHON FASTAPI ANALYTICS SIDECAR</text>
+
+  <!-- Browser Container -->
+  <rect x="44" y="118" width="930" height="584" rx="10" fill="#121B24" stroke="#36C5D9" stroke-width="2"/>
+  <text x="68" y="148" fill="#36C5D9" font-family="monospace" font-size="13" font-weight="700">BROWSER RUNTIME (CLIENT-SIDE 100% OFFLINE CAPABLE)</text>
+
+  <!-- React UI -->
+  <rect x="74" y="176" width="380" height="190" rx="8" fill="#151E27" stroke="#2B3B4A" stroke-width="1.8"/>
+  <text x="96" y="206" fill="#EEF4F8" font-family="sans-serif" font-size="16" font-weight="700">React 18 + TypeScript + Zustand UI</text>
+  <text x="96" y="232" fill="#9FB1C2" font-family="monospace" font-size="11.5">• 6 Pages: Overview · Anatomy · Journey</text>
+  <text x="96" y="252" fill="#9FB1C2" font-family="monospace" font-size="11.5">  Simulator · Insights · Technical Library</text>
+  <text x="96" y="274" fill="#9FB1C2" font-family="monospace" font-size="11.5">• Recharts Telemetry + KaTeX Equations</text>
+  <text x="96" y="296" fill="#32C786" font-family="monospace" font-size="11.5">• WebGL2 Boundary → 2D SVG Fallback</text>
+  <text x="96" y="318" fill="#36C5D9" font-family="monospace" font-size="11.5">• HashRouter + Reduced Motion Support</text>
+
+  <!-- Three.js / R3F -->
+  <rect x="514" y="176" width="424" height="190" rx="8" fill="#151E27" stroke="#2589D8" stroke-width="1.8"/>
+  <text x="536" y="206" fill="#EEF4F8" font-family="sans-serif" font-size="16" font-weight="700">Three.js / React Three Fiber 3D Engine</text>
+  <text x="536" y="232" fill="#9FB1C2" font-family="monospace" font-size="11.5">• 36 Canonical Components (Node_Comp_*)</text>
+  <text x="536" y="252" fill="#9FB1C2" font-family="monospace" font-size="11.5">• glTF 2.0 GLB + LOD0/LOD1 + HDRI IBL</text>
+  <text x="536" y="274" fill="#9FB1C2" font-family="monospace" font-size="11.5">• Explode Lerp + X/Y/Z Section Clipping</text>
+  <text x="536" y="296" fill="#F5B942" font-family="monospace" font-size="11.5">• 5-Mode Francis Runner + Flow Shaders</text>
+  <text x="536" y="318" fill="#36C5D9" font-family="monospace" font-size="11.5">• Physics-Synced Gate Angle &amp; RPM Spin</text>
+
+  <!-- Web Worker + Rust WASM -->
+  <rect x="74" y="424" width="490" height="244" rx="8" fill="#1A1714" stroke="#F5B942" stroke-width="2"/>
+  <text x="96" y="454" fill="#F5B942" font-family="sans-serif" font-size="16" font-weight="700">Web Worker + Rust → WebAssembly (denryu-engine)</text>
+  <text x="96" y="482" fill="#EEF4F8" font-family="monospace" font-size="12">Non-blocking physics tick (&lt; 2 ms per step)</text>
+  <rect x="96" y="502" width="210" height="66" rx="6" fill="#202C37" stroke="#2B3B4A"/>
+  <text x="112" y="528" fill="#2589D8" font-family="monospace" font-size="11.5" font-weight="700">Hydraulics &amp; Turbine</text>
+  <text x="112" y="550" fill="#9FB1C2" font-family="monospace" font-size="10.5">P_h = ρgQH · η_t(Q/Q_BEP)</text>
+  <rect x="326" y="502" width="216" height="66" rx="6" fill="#202C37" stroke="#2B3B4A"/>
+  <text x="342" y="528" fill="#F5B942" font-family="monospace" font-size="11.5" font-weight="700">Generator &amp; Dispatch</text>
+  <text x="342" y="550" fill="#9FB1C2" font-family="monospace" font-size="10.5">n_s = 120f/N_p · P_e = P_m·η_g</text>
+  <text x="96" y="600" fill="#32C786" font-family="monospace" font-size="11">• Strict SI Units · Input Range Validation · 8 Warning Codes</text>
+  <text x="96" y="622" fill="#9FB1C2" font-family="monospace" font-size="11">• Typed postMessage(SimulationInput) ↔ SimulationOutput</text>
+
+  <!-- Canonical JSON Data -->
+  <rect x="614" y="424" width="324" height="244" rx="8" fill="#151E27" stroke="#32C786" stroke-width="1.8"/>
+  <text x="636" y="454" fill="#32C786" font-family="sans-serif" font-size="16" font-weight="700">Single-Source Canonical Data</text>
+  <text x="636" y="484" fill="#9FB1C2" font-family="monospace" font-size="11">data/plant-config/denryu-unit-01.json</text>
+  <text x="636" y="508" fill="#9FB1C2" font-family="monospace" font-size="11">data/component-metadata/*.json (36)</text>
+  <text x="636" y="532" fill="#9FB1C2" font-family="monospace" font-size="11">data/energy-journey/stages.json (9)</text>
+  <text x="636" y="556" fill="#9FB1C2" font-family="monospace" font-size="11">data/simulation-scenarios/*.json (6)</text>
+  <text x="636" y="580" fill="#9FB1C2" font-family="monospace" font-size="11">data/reference-data/glossary*.json</text>
+  <text x="636" y="608" fill="#36C5D9" font-family="monospace" font-size="11">public/models/manifest.json (36/36)</text>
+
+  <!-- Optional FastAPI Sidecar -->
+  <rect x="1024" y="176" width="332" height="390" rx="10" fill="#151E27" stroke="#F59E0B" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="1048" y="210" fill="#F59E0B" font-family="monospace" font-size="12" font-weight="700">OPTIONAL ANALYTICS BACKEND</text>
+  <text x="1048" y="238" fill="#EEF4F8" font-family="sans-serif" font-size="17" font-weight="700">Python FastAPI + NumPy</text>
+  <text x="1048" y="268" fill="#9FB1C2" font-family="monospace" font-size="11.5">apps/api (Docker / :8000)</text>
+  <rect x="1048" y="290" width="284" height="62" rx="6" fill="#202C37" stroke="#2B3B4A"/>
+  <text x="1064" y="316" fill="#36C5D9" font-family="monospace" font-size="11.5">POST /api/v1/sensitivity-sweep</text>
+  <text x="1064" y="338" fill="#9FB1C2" font-family="monospace" font-size="10">21-pt Head / Flow / Gate Sweep</text>
+  <rect x="1048" y="368" width="284" height="62" rx="6" fill="#202C37" stroke="#2B3B4A"/>
+  <text x="1064" y="394" fill="#32C786" font-family="monospace" font-size="11.5">POST /api/v1/validate-output</text>
+  <text x="1064" y="416" fill="#9FB1C2" font-family="monospace" font-size="10">&lt; 1e-5 Rust ↔ Python Parity Check</text>
+  <text x="1048" y="468" fill="#F59E0B" font-family="monospace" font-size="11">Graceful Offline Degradation:</text>
+  <text x="1048" y="488" fill="#9FB1C2" font-family="monospace" font-size="10.5">If VITE_API_BASE_URL is unset or</text>
+  <text x="1048" y="506" fill="#9FB1C2" font-family="monospace" font-size="10.5">offline, all 6 pages stay 100%</text>
+  <text x="1048" y="524" fill="#9FB1C2" font-family="monospace" font-size="10.5">functional via client Rust/WASM.</text>
+
+  <!-- Connectors -->
+  <line x1="454" y1="270" x2="508" y2="270" stroke="#36C5D9" stroke-width="2.5" marker-start="url(#ac)" marker-end="url(#ac)"/>
+  <line x1="260" y1="366" x2="260" y2="418" stroke="#F5B942" stroke-width="2.5" marker-start="url(#ae)" marker-end="url(#ae)"/>
+  <line x1="740" y1="424" x2="740" y2="372" stroke="#32C786" stroke-width="2.2" marker-end="url(#ac)"/>
+  <line x1="974" y1="320" x2="1020" y2="320" stroke="#F59E0B" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#ae)"/>
+</svg>

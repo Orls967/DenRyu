@@ -1,0 +1,15 @@
+{
+  "id": "case-09-tropical-monsoon-indonesia-cirata-class",
+  "name": "Tropical Monsoon Cascade Unit (126 MW)",
+  "turbineType": "francis",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 112.5,
+    "ratedFlowRateM3s": 135.0,
+    "ratedElectricalMW": 126.0,
+    "gridFrequencyHz": 50,
+    "poleCount": 32,
+    "synchronousSpeedRpm": 187.5
+  },
+  "comparisonNotes": "Indonesian volcanic-basin underground Francis unit (Cirata class)."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "choreo-stage-04-turbine-conversion",
+  "stageId": "stage-04-turbine-conversion",
+  "title": "Turbine Conversion",
+  "cameraPresetKey": "cam-preset-turbine-cutaway",
+  "durationSeconds": 6.0,
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "highlightedComponentIds": [
+    "comp-guide-vanes",
+    "comp-runner",
+    "comp-runner-blades"
+  ],
+  "transparentShellIds": [
+    "comp-spiral-casing"
+  ],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -18.0,
+      "flowMode": "turbine"
+    },
+    {
+      "t": 0.5,
+      "explodeFactor": 0.12,
+      "orbitOffsetDeg": 0.0,
+      "flowMode": "turbine"
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 18.0,
+      "flowMode": "turbine"
+    }
+  ]
+}

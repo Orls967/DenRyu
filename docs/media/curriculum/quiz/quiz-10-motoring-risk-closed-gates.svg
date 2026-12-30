@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" rx="10" fill="#0B1016" stroke="#36C5D9" stroke-width="2"/>
+  <rect x="20" y="18" width="210" height="26" rx="5" fill="#151E27" stroke="#36C5D9"/>
+  <text x="125" y="35" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Q10 · PROTECTION</text>
+  <text x="620" y="35" text-anchor="end" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">DENRYU DIAGNOSTIC QUIZ</text>
+  <text x="24" y="82" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">Why must the synchronizing breaker trip when wicket gates close to 0</text>
+  <text x="24" y="104" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">%?</text>
+  <rect x="24" y="126" width="592" height="44" rx="6" fill="#151E27" stroke="#2B3B4A"/><text x="38" y="153" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">A) To prevent the grid from driving the generator as a synchronous motor</text>
+  <rect x="24" y="180" width="592" height="44" rx="6" fill="#151E27" stroke="#2B3B4A"/><text x="38" y="207" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">B) To save transformer mineral oil</text>
+  <rect x="24" y="234" width="592" height="44" rx="6" fill="#151E27" stroke="#2B3B4A"/><text x="38" y="261" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">C) To prevent the reservoir from emptying</text>
+  <rect x="24" y="294" width="592" height="46" rx="6" fill="#102C22" stroke="#32C786" stroke-width="1.5"/>
+  <text x="38" y="322" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">Answer: A · Reverse power causes generator motoring &amp; runner overheating</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs><radialGradient id="dialBg" cx="50%" cy="42%" r="60%"><stop offset="0%" stop-color="#1A2634"/><stop offset="100%" stop-color="#0B1016"/></radialGradient></defs>
+  <circle cx="150" cy="150" r="144" fill="#151E27" stroke="#2B3B4A" stroke-width="3"/>
+  <circle cx="150" cy="150" r="134" fill="url(#dialBg)" stroke="#36C5D9" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M 73.63 230.37 A 108.00 108.00 0 1 1 251.62 117.42" fill="none" stroke="#36C5D9" stroke-width="10" stroke-opacity="0.82"/>
+  <path d="M 251.62 117.42 A 108.00 108.00 0 0 1 255.40 177.56" fill="none" stroke="#F5B942" stroke-width="10" stroke-opacity="0.82"/>
+  <path d="M 255.40 177.56 A 108.00 108.00 0 0 1 226.37 230.37" fill="none" stroke="#EF4444" stroke-width="10" stroke-opacity="0.82"/>
+  <line x1="82.1" y1="221.9" x2="68.0" y2="236.0" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="92.7" y="215.3" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">0</text>
+  <line x1="55.2" y1="139.0" x2="35.4" y2="135.9" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="70.0" y="145.3" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">0.5</text>
+  <line x1="106.4" y1="68.5" x2="97.3" y2="50.6" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="113.2" y="85.8" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">1</text>
+  <line x1="193.6" y1="68.5" x2="202.7" y2="50.6" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="186.8" y="85.8" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">1.5</text>
+  <line x1="244.8" y1="139.0" x2="264.6" y2="135.9" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="230.0" y="145.3" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">2</text>
+  <line x1="217.9" y1="221.9" x2="232.0" y2="236.0" stroke="#E2E8F0" stroke-width="2.2"/>
+  <text x="207.3" y="215.3" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">2.5</text>
+  <circle cx="247.1" cy="83.5" r="4.5" fill="#36C5D9" stroke="#0B1016" stroke-width="1.5"/>
+  <text x="150" y="98" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SHAFT TORQUE (T)</text>
+  <text x="150" y="218" text-anchor="middle" fill="#F1F5F9" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700">1.75 MN·m</text>
+  <text x="150" y="242" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">T = P_m / ω</text>
+  <g id="needle" transform="rotate(414.0 150 154)">
+    <polygon points="150,56 145,170 155,170" fill="#F5B942" stroke="#0B1016" stroke-width="1"/>
+    <circle cx="150" cy="154" r="11" fill="#1E293B" stroke="#F5B942" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 264" width="680" height="264" role="img" aria-label="Standard — IEEE Std C50.12">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A121C" />
+      <stop offset="100%" stop-color="#132030" />
+    </linearGradient>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2F42" stroke-width="0.6" opacity="0.5" />
+    </pattern>
+  </defs>
+  <rect width="680" height="264" rx="12" fill="url(#bg)" />
+  <rect width="680" height="264" rx="12" fill="url(#g)" />
+  <rect x="0.75" y="0.75" width="678.5" height="262.5" rx="11.5" fill="none" stroke="#25384D" stroke-width="1.5" />
+  <rect x="0" y="0" width="680" height="4" rx="2" fill="#F5B942" />
+  <text x="24" y="34" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">PRIMARY BIBLIOGRAPHY  •  STANDARD  •  2005</text>
+  <rect x="24" y="46" width="230" height="22" rx="5" fill="#F5B942" fill-opacity="0.18" stroke="#F5B942" />
+  <text x="139" y="61" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">IEEE Std C50.12</text>
+  <text x="24" y="88" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">IEEE Standard for 50 Hz and 60 Hz Synchronous Generators and</text>
+  <text x="24" y="112" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Generator/Motors Coupled to Hydraulic Turbines and Rated 5 MVA and</text>
+  <text x="24" y="136" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700">Above</text>
+  <text x="24" y="156" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="11.5">AUTHOR / ORG: Institute of Electrical and Electronics Engineers (IEEE)</text>
+  <line x1="24" y1="168" x2="656" y2="168" stroke="#223447" />
+  <text x="24" y="186" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="13">Electrical, thermal insulation class, overspeed withstand, and</text>
+  <text x="24" y="206" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="13">salient-pole construction requirements for hydro generators.</text>
+
+</svg>

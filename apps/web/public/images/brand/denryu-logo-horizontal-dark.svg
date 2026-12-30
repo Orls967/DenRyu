@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" width="280" height="56" role="img" aria-label="DENRYU Horizontal Logo">
+  <rect x="4" y="4" width="48" height="48" rx="9" fill="#0B1016" stroke="#36C5D9" stroke-opacity="0.45" stroke-width="1.6"/>
+  <circle cx="28" cy="28" r="16" fill="none" stroke="#36C5D9" stroke-width="2" stroke-dasharray="10 6"/>
+  <polygon points="29,15 21,29 28,29 26,41 35,26 28,26" fill="#F5B942"/>
+  <text x="64" y="29" fill="#EEF4F8" font-family="'Space Grotesk',sans-serif" font-size="22" font-weight="700" letter-spacing="2">DENRYU</text>
+  <text x="176" y="28" fill="#36C5D9" font-family="sans-serif" font-size="14" font-weight="600">電流</text>
+  <text x="64" y="45" fill="#697D91" font-family="'JetBrains Mono',monospace" font-size="9.5" letter-spacing="1.4">FRANCIS HYDRO DIGITAL TWIN</text>
+</svg>

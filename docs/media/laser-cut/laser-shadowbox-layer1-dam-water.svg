@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300mm" height="210mm" role="img" aria-label="LAYER 1 (BACK): RESERVOIR &amp; DAM SILHOUETTE">
+  <!-- RED #FF0000 = LASER VECTOR CUT | BLUE #0000FF = VECTOR ENGRAVE | MATERIAL: 3mm ACRYLIC / PLYWOOD -->
+  <rect x="10" y="10" width="280" height="190" fill="none" stroke="#FF0000" stroke-width="0.6"/><path d="M 20 175 L 20 55 L 125 55 L 145 45 L 175 175 L 280 175 Z" fill="none" stroke="#FF0000" stroke-width="0.6"/><path d="M 30 70 Q 75 64 120 70 M 30 90 Q 75 84 120 90" fill="none" stroke="#0000FF" stroke-width="0.4"/>
+  <text x="14" y="206" fill="#0000FF" font-family="monospace" font-size="4.5">LAYER 1 (BACK): RESERVOIR &amp; DAM SILHOUETTE · RED=CUT BLUE=ENGRAVE</text>
+</svg>

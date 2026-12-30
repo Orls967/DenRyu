@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <rect width="720" height="380" rx="8" fill="#0B1016" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="24" y="34" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">DENRYU Verification Pyramid &amp; Cross-Language Parity (TEST_PLAN.md)</text>
+  <polygon points="360,64 460,132 260,132" fill="#F5B942" fill-opacity="0.28" stroke="#F5B942" stroke-width="2"/><text x="360" y="114" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Playwright E2E</text>
+  <polygon points="250,144 470,144 530,216 190,216" fill="#36C5D9" fill-opacity="0.24" stroke="#36C5D9" stroke-width="2"/><text x="360" y="186" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Vitest Web Suites (5 Suites / 17 Tests)</text>
+  <polygon points="180,228 540,228 600,296 120,296" fill="#32C786" fill-opacity="0.24" stroke="#32C786" stroke-width="2"/><text x="360" y="268" text-anchor="middle" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Pytest FastAPI + Rust↔Python Parity (&lt; 1e-5)</text>
+  <polygon points="110,308 610,308 660,356 60,356" fill="#2589D8" fill-opacity="0.28" stroke="#2589D8" stroke-width="2"/><text x="360" y="338" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Rust Unit &amp; Invariant Tests (cargo test — denryu-engine)</text>
+</svg>

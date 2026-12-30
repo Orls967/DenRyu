@@ -1,0 +1,15 @@
+{
+  "id": "case-04-kaplan-low-head-20m-120mw",
+  "name": "Low-Head River Kaplan Unit (120 MW)",
+  "turbineType": "kaplan",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 20.0,
+    "ratedFlowRateM3s": 680.0,
+    "ratedElectricalMW": 120.0,
+    "gridFrequencyHz": 50,
+    "poleCount": 64,
+    "synchronousSpeedRpm": 93.75
+  },
+  "comparisonNotes": "Double-regulated adjustable propeller runner for huge low-head rivers."
+}

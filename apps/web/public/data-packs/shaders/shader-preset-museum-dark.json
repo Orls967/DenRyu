@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Museum Dark Lab Default",
+  "shader": "shaders/w5/denryu-blue-noise-dither-post.glsl",
+  "uniforms": {
+    "uIntensity": 1.0,
+    "exposure": 1.18,
+    "env": "env/denryu-dark-studio-lab.hdr"
+  }
+}

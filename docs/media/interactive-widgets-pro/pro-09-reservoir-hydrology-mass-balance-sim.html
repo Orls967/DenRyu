@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>12-Month Reservoir Hydrology & Ecological Flow Mass Balance — DENRYU Pro Widget</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#081019;color:#e6eef7;line-height:1.5;padding:24px;min-height:100vh}
+.wrap{max-width:1080px;margin:0 auto}
+header{border-left:4px solid #36c5d9;padding-left:16px;margin-bottom:20px}
+.eyebrow{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.12em;color:#36c5d9;text-transform:uppercase}
+h1{font-size:25px;font-weight:800;margin:6px 0 4px;color:#f8fafc}
+.sub{color:#94a3b8;font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px}
+.card{background:#0f1b29;border:1px solid #223549;border-radius:12px;padding:18px}
+.card h2{font:700 13px ui-monospace,monospace;color:#36c5d9;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+label{display:flex;justify-content:space-between;font-size:13px;color:#cbd5e1;margin:9px 0 4px}
+input[type=range]{width:100%;accent-color:#36c5d9;cursor:pointer}
+input[type=number],input[type=text],select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2b4057;background:#0a121c;color:#f8fafc;font-family:ui-monospace,monospace;font-size:13.5px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-top:12px}
+.kpi{background:#0a131f;border:1px solid #1e3145;border-radius:10px;padding:11px}
+.kpi .k{font:600 10px ui-monospace,monospace;color:#94a3b8;text-transform:uppercase}
+.kpi .v{font:800 19px ui-monospace,monospace;color:#36c5d9;margin-top:4px}
+button{background:#152638;color:#e6eef7;border:1px solid #36c5d9;border-radius:8px;padding:8px 13px;font:700 12.5px inherit;cursor:pointer}
+button.primary{background:#36c5d9;color:#081019}
+button.danger{background:#3a1418;border-color:#ef4444;color:#fca5a5}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px ui-monospace,monospace}
+.ok{background:rgba(16,185,129,.18);color:#34d399;border:1px solid #10b981}
+.warn{background:rgba(245,185,66,.18);color:#f5b942;border:1px solid #f5b942}
+.err{background:rgba(239,68,68,.18);color:#f87171;border:1px solid #ef4444}
+canvas{width:100%;height:auto;background:#09111b;border:1px solid #1f3145;border-radius:10px;display:block}
+footer{margin-top:20px;font:11px ui-monospace,monospace;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style></head>
+<body><div class="wrap">
+<header><div class="eyebrow">DENRYU PRO ENGINEERING LAB  •  PRO WIDGET 09/12 • WATERSHED HYDROLOGY</div><h1>12-Month Reservoir Hydrology & Ecological Flow Mass Balance</h1><div class="sub">Balance seasonal monsoon inflow, turbine generation demand, and mandatory environmental minimum flow (e-Flow).</div></header>
+<div class="grid">
+          <div class="card"><h2>Watershed Controls</h2>
+            <label>Climate Inflow Multiplier <span id="vc">1.00×</span></label><input id="cl" type="range" min="0.5" max="1.4" step="0.05" value="1.0">
+            <label>Target Turbine Flow <span id="vt">48 m³/s</span></label><input id="tf" type="range" min="20" max="65" value="48">
+            <label>Mandatory River e-Flow <span id="ve">12 m³/s</span></label><input id="ef" type="range" min="5" max="25" value="12">
+            <div class="kpi-row">
+              <div class="kpi"><div class="k">Annual GWh</div><div class="v" id="gw">241 GWh</div></div>
+              <div class="kpi"><div class="k">Min Reservoir %</div><div class="v" id="mn">62 %</div></div>
+            </div>
+          </div>
+          <div class="card"><h2>Monthly Reservoir Storage Trajectory (%)</h2><canvas id="cv" width="480" height="270"></canvas></div>
+        </div>
+<footer><span>DENRYU 50 MW Francis Unit 01 — Wave 6 Pro Offline Suite</span><span>100% Standalone HTML5 • Zero External CDN</span></footer>
+</div><script>const cv=document.getElementById('cv'), ctx=cv.getContext('2d'), BASE=[88,94,82,68,52,38,30,26,34,54,72,85];
+        function upd(){
+          const cm=+cl.value, qt=+tf.value, qe=+ef.value; vc.textContent=cm.toFixed(2)+'×'; vt.textContent=qt+' m³/s'; ve.textContent=qe+' m³/s';
+          let sto=75, minS=100, gwh=0, pts=[];
+          for(let m=0;m<12;m++){const qin=BASE[m]*cm, qout=qt+qe; sto=Math.max(10,Math.min(100,sto+(qin-qout)*0.45)); minS=Math.min(minS,sto); gwh+=(sto>15?qt:qt*0.5)*85*9.80665*0.89*730/1e6; pts.push(sto);}
+          gw.textContent=gwh.toFixed(0)+' GWh'; mn.textContent=minS.toFixed(0)+' %';
+          ctx.clearRect(0,0,480,270); ctx.strokeStyle='#36c5d9'; ctx.lineWidth=3; ctx.beginPath();
+          pts.forEach((v,i)=>{const x=32+i*38, y=240-v*2.05; i===0?ctx.moveTo(x,y):ctx.lineTo(x,y);}); ctx.stroke();
+          ctx.fillStyle='#94a3b8'; ctx.font='10px monospace'; ctx.fillText('Jan .. Dec Storage (10% MOL to 100% FSL)',100,262);
+        }
+        ['cl','tf','ef'].forEach(i=>document.getElementById(i).oninput=upd); upd();</script></body></html>

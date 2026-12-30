@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="60 MVA HYDRO GENERATOR REACTIVE CAPABILITY CURVE (P–Q DIAGRAM)">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">60 MVA HYDRO GENERATOR REACTIVE CAPABILITY CURVE (P–Q DIAGRAM)</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Operating bounds: Stator Armature Current (60 MVA), Rotor Field Heating, Turbine 50 MW, &amp; Under-Excitation</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-008 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">S = √(P² + Q²) ≤ 60 MVA</text>
+  
+        <line x1="450" y1="96" x2="450" y2="394" stroke="#9FB1C2" stroke-width="1.8"/>
+        <line x1="120" y1="364" x2="780" y2="364" stroke="#9FB1C2" stroke-width="1.8"/>
+        <path d="M 270 364 A 180 180 0 0 1 630 364" fill="none" stroke="#36C5D9" stroke-width="3"/>
+        <path d="M 330 220 L 560 220" stroke="#32C786" stroke-width="2.6" stroke-dasharray="6 4"/>
+        <path d="M 556 220 Q 618 265 628 364" fill="none" stroke="#F5B942" stroke-width="3.2"/>
+        <path d="M 270 364 Q 290 286 346 220" fill="none" stroke="#EF4444" stroke-width="3.2"/>
+        <circle cx="536" cy="240" r="8" fill="#F5B942" stroke="#EEF4F8" stroke-width="2"/>
+        <text x="550" y="236" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">RATED POINT: 50 MW + 31 MVAr (0.85 PF)</text>
+        <text x="456" y="114" fill="#EEF4F8" font-family="monospace" font-size="11">ACTIVE POWER P (MW) ↑</text>
+        <text x="774" y="354" text-anchor="end" fill="#F5B942" font-family="monospace" font-size="11">+Q OVER-EXCITED (LAGGING) →</text>
+        <text x="128" y="354" fill="#EF4444" font-family="monospace" font-size="11">← -Q UNDER-EXCITED (LEADING)</text>
+        <text x="332" y="210" fill="#32C786" font-family="monospace" font-size="10">TURBINE LIMIT (50 MW)</text>
+        <text x="200" y="264" fill="#EF4444" font-family="monospace" font-size="10">STATOR END-CORE LIMIT</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-008</text>
+</svg>

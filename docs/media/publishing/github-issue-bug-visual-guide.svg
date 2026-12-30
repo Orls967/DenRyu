@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" role="img" aria-label="DENRYU GitHub Bug Report Visual Checklist">
+  <rect width="840" height="340" rx="10" fill="#0B1016" stroke="#2B3C4E" stroke-width="1.5"/>
+  <text x="28" y="42" fill="#EEF4F8" font-family="sans-serif" font-size="18" font-weight="700">DENRYU — HOW TO FILE A REPRODUCIBLE ISSUE</text>
+  <text x="28" y="64" fill="#9FB1C2" font-family="monospace" font-size="11">Include these 4 details so maintainers can reproduce deterministically in &lt; 60 seconds:</text>
+  <rect x="28" y="88" width="184" height="218" rx="8" fill="#141D26" stroke="#36C5D9" stroke-width="1.5"/>
+  <text x="120" y="120" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="13" font-weight="700">1. ROUTE &amp; MODE</text>
+  <text x="120" y="156" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="12">Overview / Anatomy /</text>
+  <text x="120" y="176" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="12">Simulator / Insights</text>
+  <text x="120" y="216" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">3D WebGL or 2D SVG?</text>
+
+  <rect x="228" y="88" width="184" height="218" rx="8" fill="#141D26" stroke="#F5B942" stroke-width="1.5"/>
+  <text x="320" y="120" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="13" font-weight="700">2. INPUT PARAMS</text>
+  <text x="320" y="156" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="12">Net Head H, Flow Q,</text>
+  <text x="320" y="176" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="12">Gate u_gv, Scenario</text>
+  <text x="320" y="216" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">e.g. Scenario C (55 m)</text>
+
+  <rect x="428" y="88" width="184" height="218" rx="8" fill="#141D26" stroke="#32C786" stroke-width="1.5"/>
+  <text x="520" y="120" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="13" font-weight="700">3. ENVIRONMENT</text>
+  <text x="520" y="156" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="12">Browser, OS, GPU,</text>
+  <text x="520" y="176" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="12">WASM vs TS Fallback</text>
+  <text x="520" y="216" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">Console / Network log</text>
+
+  <rect x="628" y="88" width="184" height="218" rx="8" fill="#141D26" stroke="#2589D8" stroke-width="1.5"/>
+  <text x="720" y="120" text-anchor="middle" fill="#2589D8" font-family="monospace" font-size="13" font-weight="700">4. EXPECTED VS ACT</text>
+  <text x="720" y="156" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="12">Attach screenshot &amp;</text>
+  <text x="720" y="176" text-anchor="middle" fill="#EEF4F8" font-family="sans-serif" font-size="12">WarningCode badges</text>
+  <text x="720" y="216" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">Check baselines/*.png</text>
+</svg>

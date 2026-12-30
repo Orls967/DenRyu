@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 332" width="560" height="332" role="img" aria-label="Spillway Engineering Blueprint">
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2C3A" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#36C5D9"/>
+    </marker>
+    <marker id="arrWat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2589D8"/>
+    </marker>
+    <marker id="arrEng" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5B942"/>
+    </marker>
+    <marker id="arrWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    </defs>
+  <rect width="560" height="332" fill="#0B1016"/>
+  <rect width="560" height="332" fill="url(#bpGrid)" opacity="0.65"/>
+  <rect x="6" y="6" width="548" height="320" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <rect x="14" y="14" width="532" height="36" rx="4" fill="#151E27" stroke="#2B3B4A"/>
+  <text x="26" y="36" fill="#EEF4F8" font-family="sans-serif" font-size="13" font-weight="700">SPILLWAY — TECHNICAL BLUEPRINT</text>
+  <text x="534" y="36" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="10">comp-spillway</text>
+  
+            <path d="M 70 104 Q 150 94 210 150 L 315 232 Q 345 248 375 220" fill="none" stroke="#EEF4F8" stroke-width="3"/>
+            <path d="M 70 104 Q 150 94 210 150 L 315 232 L 315 256 L 70 256 Z" fill="#5B6773" fill-opacity="0.35"/>
+            <path d="M 135 66 A 48 48 0 0 1 162 108" fill="none" stroke="#F5B942" stroke-width="4"/>
+            <line x1="150" y1="86" x2="200" y2="86" stroke="#F5B942" stroke-width="2"/>
+            <rect x="380" y="236" width="16" height="18" fill="#8C9BA8"/><rect x="412" y="236" width="16" height="18" fill="#8C9BA8"/>
+            <path d="M 164 102 Q 210 135 318 224 Q 350 242 385 215 Q 425 228 490 232" fill="none" stroke="#2589D8" stroke-width="3" marker-end="url(#arrWat)"/>
+            <text x="86" y="72" fill="#F5B942" font-family="monospace" font-size="10">Radial Tainter Gate</text>
+            <text x="348" y="200" fill="#36C5D9" font-family="monospace" font-size="9.5">Flip Bucket / Hydraulic Jump</text>
+  <line x1="18" y1="296" x2="542" y2="296" stroke="#2B3B4A"/>
+  <text x="24" y="316" fill="#697D91" font-family="monospace" font-size="9">R_bound: 18.0 m  ·  Cutaway: SOLID  ·  Explode: [0.0, 0.0, 0.0]</text>
+  <text x="536" y="316" text-anchor="end" fill="#9FB1C2" font-family="monospace" font-size="9">DENRYU UNIT 01</text>
+        
+</svg>

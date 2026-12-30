@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 416" width="680" height="416" role="img" aria-label="Engineering Parameters — Headrace">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B121B" />
+      <stop offset="100%" stop-color="#131E2C" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#36C5D9" />
+      <stop offset="100%" stop-color="#2589D8" />
+    </linearGradient>
+    <pattern id="gridPat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2D3E" stroke-width="0.6" opacity="0.5" />
+    </pattern>
+  </defs>
+  <rect width="680" height="416" rx="12" fill="url(#bgGrad)" />
+  <rect width="680" height="416" rx="12" fill="url(#gridPat)" />
+  <rect x="0.75" y="0.75" width="678.5" height="414.5" rx="11.5" fill="none" stroke="#25364A" stroke-width="1.5" />
+  <rect x="0" y="0" width="680" height="4" rx="2" fill="url(#accentGrad)" />
+  <text x="24" y="34" fill="#36C5D9" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">DENRYU PARAMETERS SPEC  •  07/36  •  SUB B — WATER CONVEYANCE</text>
+  <text x="24" y="64" fill="#F1F5F9" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">Headrace</text>
+  <text x="24" y="84" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="11">ID: comp-headrace   |   LINKED SIM VARS:  +2 more  3s, netHeadM</text>
+  <rect x="556" y="20" width="100" height="26" rx="6" fill="#162333" stroke="#36C5D9" stroke-width="1" />
+  <text x="606" y="37" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="700">TAB 6: PARAMS</text>
+  <rect x="24" y="104" width="632" height="44" rx="7" fill="#0F1824" stroke="#223244" stroke-width="1" />
+  <circle cx="40" cy="126" r="4" fill="#36C5D9" />
+  <text x="54" y="122" fill="#E6EEF7" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600">Internal diameter/area (plant-dependent</text>
+  <text x="54" y="138" fill="#8BA1B8" font-family="JetBrains Mono,monospace" font-size="10">KEY: comp-headrace-param-1</text>
+  <rect x="562" y="116" width="84" height="20" rx="10" fill="#F5B942" fill-opacity="0.16" stroke="#F5B942" stroke-width="1" />
+  <text x="604" y="130" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="9.5" font-weight="700">PLANT-DEP</text>
+  <rect x="24" y="156" width="632" height="44" rx="7" fill="#0F1824" stroke="#223244" stroke-width="1" />
+  <circle cx="40" cy="178" r="4" fill="#36C5D9" />
+  <text x="54" y="174" fill="#E6EEF7" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600">illustrative ~4.8 m equivalent diameter yielding ~3.3 m/s at 60 m³/s)</text>
+  <text x="54" y="190" fill="#8BA1B8" font-family="JetBrains Mono,monospace" font-size="10">KEY: comp-headrace-param-2</text>
+  <rect x="562" y="168" width="84" height="20" rx="10" fill="#F5B942" fill-opacity="0.16" stroke="#F5B942" stroke-width="1" />
+  <text x="604" y="182" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="9.5" font-weight="700">PLANT-DEP</text>
+  <rect x="24" y="208" width="632" height="44" rx="7" fill="#0F1824" stroke="#223244" stroke-width="1" />
+  <circle cx="40" cy="230" r="4" fill="#36C5D9" />
+  <text x="54" y="226" fill="#E6EEF7" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600">design velocity (2.5–4.0 m/s)</text>
+  <text x="54" y="242" fill="#8BA1B8" font-family="JetBrains Mono,monospace" font-size="10">KEY: comp-headrace-param-3</text>
+  <rect x="562" y="220" width="84" height="20" rx="10" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-width="1" />
+  <text x="604" y="234" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="9.5" font-weight="700">CONSTANT</text>
+  <rect x="24" y="260" width="632" height="44" rx="7" fill="#0F1824" stroke="#223244" stroke-width="1" />
+  <circle cx="40" cy="282" r="4" fill="#36C5D9" />
+  <text x="54" y="278" fill="#E6EEF7" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600">roughness height.</text>
+  <text x="54" y="294" fill="#8BA1B8" font-family="JetBrains Mono,monospace" font-size="10">KEY: comp-headrace-param-4</text>
+  <rect x="562" y="272" width="84" height="20" rx="10" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-width="1" />
+  <text x="604" y="286" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="9.5" font-weight="700">CONSTANT</text>
+  <line x1="24" y1="376" x2="656" y2="376" stroke="#1F3042" stroke-width="1" />
+  <text x="24" y="398" fill="#64748B" font-family="JetBrains Mono,monospace" font-size="8.6">DENRYU 50 MW Francis Unit-01  •  Illustrative synthetic educational engineering specification</text>
+  <text x="656" y="398" text-anchor="end" fill="#36C5D9" font-family="JetBrains Mono,monospace" font-size="8.6">250 rpm • 50 Hz • 24 Poles</text>
+</svg>

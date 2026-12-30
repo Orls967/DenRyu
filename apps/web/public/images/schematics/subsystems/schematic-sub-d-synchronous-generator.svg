@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#0B1016"/>
+  <rect x="8" y="8" width="784" height="464" rx="8" fill="#0E151E" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="24" y="34" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">SUBSYSTEM D · 24-POLE SYNCHRONOUS GENERATOR</text>
+  <text x="776" y="34" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">INTERACTIVE 2D SUBSYSTEM CUTAWAY · DENRYU UNIT-01</text>
+  <line x1="20" y1="44" x2="780" y2="44" stroke="#2B3B4A" stroke-width="1"/>
+  <g id="comp-generator-housing" data-component-id="comp-generator-housing">
+    <path d="M 170 95 L 640 95 L 640 345 L 170 345 Z" fill="#2B3540" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="405" y="80" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Sealed Generator Barrel Housing</text>
+  </g>
+  <g id="comp-stator" data-component-id="comp-stator">
+    <path d="M 205 125 L 605 125 L 605 315 L 205 315 Z" fill="#4E5E6E" fill-opacity="0.82" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="250" y="118" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Laminated Silicon-Steel Stator Core</text>
+  </g>
+  <g id="comp-stator-winding" data-component-id="comp-stator-winding">
+    <path d="M 235 142 L 575 142 L 575 298 L 235 298 Z" fill="#B86B35" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="555" y="118" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">3-Phase 11 kV Stator Armature Winding</text>
+  </g>
+  <g id="comp-rotor" data-component-id="comp-rotor">
+    <path d="M 280 162 L 530 162 L 530 278 L 280 278 Z" fill="#8C9BA8" fill-opacity="0.88" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="405" y="200" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">24-Pole Salient Rotor (250 rpm)</text>
+  </g>
+  <g id="comp-field-winding" data-component-id="comp-field-winding">
+    <path d="M 305 182 L 505 182 L 505 258 L 305 258 Z" fill="#C4773B" fill-opacity="0.9" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="405" y="226" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">DC Field Coils</text>
+  </g>
+  <g id="comp-excitation-system" data-component-id="comp-excitation-system">
+    <path d="M 210 30 L 340 30 L 340 85 L 210 85 Z" fill="#36C5D9" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="275" y="62" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Static AVR Exciter</text>
+  </g>
+  <g id="comp-cooling-system" data-component-id="comp-cooling-system">
+    <path d="M 650 135 L 745 135 L 745 305 L 650 305 Z" fill="#3FA6E6" fill-opacity="0.82" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="698" y="224" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Air-Water Coolers</text>
+  </g>
+  <g id="comp-bearings" data-component-id="comp-bearings">
+    <path d="M 325 352 L 485 352 L 485 398 L 325 398 Z" fill="#697D91" fill-opacity="0.9" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="560" y="380" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Kingsbury Thrust &amp; Guide Bearings</text>
+  </g>
+  <g id="comp-main-shaft" data-component-id="comp-main-shaft">
+    <path d="M 378 278 L 432 278 L 432 455 L 378 455 Z" fill="#9AA8B5" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="290" y="435" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Forged Main Shaft (1.75 MN·m)</text>
+  </g>
+</svg>

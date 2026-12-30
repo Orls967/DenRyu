@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Monsoon Flood & Wet Concrete",
+  "shader": "shaders/w5/denryu-rain-streaks-screen.glsl",
+  "uniforms": {
+    "env": "env/time-of-day/env-tod-monsoon-storm.hdr",
+    "uIntensity": 0.85
+  }
+}

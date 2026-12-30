@@ -1,0 +1,34 @@
+{
+  "id": "choreo-stage-08-power-transmission",
+  "stageId": "stage-08-power-transmission",
+  "title": "Power Transmission",
+  "cameraPresetKey": "cam-preset-switchyard-grid",
+  "durationSeconds": 4.5,
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "highlightedComponentIds": [
+    "comp-switchyard",
+    "comp-transmission-line",
+    "comp-electrical-grid"
+  ],
+  "transparentShellIds": [],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -18.0,
+      "flowMode": "transmission"
+    },
+    {
+      "t": 0.5,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 0.0,
+      "flowMode": "transmission"
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 18.0,
+      "flowMode": "transmission"
+    }
+  ]
+}

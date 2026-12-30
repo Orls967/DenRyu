@@ -1,0 +1,15 @@
+{
+  "id": "case-10-alpine-glacial-high-head-class",
+  "name": "Glacial Melt Alpine Francis (180 MW)",
+  "turbineType": "francis",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 260.0,
+    "ratedFlowRateM3s": 78.0,
+    "ratedElectricalMW": 180.0,
+    "gridFrequencyHz": 50,
+    "poleCount": 18,
+    "synchronousSpeedRpm": 333.3
+  },
+  "comparisonNotes": "High-head seasonal snowmelt storage station with long pressure tunnel."
+}

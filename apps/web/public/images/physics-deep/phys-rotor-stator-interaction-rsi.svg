@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="ROTOR–STATOR INTERACTION (RSI): 15 BLADES VS 20 WICKET GATES">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">ROTOR–STATOR INTERACTION (RSI): 15 BLADES VS 20 WICKET GATES</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Diametral mode k = |m·Z_b - n·Z_g| = |1·15 - 1·20| = 5 avoids dangerous k = 0, 1, 2 resonance</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-019 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">BPF = Z_b · (n/60) = 62.5 Hz</text>
+  
+        <rect x="44" y="106" width="380" height="274" rx="8" fill="#1D2A38" stroke="#2B3C4E"/>
+        <circle cx="234" cy="244" r="98" fill="none" stroke="#36C5D9" stroke-width="2" stroke-dasharray="6 4"/>
+        <circle cx="234" cy="244" r="64" fill="none" stroke="#F5B942" stroke-width="2.5"/>
+        <circle cx="332.0" cy="244.0" r="4.5" fill="#36C5D9"/><circle cx="327.2" cy="274.3" r="4.5" fill="#36C5D9"/><circle cx="313.3" cy="301.6" r="4.5" fill="#36C5D9"/><circle cx="291.6" cy="323.3" r="4.5" fill="#36C5D9"/><circle cx="264.3" cy="337.2" r="4.5" fill="#36C5D9"/><circle cx="234.0" cy="342.0" r="4.5" fill="#36C5D9"/><circle cx="203.7" cy="337.2" r="4.5" fill="#36C5D9"/><circle cx="176.4" cy="323.3" r="4.5" fill="#36C5D9"/><circle cx="154.7" cy="301.6" r="4.5" fill="#36C5D9"/><circle cx="140.8" cy="274.3" r="4.5" fill="#36C5D9"/><circle cx="136.0" cy="244.0" r="4.5" fill="#36C5D9"/><circle cx="140.8" cy="213.7" r="4.5" fill="#36C5D9"/><circle cx="154.7" cy="186.4" r="4.5" fill="#36C5D9"/><circle cx="176.4" cy="164.7" r="4.5" fill="#36C5D9"/><circle cx="203.7" cy="150.8" r="4.5" fill="#36C5D9"/><circle cx="234.0" cy="146.0" r="4.5" fill="#36C5D9"/><circle cx="264.3" cy="150.8" r="4.5" fill="#36C5D9"/><circle cx="291.6" cy="164.7" r="4.5" fill="#36C5D9"/><circle cx="313.3" cy="186.4" r="4.5" fill="#36C5D9"/><circle cx="327.2" cy="213.7" r="4.5" fill="#36C5D9"/>
+        <circle cx="298.0" cy="244.0" r="5" fill="#F5B942"/><circle cx="292.5" cy="270.0" r="5" fill="#F5B942"/><circle cx="276.8" cy="291.6" r="5" fill="#F5B942"/><circle cx="253.8" cy="304.9" r="5" fill="#F5B942"/><circle cx="227.3" cy="307.6" r="5" fill="#F5B942"/><circle cx="202.0" cy="299.4" r="5" fill="#F5B942"/><circle cx="182.2" cy="281.6" r="5" fill="#F5B942"/><circle cx="171.4" cy="257.3" r="5" fill="#F5B942"/><circle cx="171.4" cy="230.7" r="5" fill="#F5B942"/><circle cx="182.2" cy="206.4" r="5" fill="#F5B942"/><circle cx="202.0" cy="188.6" r="5" fill="#F5B942"/><circle cx="227.3" cy="180.4" r="5" fill="#F5B942"/><circle cx="253.8" cy="183.1" r="5" fill="#F5B942"/><circle cx="276.8" cy="196.4" r="5" fill="#F5B942"/><circle cx="292.5" cy="218.0" r="5" fill="#F5B942"/>
+        <text x="234" y="128" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="11" font-weight="700">Z_g = 20 (Cyan) · Z_b = 15 (Gold)</text>
+
+        <rect x="446" y="106" width="410" height="274" rx="8" fill="#0F1822" stroke="#2B3C4E"/>
+        <text x="466" y="138" fill="#36C5D9" font-family="monospace" font-size="12" font-weight="700">HARMONIC EXCITATION AUDIT (250 RPM)</text>
+        <text x="466" y="176" fill="#EEF4F8" font-family="monospace" font-size="11">• Shaft Frequency f_0 = 250 / 60 = 4.167 Hz</text>
+        <text x="466" y="206" fill="#F5B942" font-family="monospace" font-size="11">• Blade Passing Freq = 15 × 4.167 = 62.50 Hz</text>
+        <text x="466" y="236" fill="#2589D8" font-family="monospace" font-size="11">• Guide Vane Passing = 20 × 4.167 = 83.33 Hz</text>
+        <text x="466" y="274" fill="#32C786" font-family="monospace" font-size="11.5" font-weight="700">• Lowest Mode k = GCD(15,20) = 5 (SAFE!)</text>
+        <text x="466" y="306" fill="#9FB1C2" font-family="sans-serif" font-size="11">Higher diametral mode k = 5 produces stiffer</text>
+        <text x="466" y="326" fill="#9FB1C2" font-family="sans-serif" font-size="11">crown deflection and eliminates low-order</text>
+        <text x="466" y="346" fill="#9FB1C2" font-family="sans-serif" font-size="11">acoustic fatigue cracking in the spiral casing.</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-019</text>
+</svg>

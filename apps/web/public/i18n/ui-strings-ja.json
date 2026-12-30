@@ -1,0 +1,31 @@
+{
+  "lang": "ja",
+  "name": "日本語",
+  "nav": {
+    "overview": "概要",
+    "anatomy": "発電所構造",
+    "journey": "エネルギー変換",
+    "simulator": "シミュレータ",
+    "insights": "工学分析",
+    "library": "技術ライブラリ"
+  },
+  "inspectorTabs": {
+    "overview": "概要",
+    "principle": "原理",
+    "construction": "構造・材料",
+    "operation": "運転機構",
+    "relations": "接続関係",
+    "parameters": "仕様値",
+    "maintenance": "故障と保守"
+  },
+  "controls": {
+    "run": "実行",
+    "pause": "一時停止",
+    "step": "+1秒ステップ",
+    "reset": "リセット",
+    "netHead": "有効落差 (H)",
+    "flow": "要求流量 (Q)",
+    "gate": "ガイドベーン開度",
+    "load": "系統負荷要求"
+  }
+}

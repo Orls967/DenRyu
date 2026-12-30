@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#0B1016"/>
+  <rect x="8" y="8" width="784" height="464" rx="8" fill="#0E151E" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="24" y="34" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">SUBSYSTEM B · WATER CONVEYANCE SYSTEM</text>
+  <text x="776" y="34" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">INTERACTIVE 2D SUBSYSTEM CUTAWAY · DENRYU UNIT-01</text>
+  <line x1="20" y1="44" x2="780" y2="44" stroke="#2B3B4A" stroke-width="1"/>
+  <g id="comp-headrace" data-component-id="comp-headrace">
+    <path d="M 40 155 L 220 155 L 220 205 L 40 205 Z" fill="#4E5E6E" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="130" y="140" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Headrace Approach Conduit</text>
+  </g>
+  <g id="comp-pressure-tunnel" data-component-id="comp-pressure-tunnel">
+    <path d="M 220 155 L 490 155 L 490 205 L 220 205 Z" fill="#3D4E5E" fill-opacity="0.9" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="355" y="232" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Rock/Concrete-Lined Pressure Tunnel</text>
+  </g>
+  <g id="comp-surge-tank" data-component-id="comp-surge-tank">
+    <path d="M 445 45 L 515 45 L 515 162 L 445 162 Z" fill="#2589D8" fill-opacity="0.7" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="560" y="88" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Differential Surge Tank (Water Hammer Buffer)</text>
+  </g>
+  <g id="comp-penstock" data-component-id="comp-penstock">
+    <path d="M 490 165 L 740 375 L 710 415 L 465 205 Z" fill="#36C5D9" fill-opacity="0.78" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="645" y="275" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">High-Pressure Inclined Steel Penstock (H = 85 m)</text>
+  </g>
+</svg>

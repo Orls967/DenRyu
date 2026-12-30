@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "modelUrl": "models/ar/ar-tabletop-full-plant-1-150.glb",
+  "title": "DENRYU Unit 01 Full Plant Tabletop Diorama",
+  "tabletopScale": "1:150",
+  "maxSpanMeters": 0.65,
+  "fileSizeBytes": 16516,
+  "arPlacement": "floor_or_table",
+  "groundOriginY": 0,
+  "hotspots": [
+    {
+      "slot": "hotspot-dam",
+      "pos": [
+        -0.08,
+        0.22,
+        0
+      ],
+      "label": "Gravity Dam (H = 85 m)"
+    },
+    {
+      "slot": "hotspot-turbine",
+      "pos": [
+        0.15,
+        0.08,
+        0
+      ],
+      "label": "50 MW Francis Turbine"
+    },
+    {
+      "slot": "hotspot-gsu",
+      "pos": [
+        0.26,
+        0.06,
+        0
+      ],
+      "label": "60 MVA 11/132 kV GSU"
+    }
+  ],
+  "triangles": 172
+}

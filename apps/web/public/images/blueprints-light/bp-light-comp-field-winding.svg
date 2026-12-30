@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 682" width="840" height="682" role="img" aria-label="ISO 128 Print CAD Blueprint - Field Winding">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="682" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="654" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="642" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#B45309" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">FIELD WINDING — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: GENERATOR  |  AKA: Rotor Field Coils, Excitation Windings</text>
+  <text x="808" y="39" text-anchor="end" fill="#B45309" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-021</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-field-winding</text>
+
+  
+  <rect x="32" y="76" width="466" height="385" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+            <circle cx="263" cy="271" r="118" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="2.2" />
+            <circle cx="263" cy="271" r="96" fill="#FFFFFF" stroke="#124E89" stroke-width="1.8" />
+            <circle cx="263" cy="271" r="76" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="2" />
+            <circle cx="263" cy="271" r="26" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2" />
+            <rect x="342.0" y="267" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(0 347.0 224.0)" /><rect x="339.1" y="288.7" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(15 344.1 245.7)" /><rect x="330.7" y="309" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(30 335.7 266.0)" /><rect x="317.4" y="326.4" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(45 322.4 283.4)" /><rect x="300.0" y="339.7" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(60 305.0 296.7)" /><rect x="279.7" y="348.1" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(75 284.7 305.1)" /><rect x="258.0" y="351" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(90 263.0 308.0)" /><rect x="236.3" y="348.1" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(105 241.3 305.1)" /><rect x="216.0" y="339.7" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(120 221.0 296.7)" /><rect x="198.6" y="326.4" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(135 203.6 283.4)" /><rect x="185.3" y="309" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(150 190.3 266.0)" /><rect x="176.9" y="288.7" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(165 181.9 245.7)" /><rect x="174.0" y="267" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(180 179.0 224.0)" /><rect x="176.9" y="229.3" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(195 181.9 202.3)" /><rect x="185.3" y="209" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(210 190.3 182.0)" /><rect x="198.6" y="160.6" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(225 203.6 164.6)" /><rect x="216.0" y="147.3" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(240 221.0 151.3)" /><rect x="236.3" y="138.9" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(255 241.3 142.9)" /><rect x="258.0" y="136.0" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(270 263.0 140.0)" /><rect x="279.7" y="138.9" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(285 284.7 142.9)" /><rect x="300.0" y="147.3" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(300 305.0 151.3)" /><rect x="317.4" y="160.6" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(315 322.4 164.6)" /><rect x="330.7" y="209" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(330 335.7 182.0)" /><rect x="339.1" y="229.3" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(345 344.1 202.3)" />
+            <line x1="263" y1="84" x2="263" y2="409" stroke="#266CA9" stroke-dasharray="8 4 2 4" />
+            <line x1="110" y1="271" x2="416" y2="271" stroke="#266CA9" stroke-dasharray="8 4 2 4" />
+            <text x="263" y="415" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">24 SALIENT POLES · AIR GAP 24 mm · STATOR OD 8.6 m · 250 RPM</text>
+            
+
+  
+  <rect x="506" y="76" width="308" height="385" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#B45309" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_FieldWinding · R=3.0m</text>
+  
+            <rect x="514" y="128" width="292" height="77" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Rated field current &amp; voltage</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Rated field current &amp; voltage</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">(plant-dependent, typically 200–1200 A DC at</text>
+  <text x="524" y="191" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">100–400 V DC)</text>
+  <rect x="514" y="213" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="229" fill="#4A6075" font-family="monospace" font-size="8.8">insulation thermal class</text>
+            <text x="524" y="247" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">insulation thermal class (Class F 155 °C /</text>
+  <text x="524" y="261.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Class H 180 °C per IEEE C50.12)</text>
+  <rect x="514" y="283" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="299" fill="#4A6075" font-family="monospace" font-size="8.8">I^2 R copper field loss.</text>
+            <text x="524" y="317" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">I^2 R copper field loss.</text>
+            
+  <text x="518" y="403" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="419" fill="#0F1E2E" font-family="sans-serif" font-size="10">Produce the steady, controllable DC magnetomotive force</text>
+  <text x="524" y="433" fill="#0F1E2E" font-family="sans-serif" font-size="10">(MMF) establishing alternating North-South magnetic poles</text>
+  <text x="524" y="447" fill="#0F1E2E" font-family="sans-serif" font-size="10">around the rotor perimeter.</text>
+  <rect x="20" y="475" width="800" height="187" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="554" x2="820" y2="554" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="605" x2="820" y2="605" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="475" x2="480" y2="662" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="475" x2="650" y2="662" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="491" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="506" fill="#0F1E2E" font-family="sans-serif" font-size="10">Edge-wound flat copper strap coils (allowing superior heat dissipation on outer edges) or</text>
+  <text x="32" y="520.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">insulated multi-turn rectangular copper conductors, insulated from the steel pole body with</text>
+  <text x="32" y="534.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">Class F/H epoxy-mica/Nomex pole collars and held firmly against centrifugal force by pole</text>
+  <text x="32" y="548.6" fill="#0F1E2E" font-family="sans-serif" font-size="10">shoes and inter-pole V-blocks/braces.</text>
+  <text x="32" y="570" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="585" fill="#0F1E2E" font-family="sans-serif" font-size="10">Wound concentrically around each of the 24 salient pole bodies on the outer periphery of</text>
+  <text x="32" y="599.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">comp-rotor.</text>
+  <text x="32" y="621" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="635" fill="#124E89" font-family="monospace" font-size="9.5">generatorEfficiency, electricalGeneratedPowerW |</text>
+  <text x="32" y="648.5" fill="#124E89" font-family="monospace" font-size="9.5">stage-06-electrical-generation</text>
+  <text x="492" y="491" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="506" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="570" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="585" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="621" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="635" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="491" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="506" fill="#B45309" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-021</text>
+  <text x="662" y="570" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="585" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [0.0, 5.8, 0.0]</text>
+  <text x="662" y="621" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="635" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 21/36</text>
+</svg>

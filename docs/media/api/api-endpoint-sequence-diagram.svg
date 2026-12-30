@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420">
+  <rect width="880" height="420" rx="8" fill="#0B1016" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="24" y="34" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">DENRYU FastAPI Endpoint Sequence (/api/v1 — API_CONTRACT.md §4–5)</text>
+  <rect x="44" y="58" width="170" height="40" rx="6" fill="#151E27" stroke="#36C5D9"/><text x="129" y="83" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="12">React Web App</text>
+  <rect x="355" y="58" width="170" height="40" rx="6" fill="#151E27" stroke="#F5B942"/><text x="440" y="83" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="12">FastAPI Gateway</text>
+  <rect x="666" y="58" width="170" height="40" rx="6" fill="#151E27" stroke="#32C786"/><text x="751" y="83" text-anchor="middle" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="12">Python physics.py</text>
+  <line x1="129" y1="98" x2="129" y2="394" stroke="#2B3B4A" stroke-dasharray="4 4"/>
+  <line x1="440" y1="98" x2="440" y2="394" stroke="#2B3B4A" stroke-dasharray="4 4"/>
+  <line x1="751" y1="98" x2="751" y2="394" stroke="#2B3B4A" stroke-dasharray="4 4"/>
+  <line x1="129" y1="142" x2="440" y2="142" stroke="#36C5D9" stroke-width="2"/><text x="284" y="134" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="10.5">GET /api/v1/health → 200 OK</text>
+  <line x1="129" y1="196" x2="440" y2="196" stroke="#36C5D9" stroke-width="2"/><text x="284" y="188" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="10.5">GET /api/v1/plant/unit-01 → JSON Config</text>
+  <line x1="129" y1="256" x2="440" y2="256" stroke="#F5B942" stroke-width="2.2"/><text x="284" y="248" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5">POST /api/v1/analytics/sensitivity-sweep</text>
+  <line x1="440" y1="280" x2="751" y2="280" stroke="#32C786" stroke-width="2"/><text x="595" y="272" text-anchor="middle" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="10.5">Evaluate 21 steps + local dP/dx</text>
+  <line x1="129" y1="340" x2="440" y2="340" stroke="#32C786" stroke-width="2.2"/><text x="284" y="332" text-anchor="middle" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="10.5">POST /api/v1/analytics/validate-output</text>
+  <line x1="440" y1="364" x2="751" y2="364" stroke="#32C786" stroke-width="2"/><text x="595" y="356" text-anchor="middle" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="10.5">Verify maxRelError &lt; 1e-5 vs WASM</text>
+</svg>

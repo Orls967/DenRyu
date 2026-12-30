@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 272" width="512" height="272" role="img" aria-label="GSU STEP-UP: WHY HIGH VOLTAGE CUTS I²R LOSS BY 144×">
+  <defs>
+    <pattern id="g24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1B2836" stroke-width="0.7"/>
+    </pattern>
+    <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#36C5D9"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2589D8"/></marker>
+    <marker id="ae" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#F5B942"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#EF4444"/></marker>
+  </defs>
+  <rect width="512" height="272" fill="#0B1016"/>
+  <rect width="512" height="272" fill="url(#g24)" opacity="0.6"/>
+  <rect x="6" y="6" width="500" height="260" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <text x="24" y="34" fill="#36C5D9" font-family="monospace" font-size="11.5" font-weight="700">GSU STEP-UP: WHY HIGH VOLTAGE CUTS I²R LOSS BY 144×</text>
+  <line x1="18" y1="44" x2="494" y2="44" stroke="#2B3B4A"/>
+  
+            <!-- 11 kV Bar -->
+            <text x="36" y="88" fill="#EF4444" font-family="monospace" font-size="10.5" font-weight="700">At 11 kV (Generator Out): I ≈ 2,340 A</text>
+            <rect x="36" y="98" width="420" height="28" rx="4" fill="#EF4444" fill-opacity="0.35" stroke="#EF4444" stroke-width="1.8"/>
+            <text x="246" y="116" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">Line Heat Loss P_loss = 3 I² R  (100% Baseline — Huge Waste!)</text>
+            <!-- 132 kV Bar -->
+            <text x="36" y="168" fill="#32C786" font-family="monospace" font-size="10.5" font-weight="700">At 132 kV (12× Step-Up): I ≈ 195 A (1/12×)</text>
+            <rect x="36" y="178" width="16" height="28" rx="3" fill="#32C786" stroke="#32C786" stroke-width="1.8"/>
+            <text x="64" y="196" fill="#32C786" font-family="monospace" font-size="10.5" font-weight="700">0.69% Loss (144× Smaller I²R Heat Loss!)</text>
+            <text x="36" y="242" fill="#9FB1C2" font-family="monospace" font-size="9.5">Same 44.55 MW transmitted · P_loss scales inversely with (V₂/V₁)²</text>
+        
+</svg>

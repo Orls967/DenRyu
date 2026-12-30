@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 628" width="420" height="628" role="img" aria-label="Bearings flashcard">
+<rect width="420" height="628" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM D · comp-bearings</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Bearings</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Upper/lower generator bearing brackets surrounding</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">comp-main-shaft (combining an axial Thrust Bearing above or</text>
+<text x="20" y="168" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">below the rotor and radial Guide Bearings along the shaft).</text>
+<text x="20" y="199" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Support the entire vertical axial weight of the rotating assembly plus</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">downward hydraulic water thrust on the runner while maintaining</text>
+<text x="20" y="253" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">concentric radial alignment of the rotor inside the narrow stator air</text>
+<text x="20" y="270" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">gap with ultra-low friction.</text>
+<rect x="16" y="291" width="388" height="157" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="313" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="337" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Axial thrust load capacity (hundreds of metric tons,</text>
+<text x="38" y="353" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">plant-dependent)</text>
+<text x="28" y="374" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• normal Babbitt pad operating temperature (~55–75 °C, alarm</text>
+<text x="38" y="390" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">~85–90 °C, trip ~95–100 °C)</text>
+<text x="28" y="411" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• mechanical friction loss (~0.2–0.5% of unit output, factored into</text>
+<text x="38" y="427" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">generatorEfficiency / mechanical windage-friction)</text>
+<rect x="16" y="462" width="388" height="130" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="484" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="508" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Babbitt pad wiping due to oil-lift failure or cooling loss</text>
+<text x="28" y="529" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• water contamination emulsifying bearing oil</text>
+<text x="28" y="550" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• shaft-voltage circulating currents causing electrical pitting</text>
+<text x="28" y="571" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• oil seal vapor leakage contaminating stator windings</text>
+<text x="210" y="610" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

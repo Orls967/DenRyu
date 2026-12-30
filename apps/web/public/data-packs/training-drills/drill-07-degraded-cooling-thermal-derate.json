@@ -1,0 +1,20 @@
+{
+  "id": "drill-07-degraded-cooling-thermal-derate",
+  "title": "Stator Cooler Fouling & Thermal Derating",
+  "difficulty": "advanced",
+  "estimatedMinutes": 8,
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Apply Scenario D degraded generator efficiency (90%)"
+    },
+    {
+      "order": 2,
+      "instruction": "Quantify extra generator thermal loss (+3.2 MW heat)"
+    },
+    {
+      "order": 3,
+      "instruction": "Derate unit output to keep winding Class F < 130 °C"
+    }
+  ]
+}

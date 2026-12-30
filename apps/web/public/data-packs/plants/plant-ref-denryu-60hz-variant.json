@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "turbineType": "francis",
+  "ratedNetHeadM": 85.0,
+  "ratedFlowRateM3s": 60.0,
+  "ratedMechanicalPowerW": 50000000,
+  "gridFrequencyHz": 60,
+  "poleCount": 24,
+  "synchronousSpeedRpm": 300.0
+}

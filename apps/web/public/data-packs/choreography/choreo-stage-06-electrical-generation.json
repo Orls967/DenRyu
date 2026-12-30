@@ -1,0 +1,37 @@
+{
+  "id": "choreo-stage-06-electrical-generation",
+  "stageId": "stage-06-electrical-generation",
+  "title": "Electrical Generation",
+  "cameraPresetKey": "cam-preset-generator-hall",
+  "durationSeconds": 6.0,
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "highlightedComponentIds": [
+    "comp-rotor",
+    "comp-field-winding",
+    "comp-stator-winding",
+    "comp-excitation-system"
+  ],
+  "transparentShellIds": [
+    "comp-generator-housing"
+  ],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -18.0,
+      "flowMode": "generator"
+    },
+    {
+      "t": 0.5,
+      "explodeFactor": 0.12,
+      "orbitOffsetDeg": 0.0,
+      "flowMode": "generator"
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 18.0,
+      "flowMode": "generator"
+    }
+  ]
+}

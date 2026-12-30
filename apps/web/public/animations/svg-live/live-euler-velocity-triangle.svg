@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img" aria-label="Euler Velocity Triangle (u₁, c₁, w₁)">
+  <style>
+    .flow { animation: dashMove 1.4s linear infinite; }
+    .spin { transform-origin: 280px 145px; animation: rotSpin 5s linear infinite; }
+    .pulse { transform-origin: 280px 145px; animation: pulseAnim 1.8s ease-in-out infinite; }
+    .bob { animation: bobAnim 2.4s ease-in-out infinite; }
+    @keyframes dashMove { to { stroke-dashoffset: -48; } }
+    @keyframes rotSpin { to { transform: rotate(360deg); } }
+    @keyframes pulseAnim { 0%,100% { opacity: 0.65; } 50% { opacity: 1.0; } }
+    @keyframes bobAnim { 0%,100% { transform: translateY(-10px); } 50% { transform: translateY(12px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .spin, .pulse, .bob { animation: none !important; }
+    }
+  </style>
+  <rect width="560" height="240" rx="10" fill="#0B1016" stroke="#2B3C4E" stroke-width="1.5"/>
+  <text x="20" y="32" fill="#F5B942" font-family="monospace" font-size="12" font-weight="700">EULER VELOCITY TRIANGLE (U₁, C₁, W₁)</text>
+  <text x="540" y="32" text-anchor="end" fill="#6A8095" font-family="monospace" font-size="9.5">CSS LIVE · REDUCED-MOTION SAFE</text>
+  <polygon points="150,195 410,195 310,95" fill="none" stroke="#F5B942" stroke-width="3" stroke-dasharray="12 6" class="flow"/><text x="280" y="216" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="11">u₁ (Blade Tangential)</text><text x="200" y="132" fill="#2589D8" font-family="monospace" font-size="11">c₁ (Absolute Jet)</text>
+</svg>

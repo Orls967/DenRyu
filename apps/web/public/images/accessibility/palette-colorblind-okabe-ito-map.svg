@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <rect width="720" height="260" rx="8" fill="#0B1016" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="24" y="36" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Okabe-Ito Colorblind-Safe Energy Telemetry Palette Map</text>
+  <g font-family="JetBrains Mono, monospace" font-size="11">
+    <rect x="24" y="64" width="156" height="156" rx="8" fill="#0072B2"/><text x="102" y="138" text-anchor="middle" fill="#FFFFFF" font-weight="700">HYDRAULIC</text><text x="102" y="158" text-anchor="middle" fill="#E0F2FE">#0072B2</text>
+    <rect x="196" y="64" width="156" height="156" rx="8" fill="#56B4E9"/><text x="274" y="138" text-anchor="middle" fill="#0B1016" font-weight="700">MECHANICAL</text><text x="274" y="158" text-anchor="middle" fill="#0B1016">#56B4E9</text>
+    <rect x="368" y="64" width="156" height="156" rx="8" fill="#E69F00"/><text x="446" y="138" text-anchor="middle" fill="#0B1016" font-weight="700">ELECTRICAL</text><text x="446" y="158" text-anchor="middle" fill="#0B1016">#E69F00</text>
+    <rect x="540" y="64" width="156" height="156" rx="8" fill="#D55E00"/><text x="618" y="138" text-anchor="middle" fill="#FFFFFF" font-weight="700">LOSS / FAULT</text><text x="618" y="158" text-anchor="middle" fill="#FFEDD5">#D55E00</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 336" width="816" height="336" role="img" aria-label="Bilingual Stage 6 — Electrical Generation">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B121B" />
+      <stop offset="100%" stop-color="#131E2C" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5B942" />
+      <stop offset="100%" stop-color="#2589D8" />
+    </linearGradient>
+    <pattern id="gridPat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2D3E" stroke-width="0.6" opacity="0.5" />
+    </pattern>
+  </defs>
+  <rect width="816" height="336" rx="12" fill="url(#bgGrad)" />
+  <rect width="816" height="336" rx="12" fill="url(#gridPat)" />
+  <rect x="0.75" y="0.75" width="814.5" height="334.5" rx="11.5" fill="none" stroke="#25364A" stroke-width="1.5" />
+  <rect x="0" y="0" width="816" height="4" rx="2" fill="url(#accentGrad)" />
+  <text x="24" y="34" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">DENRYU 9-STAGE ENERGY JOURNEY  •  BILINGUAL CLASSROOM BOARD (EN + ID)</text>
+  <rect x="696" y="18" width="96" height="30" rx="15" fill="#F5B942" fill-opacity="0.2" stroke="#F5B942" />
+  <text x="744" y="38" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="12" font-weight="700">STAGE 06/09</text>
+  <text x="24" y="68" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">Electrical Generation  /  Pembangkitan Listrik AC</text>
+  <rect x="24" y="86" width="768" height="38" rx="8" fill="#0F1B29" stroke="#F5B942" stroke-width="1" />
+  <text x="408" y="110" text-anchor="middle" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="600">Mechanical Rotational Power (P_m)  ==&gt;  Three-Phase AC Electrical Power (P_e)</text>
+  <rect x="24" y="138" width="372" height="122" rx="9" fill="#0E1722" stroke="#26384B" />
+  <text x="40" y="158" fill="#38BDF8" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="700">ENGLISH (EN)</text>
+  <text x="40" y="176" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="12.5">Energized salient poles on the spinning rotor sweep</text>
+  <text x="40" y="195" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="12.5">magnetic flux across stationary copper stator windings,</text>
+  <text x="40" y="214" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="12.5">inducing three-phase alternating current.</text>
+  <rect x="420" y="138" width="372" height="122" rx="9" fill="#0E1722" stroke="#26384B" />
+  <text x="436" y="158" fill="#34D399" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="700">BAHASA INDONESIA (ID)</text>
+  <text x="436" y="176" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="12.5">Rotor magnet 24-kutub menginduksi listrik AC</text>
+  <text x="436" y="195" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="12.5">3-fasa 11 kV / 50 Hz pada belitan stator.</text>
+
+  <rect x="24" y="274" width="768" height="44" rx="8" fill="#111E2D" stroke="#25364A" />
+  <text x="40" y="292" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="9.5">GOVERNING EQUATIONS (SI)</text>
+  <text x="40" y="309" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="12.5" font-weight="700">n_s = frac120 fN_p | P_e = P_m η_g = ρ g Q H η_t η_g</text>
+</svg>

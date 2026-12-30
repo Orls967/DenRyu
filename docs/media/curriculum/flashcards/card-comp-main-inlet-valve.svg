@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 594" width="420" height="594" role="img" aria-label="Main Inlet Valve flashcard">
+<rect width="420" height="594" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM B · comp-main-inlet-valve</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Main Inlet Valve</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Inside the powerhouse turbine valve pit immediately upstream of</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">comp-spiral-casing.</text>
+<text x="20" y="182" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="202" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Provide positive, watertight isolation of the turbine unit from the</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">pressurized penstock during unit shutdown, maintenance, and</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">emergency runaway protection without draining the entire penstock.</text>
+<rect x="16" y="257" width="388" height="141" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="279" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="303" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Nominal bore diameter (matching spiral casing inlet, illustrative</text>
+<text x="38" y="319" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">~3.0–3.2 m)</text>
+<text x="28" y="340" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• full-flow head loss coefficient (K_v ≈ 0.1–0.25 for streamlined</text>
+<text x="38" y="356" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">butterfly)</text>
+<text x="28" y="377" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• emergency closing time (~30–60 s)</text>
+<rect x="16" y="412" width="388" height="146" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="434" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="458" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Trunnion bearing seizure</text>
+<text x="28" y="479" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• inflatable/mechanical seal failure causing spiral casing leakage at</text>
+<text x="38" y="495" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">standstill</text>
+<text x="28" y="516" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• bypass valve blockage preventing startup equalization</text>
+<text x="28" y="537" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• hydraulic actuator seal leak</text>
+<text x="210" y="576" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

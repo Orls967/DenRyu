@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 592" width="420" height="592" role="img" aria-label="Switchyard flashcard">
+<rect width="420" height="592" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM E · comp-switchyard</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Switchyard</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Fenced gravel-surfaced outdoor high-voltage yard adjacent to the</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">transformer bay and take-off transmission gantry.</text>
+<text x="20" y="182" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="202" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Safely switch, meter, protect, and route high-voltage power from the</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">step-up transformer onto outgoing regional transmission lines while</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">providing lightning surge arrest and visible maintenance isolation.</text>
+<rect x="16" y="257" width="388" height="130" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="279" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="303" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Nominal system voltage (132 kV / 220 kV class, plant-dependent)</text>
+<text x="28" y="324" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• phase-to-phase air clearance</text>
+<text x="28" y="345" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• ground-grid resistance (&lt; 1 Ω typical target)</text>
+<text x="28" y="366" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• BIL rating (550–950 kV class)</text>
+<rect x="16" y="401" width="388" height="130" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="423" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="447" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Insulator pollution flashover in humid/coastal air</text>
+<text x="28" y="468" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• disconnect switch contact hot-spots</text>
+<text x="28" y="489" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• surge arrester thermal runaway</text>
+<text x="28" y="510" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• relay/DC battery auxiliary trip failure</text>
+<text x="210" y="574" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

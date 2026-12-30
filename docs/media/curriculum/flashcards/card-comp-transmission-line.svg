@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 592" width="420" height="592" role="img" aria-label="Transmission Line flashcard">
+<rect width="420" height="592" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM E · comp-transmission-line</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Transmission Line</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Overhead steel lattice towers and catenary phase conductors</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">departing comp-switchyard take-off gantry toward the regional grid</text>
+<text x="20" y="168" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">corridor.</text>
+<text x="20" y="199" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Transport high-voltage three-phase electrical energy efficiently</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">across tens or hundreds of kilometers from the remote hydroelectric</text>
+<text x="20" y="253" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">river gorge to population and industrial load centers.</text>
+<rect x="16" y="274" width="388" height="130" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="296" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="320" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Line voltage (132 kV / 220 kV illustrative)</text>
+<text x="28" y="341" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• thermal ampacity</text>
+<text x="28" y="362" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• surge impedance loading (SIL)</text>
+<text x="28" y="383" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• phase conductor configuration and ground clearance</text>
+<rect x="16" y="418" width="388" height="130" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="440" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="464" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Lightning back-flashover across insulator strings</text>
+<text x="28" y="485" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• tree encroachment / phase-to-ground fault</text>
+<text x="28" y="506" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• extreme ice/wind mechanical tower loading</text>
+<text x="28" y="527" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• corroded splice overheating</text>
+<text x="210" y="574" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

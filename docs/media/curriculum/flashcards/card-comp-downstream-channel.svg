@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 592" width="420" height="592" role="img" aria-label="Downstream Channel flashcard">
+<rect width="420" height="592" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM F · comp-downstream-channel</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Downstream Channel</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Downstream riverbed beyond the plant tailrace and spillway stilling</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">apron limits.</text>
+<text x="20" y="182" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="202" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Return turbined (and any bypassed spillway) water cleanly back into</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">the natural river ecosystem with preserved water volume, controlled</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">velocity, and environmental flow continuity.</text>
+<rect x="16" y="257" width="388" height="136" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="279" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="303" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Environmental minimum flow requirement (plant/regulatory</text>
+<text x="38" y="319" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">dependent)</text>
+<text x="28" y="340" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• river ramping rate limits (how rapidly discharge can</text>
+<text x="38" y="356" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">increase/decrease to protect downstream river safety &amp; aquatic</text>
+<text x="38" y="372" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">habitat)</text>
+<rect x="16" y="407" width="388" height="99" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="429" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="453" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Downstream riverbank erosion, rapid-ramping aquatic stranding</text>
+<text x="38" y="469" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">(operational/environmental risk), gravel bar migration altering</text>
+<text x="38" y="485" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">tailwater rating curve</text>
+<text x="210" y="574" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "W3-DAT-018",
+  "plantId": "denryu-hydro-unit-01",
+  "title": "Challenge 06 \u2014 50 Hz vs 60 Hz Synchronous Speed Study",
+  "description": "Analytical classroom exercise comparing DENRYU's 24-pole 50 Hz baseline (250 rpm) against a 60 Hz equivalent (300 rpm) at identical 50 MW shaft power.",
+  "input": {
+    "netHeadM": 85.0,
+    "requestedFlowRateM3s": 60.0,
+    "guideVaneOpeningPct": 85.0,
+    "turbineEfficiencyRef": 0.92,
+    "generatorEfficiencyRef": 0.975,
+    "requestedLoadW": 44000000,
+    "operatingCondition": "normal",
+    "efficiencyMode": "operating_curve"
+  },
+  "referenceOutput": {
+    "actualFlowRateM3s": 60.0,
+    "hydraulicPowerMW": 50.013915,
+    "turbineMechanicalPowerMW": 45.927671,
+    "electricalGeneratedPowerMW": 44.551816,
+    "deliveredElectricalPowerMW": 44.0,
+    "overallEfficiency": 0.890788,
+    "warningCodes": []
+  },
+  "learningObjectives": [
+    "Compute shaft torque reduction at 300 rpm (T = Pm / \u03c9)",
+    "Compare pole count required for 250 rpm at 60 Hz (non-integer 28.8 \u2192 28 or 30 poles)"
+  ]
+}

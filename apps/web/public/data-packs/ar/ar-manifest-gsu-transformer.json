@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "modelUrl": "models/ar/ar-tabletop-gsu-transformer-1-15.glb",
+  "title": "60 MVA Step-Up Transformer 1:15",
+  "tabletopScale": "1:15",
+  "maxSpanMeters": 0.38,
+  "fileSizeBytes": 16308,
+  "arPlacement": "floor_or_table",
+  "groundOriginY": 0,
+  "hotspots": [
+    {
+      "slot": "hotspot-core",
+      "pos": [
+        0,
+        0.14,
+        0.08
+      ],
+      "label": "11 kV (Δ) → 132 kV (YNd11)"
+    },
+    {
+      "slot": "hotspot-hv",
+      "pos": [
+        0,
+        0.32,
+        0
+      ],
+      "label": "132 kV Porcelain Bushings"
+    }
+  ],
+  "triangles": 300
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img" aria-label="24-Pole Synchronous Air-Gap Rotating Flux">
+  <style>
+    .flow { animation: dashMove 1.4s linear infinite; }
+    .spin { transform-origin: 280px 145px; animation: rotSpin 5s linear infinite; }
+    .pulse { transform-origin: 280px 145px; animation: pulseAnim 1.8s ease-in-out infinite; }
+    .bob { animation: bobAnim 2.4s ease-in-out infinite; }
+    @keyframes dashMove { to { stroke-dashoffset: -48; } }
+    @keyframes rotSpin { to { transform: rotate(360deg); } }
+    @keyframes pulseAnim { 0%,100% { opacity: 0.65; } 50% { opacity: 1.0; } }
+    @keyframes bobAnim { 0%,100% { transform: translateY(-10px); } 50% { transform: translateY(12px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .spin, .pulse, .bob { animation: none !important; }
+    }
+  </style>
+  <rect width="560" height="240" rx="10" fill="#0B1016" stroke="#2B3C4E" stroke-width="1.5"/>
+  <text x="20" y="32" fill="#C084FC" font-family="monospace" font-size="12" font-weight="700">24-POLE SYNCHRONOUS AIR-GAP ROTATING FLUX</text>
+  <text x="540" y="32" text-anchor="end" fill="#6A8095" font-family="monospace" font-size="9.5">CSS LIVE · REDUCED-MOTION SAFE</text>
+  <circle cx="280" cy="145" r="82" fill="none" stroke="#36C5D9" stroke-width="4"/><g class="spin"><circle cx="342.0" cy="145.0" r="6" fill="#F5B942"/><circle cx="333.7" cy="176.0" r="6" fill="#36C5D9"/><circle cx="311.0" cy="198.7" r="6" fill="#F5B942"/><circle cx="280.0" cy="207.0" r="6" fill="#36C5D9"/><circle cx="249.0" cy="198.7" r="6" fill="#F5B942"/><circle cx="226.3" cy="176.0" r="6" fill="#36C5D9"/><circle cx="218.0" cy="145.0" r="6" fill="#F5B942"/><circle cx="226.3" cy="114.0" r="6" fill="#36C5D9"/><circle cx="249.0" cy="91.3" r="6" fill="#F5B942"/><circle cx="280.0" cy="83.0" r="6" fill="#36C5D9"/><circle cx="311.0" cy="91.3" r="6" fill="#F5B942"/><circle cx="333.7" cy="114.0" r="6" fill="#36C5D9"/></g>
+</svg>

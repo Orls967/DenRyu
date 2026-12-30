@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 468" width="800" height="468" role="img" aria-label="Domain Graph — HYDRAULIC FLOW">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A121C"/>
+      <stop offset="100%" stop-color="#132030"/>
+    </linearGradient>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2F42" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="468" rx="12" fill="url(#bg)"/>
+  <rect width="800" height="468" rx="12" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="798.5" height="466.5" rx="11.5" fill="none" stroke="#25384D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="800" height="4" rx="2" fill="#2589D8"/>
+  <text x="28" y="36" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">DENRYU PHYSICS DOMAIN SUB-GRAPH  •  18 DIRECTED EDGES</text>
+  <text x="28" y="68" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700">HYDRAULIC FLOW NETWORK</text>
+  <text x="28" y="90" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="11">Filtered canonical topology from data/component-metadata/relationships.json</text>
+  <rect x="28" y="104" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="120" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Reservoir  --&gt;  Trash Rack</text>
+  <text x="758" y="120" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-reservoir-to-trash-rack</text>
+  <rect x="28" y="132" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="148" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Reservoir  --&gt;  Spillway</text>
+  <text x="758" y="148" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-reservoir-to-spillway</text>
+  <rect x="28" y="160" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="176" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Spillway  --&gt;  Downstream Channel</text>
+  <text x="758" y="176" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-spillway-to-downstream</text>
+  <rect x="28" y="188" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="204" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Trash Rack  --&gt;  Water Intake</text>
+  <text x="758" y="204" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-trash-rack-to-intake</text>
+  <rect x="28" y="216" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="232" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Water Intake  --&gt;  Intake Gate</text>
+  <text x="758" y="232" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-intake-to-intake-gate</text>
+  <rect x="28" y="244" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="260" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Intake Gate  --&gt;  Headrace</text>
+  <text x="758" y="260" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-intake-gate-to-headrace</text>
+  <rect x="28" y="272" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="288" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Headrace  --&gt;  Pressure Tunnel</text>
+  <text x="758" y="288" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-headrace-to-pressure-tunnel</text>
+  <rect x="28" y="300" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="316" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Pressure Tunnel  &lt;-&gt;  Surge Tank</text>
+  <text x="758" y="316" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-pressure-tunnel-to-surge-tank</text>
+  <rect x="28" y="328" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="344" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Pressure Tunnel  --&gt;  Penstock</text>
+  <text x="758" y="344" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-pressure-tunnel-to-penstock</text>
+  <rect x="28" y="356" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="372" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Penstock  --&gt;  Main Inlet Valve</text>
+  <text x="758" y="372" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-penstock-to-miv</text>
+  <rect x="28" y="384" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="400" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Main Inlet Valve  --&gt;  Spiral Casing</text>
+  <text x="758" y="400" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-miv-to-spiral-casing</text>
+  <rect x="28" y="412" width="744" height="24" rx="5" fill="#0E1824" stroke="#1E3044"/>
+  <text x="42" y="428" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="11">Spiral Casing  --&gt;  Stay Vanes</text>
+  <text x="758" y="428" text-anchor="end" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="10">rel-spiral-casing-to-stay-vanes</text>
+</svg>

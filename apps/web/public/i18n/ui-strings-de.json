@@ -1,0 +1,31 @@
+{
+  "lang": "de",
+  "name": "Deutsch",
+  "nav": {
+    "overview": "Übersicht",
+    "anatomy": "Anlagenanatomie",
+    "journey": "Energiefluss",
+    "simulator": "Simulator",
+    "insights": "Analysen",
+    "library": "Fachbibliothek"
+  },
+  "inspectorTabs": {
+    "overview": "Überblick",
+    "principle": "Prinzip",
+    "construction": "Konstruktion",
+    "operation": "Betrieb",
+    "relations": "Beziehungen",
+    "parameters": "Kenndaten",
+    "maintenance": "Wartung"
+  },
+  "controls": {
+    "run": "Start",
+    "pause": "Pause",
+    "step": "Schritt +1s",
+    "reset": "Zurücksetzen",
+    "netHead": "Nettofallhöhe (H)",
+    "flow": "Solldurchfluss (Q)",
+    "gate": "Leitapparatöffnung",
+    "load": "Netzlastanforderung"
+  }
+}

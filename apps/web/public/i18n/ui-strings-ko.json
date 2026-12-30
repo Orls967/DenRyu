@@ -1,0 +1,40 @@
+{
+  "lang": "ko",
+  "name": "한국어",
+  "nav": {
+    "overview": "개요",
+    "anatomy": "발전소 해부",
+    "journey": "9단계 에너지 여정",
+    "simulator": "물리 시뮬레이터",
+    "insights": "엔지니어링 인사이트",
+    "library": "기술 라이브러리"
+  },
+  "inspectorTabs": {
+    "overview": "개요",
+    "principle": "원리",
+    "construction": "구조",
+    "operation": "운전",
+    "relations": "관계",
+    "parameters": "매개변수",
+    "maintenance": "고장 및 정비"
+  },
+  "controls": {
+    "run": "실행",
+    "pause": "일시정지",
+    "step": "단계 +1초",
+    "reset": "초기화",
+    "netHead": "유효 낙차 (H)",
+    "flow": "요청 유량 (Q)",
+    "gate": "가이드 베인 개도",
+    "load": "요청 계통 부하"
+  },
+  "toolbar": {
+    "explode": "분해도",
+    "isolate": "구성품 격리",
+    "sectionCut": "단면 절단",
+    "flowViz": "유동 시각화",
+    "resetCamera": "카메라 초기화",
+    "fallback2D": "2D 공학 도면"
+  },
+  "appTitle": "DENRYU — 50 MW 수력발전소 해부 및 에너지 시스템 탐색기"
+}

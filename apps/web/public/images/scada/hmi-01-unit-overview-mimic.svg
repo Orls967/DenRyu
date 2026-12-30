@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="UNIT 01 OVERVIEW MIMIC (ISA-101 HIGH-PERFORMANCE HMI)">
+  <rect width="960" height="540" fill="#0F141A"/>
+  <rect x="10" y="10" width="940" height="520" rx="8" fill="#131B24" stroke="#334155" stroke-width="1.8"/>
+  <rect x="10" y="10" width="940" height="72" rx="8" fill="#1C2733"/>
+  <rect x="10" y="10" width="10" height="72" rx="4" fill="#36C5D9"/>
+  <text x="34" y="40" fill="#EEF4F8" font-family="sans-serif" font-size="17" font-weight="700">UNIT 01 OVERVIEW MIMIC (ISA-101 HIGH-PERFORMANCE HMI)</text>
+  <text x="34" y="64" fill="#9FB1C2" font-family="monospace" font-size="11">Live Process Chain: Reservoir EL +86.0 m → Francis 50 MW → 60 MVA Gen → 132 kV Grid</text>
+  <text x="932" y="42" text-anchor="end" fill="#F5B942" font-family="monospace" font-size="12" font-weight="700">W4-HMI-001</text>
+  <text x="932" y="62" text-anchor="end" fill="#32C786" font-family="monospace" font-size="10">ISA-101 HMI · DENRYU</text>
+  
+         <rect x="34" y="110" width="144" height="190" rx="4" fill="#1F2933" stroke="#64748B" stroke-width="2"/>
+         <rect x="40" y="146" width="132" height="148" fill="#1E3A5F"/>
+         <text x="106" y="136" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="11" font-weight="700">RESERVOIR</text>
+         <text x="106" y="220" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="15" font-weight="700">H = 85.0 m</text>
+         <line x1="178" y1="210" x2="262" y2="210" stroke="#2589D8" stroke-width="6"/>
+         <polygon points="244,196 274,210 244,224" fill="#32C786" stroke="#E2E8F0"/>
+         <text x="256" y="246" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="10">MIV OPEN</text>
+         <circle cx="370" cy="210" r="64" fill="#1F2933" stroke="#36C5D9" stroke-width="2.5"/>
+         <text x="370" y="204" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="12" font-weight="700">FRANCIS</text>
+         <text x="370" y="224" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="11">Q=60.0 m³/s</text>
+         <text x="370" y="242" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">u_gv=85%</text>
+         <line x1="434" y1="210" x2="508" y2="210" stroke="#94A3B8" stroke-width="8"/>
+         <circle cx="576" cy="210" r="64" fill="#1F2933" stroke="#F5B942" stroke-width="2.5"/>
+         <text x="576" y="202" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="14" font-weight="700">GEN 60 MVA</text>
+         <text x="576" y="224" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="12">44.55 MW</text>
+         <text x="576" y="242" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="10">250 rpm · 50 Hz</text>
+         <line x1="640" y1="210" x2="720" y2="210" stroke="#F5B942" stroke-width="4"/>
+         <rect x="668" y="194" width="28" height="32" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+         <text x="682" y="186" text-anchor="middle" fill="#FCA5A5" font-family="monospace" font-size="9.5">52G CLOSED</text>
+         <circle cx="748" cy="210" r="24" fill="none" stroke="#F5B942" stroke-width="2.5"/>
+         <circle cx="778" cy="210" r="24" fill="none" stroke="#36C5D9" stroke-width="2.5"/>
+         <text x="763" y="256" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">11/132 kV</text>
+         <line x1="802" y1="210" x2="914" y2="210" stroke="#36C5D9" stroke-width="4"/>
+         <text x="868" y="196" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">GRID 40 MW</text>
+         <rect x="34" y="340" width="892" height="154" rx="6" fill="#18212B" stroke="#334155"/>
+         <text x="52" y="368" fill="#94A3B8" font-family="monospace" font-size="11" font-weight="700">ISA-101 ANALOG TREND BANDS (GRAY = NORMAL ENVELOPE, COLOR = DEVIATION)</text>
+         <rect x="52" y="384" width="204" height="92" rx="4" fill="#111820" stroke="#334155"/><text x="64" y="406" fill="#94A3B8" font-family="monospace" font-size="10">EFFICIENCY η_all</text><text x="64" y="440" fill="#32C786" font-family="monospace" font-size="18" font-weight="700">89.08 %</text><text x="64" y="464" fill="#64748B" font-family="monospace" font-size="9.5">BEP Target: 89.2%</text><rect x="270" y="384" width="204" height="92" rx="4" fill="#111820" stroke="#334155"/><text x="282" y="406" fill="#94A3B8" font-family="monospace" font-size="10">SHAFT TORQUE T</text><text x="282" y="440" fill="#36C5D9" font-family="monospace" font-size="18" font-weight="700">1.754 MN·m</text><text x="282" y="464" fill="#64748B" font-family="monospace" font-size="9.5">Limit: 2.21 MN·m</text><rect x="488" y="384" width="204" height="92" rx="4" fill="#111820" stroke="#334155"/><text x="500" y="406" fill="#94A3B8" font-family="monospace" font-size="10">STATOR TEMP RTD</text><text x="500" y="440" fill="#F5B942" font-family="monospace" font-size="18" font-weight="700">78.4 °C</text><text x="500" y="464" fill="#64748B" font-family="monospace" font-size="9.5">Alarm: 120 °C</text><rect x="706" y="384" width="204" height="92" rx="4" fill="#111820" stroke="#334155"/><text x="718" y="406" fill="#94A3B8" font-family="monospace" font-size="10">ACTIVE ALARMS</text><text x="718" y="440" fill="#32C786" font-family="monospace" font-size="18" font-weight="700">0 CRITICAL</text><text x="718" y="464" fill="#64748B" font-family="monospace" font-size="9.5">All Permissives OK</text>
+         
+</svg>

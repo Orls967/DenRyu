@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 304" width="680" height="304" role="img" aria-label="Camera Preset — Overview Hero">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A121C"/>
+      <stop offset="100%" stop-color="#132030"/>
+    </linearGradient>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2F42" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="680" height="304" rx="12" fill="url(#bg)"/>
+  <rect width="680" height="304" rx="12" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="678.5" height="302.5" rx="11.5" fill="none" stroke="#25384D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="680" height="4" rx="2" fill="#2589D8"/>
+  <text x="24" y="34" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">3D CAMERA PRESET FRUSTUM  •  02/12  •  presets.ts</text>
+  <text x="24" y="64" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">Overview Hero</text>
+  <text x="24" y="84" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="11">KEY: cam-preset-overview-hero</text>
+  <rect x="24" y="96" width="356" height="184" rx="8" fill="#09111B" stroke="#24384E"/>
+  <text x="36" y="114" fill="#64748B" font-family="JetBrains Mono,monospace" font-size="9.5">TOP-DOWN X-Z PLAN VIEW (FOV 42°)</text>
+  <line x1="336.0" y1="238.8" x2="213.3" y2="151.5" stroke="#2589D8" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="336.0" cy="238.8" r="6" fill="#2589D8"/>
+  <circle cx="213.3" cy="151.5" r="6" fill="#F5B942" stroke="#0B121B" stroke-width="1.5"/>
+  <text x="36" y="270" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="9">CYAN = CAMERA POS   •   GOLD = ORBIT TARGET</text>
+  <rect x="396" y="96" width="260" height="184" rx="8" fill="#0E1824" stroke="#24384E"/>
+  <text x="412" y="122" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">CAMERA POSITION [X, Y, Z]</text>
+  <text x="412" y="144" fill="#2589D8" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700">[62, 168, 124]</text>
+  <text x="412" y="176" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">ORBIT TARGET [X, Y, Z]</text>
+  <text x="412" y="198" fill="#F5B942" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700">[-30, 22, 4]</text>
+  <text x="412" y="232" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">RANGE &amp; PITCH ANGLE</text>
+  <text x="412" y="254" fill="#F8FAFC" font-family="JetBrains Mono,monospace" font-size="13.5" font-weight="700">210.2 m  •  +44.0° elev</text>
+</svg>

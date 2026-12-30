@@ -1,0 +1,28 @@
+{
+  "id": "drill-01-cold-black-start-to-grid",
+  "title": "Cold Black-Start & Synchronization to 50 Hz Grid",
+  "difficulty": "beginner",
+  "estimatedMinutes": 8,
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Verify MIV bypass equalized"
+    },
+    {
+      "order": 2,
+      "instruction": "Open wicket gates to 15% (speed-no-load)"
+    },
+    {
+      "order": 3,
+      "instruction": "Flash DC exciter field to 11 kV"
+    },
+    {
+      "order": 4,
+      "instruction": "Close Breaker 52G at 0° synchroscope"
+    },
+    {
+      "order": 5,
+      "instruction": "Ramp gate to 85% (44.55 MW)"
+    }
+  ]
+}

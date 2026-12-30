@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 492" width="800" height="492" role="img" aria-label="Failure Modes &amp; Maintenance - Electrical Grid">
+  <rect width="800" height="492" fill="#0B1016" />
+  <rect x="8" y="8" width="784" height="476" rx="10" fill="#141D26" stroke="#2B3C4E" stroke-width="1.5" />
+
+  
+  <rect x="8" y="8" width="784" height="58" rx="10" fill="#1D2936" />
+  <rect x="8" y="8" width="8" height="58" rx="4" fill="#FB923C" />
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16" font-weight="700">ELECTRICAL GRID — FAILURE &amp; MAINTENANCE DIAGNOSTIC</text>
+  <text x="30" y="53" fill="#9FB1C2" font-family="monospace" font-size="10">SUBSYSTEM: Electrical Transmission  ·  ID: comp-electrical-grid  ·  CARD W3-MNT-033</text>
+  <rect x="676" y="22" width="100" height="26" rx="4" fill="#2A1618" stroke="#EF4444" stroke-width="1.2" />
+  <text x="726" y="39" text-anchor="middle" fill="#EF4444" font-family="monospace" font-size="10" font-weight="700">DIAGNOSTIC</text>
+
+  
+  <text x="28" y="90" fill="#F59E0B" font-family="monospace" font-size="11" font-weight="700">CRITICAL FAILURE MODES &amp; DEGRADATION MECHANISMS</text>
+  
+            <rect x="28" y="104" width="358" height="110" rx="6" fill="#1D2936" stroke="#EF4444" stroke-width="1.5" />
+            <rect x="28" y="104" width="6" height="110" rx="3" fill="#EF4444" />
+            <text x="46" y="124" fill="#EF4444" font-family="monospace" font-size="9.5" font-weight="700">FAILURE MODE #1 · HIGH SEVERITY</text>
+            <text x="46" y="146" fill="#EEF4F8" font-family="sans-serif" font-size="12" font-weight="600">External grid short-circuit faults, voltage collapse,</text>
+  <text x="46" y="164" fill="#9FB1C2" font-family="sans-serif" font-size="11">frequency excursions outside protection relay limits</text>
+  <text x="46" y="182" fill="#9FB1C2" font-family="sans-serif" font-size="11">(e.g., &lt; 47.5 Hz or &gt; 51.5 Hz), loss-of-synchronism /</text>
+  <text x="46" y="200" fill="#9FB1C2" font-family="sans-serif" font-size="11">islanding events</text>
+  <rect x="406" y="76" width="366" height="264" rx="8" fill="#101A23" stroke="#2B3C4E" stroke-width="1.2" />
+  <text x="422" y="96" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">INSPECTION &amp; PREVENTIVE MAINTENANCE</text>
+  
+            <circle cx="430" cy="124" r="8" fill="#123828" stroke="#32C786" stroke-width="1.5" />
+            <path d="M 426 124 L 429 127 L 435 121" fill="none" stroke="#32C786" stroke-width="1.8" />
+            <text x="448" y="127" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">Out of plant direct maintenance scope</text>
+            
+            
+            <circle cx="430" cy="172" r="8" fill="#123828" stroke="#32C786" stroke-width="1.5" />
+            <path d="M 426 172 L 429 175 L 435 169" fill="none" stroke="#32C786" stroke-width="1.8" />
+            <text x="448" y="207" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">coordinated through Regional Grid Dispatch / System</text>
+  <text x="448" y="222" fill="#9FB1C2" font-family="sans-serif" font-size="10.5">Operator protection settings and telemetry tests</text>
+  <rect x="406" y="350" width="366" height="68" rx="8" fill="#12212E" stroke="#FB923C" stroke-width="1.2" />
+  <text x="424" y="364" fill="#FB923C" font-family="monospace" font-size="9.5" font-weight="700">OPERATING WATCHPOINT</text>
+  <text x="424" y="376" fill="#9FB1C2" font-family="sans-serif" font-size="10.5">Generator governor droop response (~4–5% typical) helps share</text>
+  <text x="424" y="391" fill="#9FB1C2" font-family="sans-serif" font-size="10.5">sudden system frequency deviations across interconnected hydro</text>
+  <text x="424" y="406" fill="#9FB1C2" font-family="sans-serif" font-size="10.5">units smoothly.</text>
+  <line x1="24" y1="436" x2="776" y2="436" stroke="#2B3C4E" />
+  <text x="28" y="460" fill="#6A8095" font-family="monospace" font-size="9.2">SIMULATOR VARIABLES AFFECTED: requestedLoadW, deliveredElectricalPowerW, synchronousSpeedRpm</text>
+  <text x="772" y="460" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.2">DENRYU INSPECTOR · TAB: FAILURE &amp; MAINT.</text>
+</svg>

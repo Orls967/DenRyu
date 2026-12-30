@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "24-Pole Electromagnetic Air-Gap Flux",
+  "shader": "shaders/w5/denryu-corona-hv-discharge.glsl",
+  "uniforms": {
+    "ramp": "textures/ramps/ramp-magnetic-flux-bipolar.png",
+    "uIntensity": 1.4
+  }
+}

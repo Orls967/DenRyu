@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" width="220" height="44" role="img" aria-label="DENRYU Unit 01 Stamp">
+  <rect x="2" y="2" width="216" height="40" rx="5" fill="#151E27" stroke="#2B3B4A" stroke-width="1.5"/>
+  <circle cx="18" cy="22" r="5" fill="#32C786"/>
+  <text x="32" y="20" fill="#EEF4F8" font-family="monospace" font-size="10.5" font-weight="700">UNIT 01 · 50 HZ · 24 POLES</text>
+  <text x="32" y="33" fill="#F5B942" font-family="monospace" font-size="8.5">SYNTHETIC EDUCATIONAL MODEL</text>
+</svg>

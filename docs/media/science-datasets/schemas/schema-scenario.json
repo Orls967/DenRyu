@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://denryu.local/schemas/schema-scenario.json",
+  "title": "DENRYU SimulationScenarioPreset",
+  "type": "object",
+  "required": [
+    "id",
+    "code",
+    "name",
+    "input"
+  ],
+  "properties": {
+    "id": {
+      "description": "Canonical DENRYU field 'id'"
+    },
+    "code": {
+      "description": "Canonical DENRYU field 'code'"
+    },
+    "name": {
+      "description": "Canonical DENRYU field 'name'"
+    },
+    "input": {
+      "description": "Canonical DENRYU field 'input'"
+    }
+  }
+}

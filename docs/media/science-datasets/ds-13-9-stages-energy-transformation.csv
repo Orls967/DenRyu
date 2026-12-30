@@ -1,0 +1,10 @@
+order,id,title,energy_from,energy_to,camera_preset,dwell_s
+1,stage-01-water-storage,Water Storage,River Inflow / Elevation,Gravitational Potential Energy (E_p),cam-preset-dam-overview,4.5
+2,stage-02-water-intake,Water Intake,Gravitational Potential Energy,Low-Velocity Pressurized Hydraulic Flow,cam-preset-intake-submerged,5.0
+3,stage-03-water-conveyance,Water Conveyance,Low-Velocity Hydraulic Flow,High-Pressure Hydraulic Power (P_h),cam-preset-conveyance-profile,5.5
+4,stage-04-turbine-conversion,Turbine Conversion,Hydraulic Power (P_h),Mechanical Shaft Power (P_m),cam-preset-turbine-cutaway,6.0
+5,stage-05-mechanical-transmission,Mechanical Transmission,Runner Mechanical Torque (T),Rotational Shaft Power (P_m = T * omega),cam-preset-shaft-coupling,4.5
+6,stage-06-electrical-generation,Electrical Generation,Mechanical Rotational Power (P_m),Three-Phase AC Electrical Power (P_e),cam-preset-generator-hall,6.0
+7,stage-07-voltage-transformation,Voltage Transformation,Medium-Voltage / High-Current AC,High-Voltage / Low-Current AC,cam-preset-transformer-bay,5.0
+8,stage-08-power-transmission,Power Transmission,High-Voltage Step-Up AC,Grid-Synchronized Bulk Electrical Power,cam-preset-switchyard-grid,4.5
+9,stage-09-water-discharge,Water Discharge,Runner Exhaust Kinetic Energy,Low-Pressure Residual Flow (100% Mass Conserved),cam-preset-tailrace-exit,5.0

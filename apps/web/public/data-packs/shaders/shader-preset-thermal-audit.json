@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "IR Thermal Stator & Bearing Audit",
+  "shader": "shaders/w5/denryu-pressure-heatmap-conduit.glsl",
+  "uniforms": {
+    "ramp": "textures/ramps/ramp-thermal-ironbow-ir.png",
+    "uIntensity": 1.2
+  }
+}

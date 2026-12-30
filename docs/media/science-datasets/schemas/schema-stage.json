@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://denryu.local/schemas/schema-stage.json",
+  "title": "DENRYU EnergyJourneyStage",
+  "type": "object",
+  "required": [
+    "id",
+    "order",
+    "title",
+    "energyFormFrom",
+    "energyFormTo",
+    "equationsLatex",
+    "cameraPresetKey"
+  ],
+  "properties": {
+    "id": {
+      "description": "Canonical DENRYU field 'id'"
+    },
+    "order": {
+      "description": "Canonical DENRYU field 'order'"
+    },
+    "title": {
+      "description": "Canonical DENRYU field 'title'"
+    },
+    "energyFormFrom": {
+      "description": "Canonical DENRYU field 'energyFormFrom'"
+    },
+    "energyFormTo": {
+      "description": "Canonical DENRYU field 'energyFormTo'"
+    },
+    "equationsLatex": {
+      "description": "Canonical DENRYU field 'equationsLatex'"
+    },
+    "cameraPresetKey": {
+      "description": "Canonical DENRYU field 'cameraPresetKey'"
+    }
+  }
+}

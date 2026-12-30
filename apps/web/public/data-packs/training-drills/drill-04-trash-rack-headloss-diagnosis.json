@@ -1,0 +1,24 @@
+{
+  "id": "drill-04-trash-rack-headloss-diagnosis",
+  "title": "Clogged Trash Rack Differential Head-Loss Audit",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 8,
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Observe 6 m net head drop from debris blockage"
+    },
+    {
+      "order": 2,
+      "instruction": "Compare hydraulic power loss (~3.5 MW)"
+    },
+    {
+      "order": 3,
+      "instruction": "Schedule trash rack rake cleaning cycle"
+    },
+    {
+      "order": 4,
+      "instruction": "Verify restored 85 m head"
+    }
+  ]
+}

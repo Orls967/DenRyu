@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" width="480" height="236" role="img" aria-label="DAM FOUNDATION UPLIFT &amp; CONCRETE ASR">
+  <defs>
+    <pattern id="g24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1B2836" stroke-width="0.7"/>
+    </pattern>
+    <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#36C5D9"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#2589D8"/></marker>
+    <marker id="ae" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#F5B942"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#EF4444"/></marker>
+  </defs>
+  <rect width="480" height="236" fill="#0B1016"/>
+  <rect width="480" height="236" fill="url(#g24)" opacity="0.6"/>
+  <rect x="6" y="6" width="468" height="224" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <rect x="16" y="16" width="448" height="44" rx="4" fill="#231914" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="30" y="36" fill="#F59E0B" font-family="monospace" font-size="11.5" font-weight="700">⚠ DAM FOUNDATION UPLIFT &amp; CONCRETE ASR</text>
+  <text x="30" y="52" fill="#9FB1C2" font-family="monospace" font-size="9.5">comp-dam · Pore water uplift &amp; alkali-silica swelling</text>
+  <!-- Technical diagnostic graphic -->
+  <rect x="20" y="76" width="160" height="114" rx="5" fill="#151E27" stroke="#2B3B4A"/>
+  <circle cx="100" cy="133" r="36" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 3"/>
+  <path d="M 74 148 L 96 112 L 106 134 L 128 118" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="100" cy="133" r="5" fill="#F59E0B"/>
+  <text x="100" y="182" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="8.5">FAILURE MECHANISM</text>
+  <!-- Explanation card -->
+  <rect x="194" y="76" width="270" height="114" rx="5" fill="#202C37" stroke="#2B3B4A"/>
+  <text x="208" y="98" fill="#EEF4F8" font-family="monospace" font-size="10" font-weight="700">ENGINEERING IMPACT &amp; MITIGATION</text>
+  <foreignObject x="208" y="106" width="244" height="78">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="color:#9FB1C2;font-family:sans-serif;font-size:11px;line-height:1.45;">Clogged foundation relief drains raise uplift force; ASR expansion cracks monolith joints &amp; misaligns gates.</div>
+  </foreignObject>
+  <text x="24" y="218" fill="#697D91" font-family="monospace" font-size="9">DENRYU FAILURE &amp; MAINTENANCE VISUAL REFERENCE · UNIT 01</text>
+        
+</svg>

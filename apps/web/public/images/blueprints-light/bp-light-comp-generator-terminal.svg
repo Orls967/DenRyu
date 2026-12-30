@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 695" width="840" height="695" role="img" aria-label="ISO 128 Print CAD Blueprint - Generator Terminal">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="695" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="667" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="655" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#9A3412" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">GENERATOR TERMINAL — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: ELECTRICAL TRANSMISSION  |  AKA: Stator Output Terminals, Terminal Box &amp; Star</text>
+  <text x="808" y="39" text-anchor="end" fill="#9A3412" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-027</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-generator-terminal</text>
+
+  
+  <rect x="32" y="76" width="466" height="398" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+        <line x1="66" y1="184" x2="456" y2="184" stroke="#0F1E2E" stroke-width="2.2" />
+        <line x1="66" y1="256" x2="456" y2="256" stroke="#124E89" stroke-width="2.2" />
+        <line x1="66" y1="312" x2="456" y2="312" stroke="#B45309" stroke-width="2.2" />
+        <rect x="164" y="138" width="198" height="204" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F1E2E" stroke-width="2" />
+        <circle cx="222" cy="256" r="24" fill="none" stroke="#124E89" stroke-width="2.2" />
+        <circle cx="304" cy="256" r="24" fill="none" stroke="#B45309" stroke-width="2.2" />
+        <line x1="246" y1="256" x2="280" y2="256" stroke="#0F1E2E" stroke-width="2.5" />
+        <text x="106" y="160" fill="#0F1E2E" font-family="monospace" font-size="9">PHASE A (L1)</text>
+        <text x="106" y="232" fill="#124E89" font-family="monospace" font-size="9">PHASE B (L2)</text>
+        <text x="106" y="304" fill="#B45309" font-family="monospace" font-size="9">PHASE C (L3)</text>
+        <text x="263" y="374" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">IEC 60617 3-PHASE HIGH-VOLTAGE SECTION · 50 Hz</text>
+        
+
+  
+  <rect x="506" y="76" width="308" height="398" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#9A3412" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_GeneratorTerminal · R=2.2m</text>
+  
+            <rect x="514" y="128" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Rated line-to-line voltage</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Rated line-to-line voltage (illustrative</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">11.0 kV RMS, 50 Hz)</text>
+  <rect x="514" y="198" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="214" fill="#4A6075" font-family="monospace" font-size="8.8">rated continuous current</text>
+            <text x="524" y="232" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">rated continuous current (~2,500–3,000 A</text>
+  <text x="524" y="246.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">class)</text>
+  <rect x="514" y="268" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="284" fill="#4A6075" font-family="monospace" font-size="8.8">Basic Impulse Insulation Level</text>
+            <text x="524" y="302" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Basic Impulse Insulation Level (BIL, e</text>
+            
+            <rect x="514" y="322" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="338" fill="#4A6075" font-family="monospace" font-size="8.8">short-time fault withstand rating.</text>
+            <text x="524" y="356" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">short-time fault withstand rating.</text>
+            
+  <text x="518" y="388" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="404" fill="#0F1E2E" font-family="sans-serif" font-size="10">Provide the insulated electrical transition point collecting</text>
+  <text x="524" y="418" fill="#0F1E2E" font-family="sans-serif" font-size="10">three-phase high-current power leads from</text>
+  <text x="524" y="432" fill="#0F1E2E" font-family="sans-serif" font-size="10">comp-stator-winding into external busbars while housing</text>
+  <text x="524" y="446" fill="#0F1E2E" font-family="sans-serif" font-size="10">metering/protection current transformers (CTs) and surge</text>
+  <text x="524" y="460" fill="#0F1E2E" font-family="sans-serif" font-size="10">arresters.</text>
+  <rect x="20" y="488" width="800" height="187" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="567" x2="820" y2="567" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="618" x2="820" y2="618" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="488" x2="480" y2="675" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="488" x2="650" y2="675" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="504" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="519" fill="#0F1E2E" font-family="sans-serif" font-size="10">Non-magnetic aluminum or stainless-steel terminal enclosure (prevents inductive</text>
+  <text x="32" y="533.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">eddy-current heating around heavy phase currents), glazed porcelain or epoxy stand-off</text>
+  <text x="32" y="547.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">bushings, bolted silver-plated copper terminal flags with flexible laminated copper expansion</text>
+  <text x="32" y="561.6" fill="#0F1E2E" font-family="sans-serif" font-size="10">shunts, ring-type protection/metering CTs, and neutral-grounding transformer/resistor panel.</text>
+  <text x="32" y="583" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="598" fill="#0F1E2E" font-family="sans-serif" font-size="10">Terminal chamber mounted on the outer wall of comp-generator-housing (phase side and</text>
+  <text x="32" y="612.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">neutral star-point side).</text>
+  <text x="32" y="634" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="648" fill="#124E89" font-family="monospace" font-size="9.5">electricalGeneratedPowerW, deliveredElectricalPowerW |</text>
+  <text x="32" y="661.5" fill="#124E89" font-family="monospace" font-size="9.5">stage-06-electrical-generation, stage-</text>
+  <text x="492" y="504" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="519" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="583" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="598" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="634" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="648" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="504" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="519" fill="#9A3412" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-027</text>
+  <text x="662" y="583" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="598" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [0.0, 0.0, 0.0]</text>
+  <text x="662" y="634" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="648" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 27/36</text>
+</svg>

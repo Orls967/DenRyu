@@ -1,0 +1,32 @@
+{
+  "id": "choreo-macro-generator-airgap",
+  "title": "24-Pole Generator Air-Gap Inspection",
+  "cameraPresetKey": "cam-preset-generator-hall",
+  "durationSeconds": 12.0,
+  "highlightedComponentIds": [
+    "comp-stator",
+    "comp-stator-winding",
+    "comp-rotor",
+    "comp-field-winding"
+  ],
+  "transparentShellIds": [
+    "comp-generator-housing"
+  ],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -35.0
+    },
+    {
+      "t": 0.45,
+      "explodeFactor": 0.35,
+      "orbitOffsetDeg": 15.0
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 55.0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "input": {
+    "netHeadM": 85.0,
+    "requestedFlowRateM3s": 60.0,
+    "guideVaneOpeningPct": 85.0,
+    "turbineEfficiencyRef": 0.92,
+    "generatorEfficiencyRef": 0.975,
+    "requestedLoadW": 40000000,
+    "operatingCondition": "normal",
+    "efficiencyMode": "operating_curve"
+  },
+  "clientOutput": {
+    "hydraulicPowerW": 50013915.0,
+    "turbineMechanicalPowerW": 45927671.41843223,
+    "electricalGeneratedPowerW": 44551816.33113002,
+    "overallEfficiency": 0.8907884202052573
+  }
+}

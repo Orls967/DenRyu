@@ -1,0 +1,88 @@
+{
+  "scenarios": [
+    {
+      "id": "scenario-a-normal",
+      "name": "Scenario A — Normal Operation",
+      "input": {
+        "netHeadM": 85.0,
+        "requestedFlowRateM3s": 60.0,
+        "guideVaneOpeningPct": 85.0,
+        "turbineEfficiencyRef": 0.92,
+        "generatorEfficiencyRef": 0.975,
+        "requestedLoadW": 40000000,
+        "operatingCondition": "normal",
+        "efficiencyMode": "operating_curve"
+      }
+    },
+    {
+      "id": "scenario-b-reduced-flow",
+      "name": "Scenario B — Reduced Water Flow",
+      "input": {
+        "netHeadM": 85.0,
+        "requestedFlowRateM3s": 32.0,
+        "guideVaneOpeningPct": 50.0,
+        "turbineEfficiencyRef": 0.92,
+        "generatorEfficiencyRef": 0.975,
+        "requestedLoadW": 35000000,
+        "operatingCondition": "partial_load",
+        "efficiencyMode": "operating_curve"
+      }
+    },
+    {
+      "id": "scenario-c-reduced-head",
+      "name": "Scenario C — Reduced Head",
+      "input": {
+        "netHeadM": 55.0,
+        "requestedFlowRateM3s": 60.0,
+        "guideVaneOpeningPct": 85.0,
+        "turbineEfficiencyRef": 0.92,
+        "generatorEfficiencyRef": 0.975,
+        "requestedLoadW": 40000000,
+        "operatingCondition": "partial_load",
+        "efficiencyMode": "operating_curve"
+      }
+    },
+    {
+      "id": "scenario-d-efficiency-degradation",
+      "name": "Scenario D — Efficiency Degradation",
+      "input": {
+        "netHeadM": 85.0,
+        "requestedFlowRateM3s": 60.0,
+        "guideVaneOpeningPct": 85.0,
+        "turbineEfficiencyRef": 0.78,
+        "generatorEfficiencyRef": 0.9,
+        "requestedLoadW": 40000000,
+        "operatingCondition": "normal",
+        "efficiencyMode": "operating_curve"
+      }
+    },
+    {
+      "id": "scenario-e-load-variation",
+      "name": "Scenario E — Load Variation (High Demand)",
+      "input": {
+        "netHeadM": 85.0,
+        "requestedFlowRateM3s": 60.0,
+        "guideVaneOpeningPct": 85.0,
+        "turbineEfficiencyRef": 0.92,
+        "generatorEfficiencyRef": 0.975,
+        "requestedLoadW": 48000000,
+        "operatingCondition": "high_load",
+        "efficiencyMode": "operating_curve"
+      }
+    },
+    {
+      "id": "scenario-f-fixed-manual",
+      "name": "Scenario F — Fixed-Manual Textbook Verification",
+      "input": {
+        "netHeadM": 85.0,
+        "requestedFlowRateM3s": 60.0,
+        "guideVaneOpeningPct": 85.0,
+        "turbineEfficiencyRef": 0.91,
+        "generatorEfficiencyRef": 0.97,
+        "requestedLoadW": 45000000,
+        "operatingCondition": "normal",
+        "efficiencyMode": "fixed_manual"
+      }
+    }
+  ]
+}

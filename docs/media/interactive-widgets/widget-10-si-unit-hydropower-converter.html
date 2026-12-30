@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>SI Hydropower Engineering Unit Converter — DENRYU Offline Widget</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#09111a;color:#e6eef7;line-height:1.5;padding:24px;min-height:100vh}
+.wrap{max-width:1040px;margin:0 auto}
+header{border-left:4px solid #36c5d9;padding-left:16px;margin-bottom:22px}
+.eyebrow{font:700 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;color:#36c5d9;text-transform:uppercase}
+h1{font-size:26px;font-weight:800;margin:6px 0 4px;color:#f8fafc}
+.sub{color:#94a3b8;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:#101b29;border:1px solid #223447;border-radius:12px;padding:18px}
+.card h2{font-size:14px;font-family:ui-monospace,monospace;color:#36c5d9;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+label{display:flex;justify-content:space-between;font-size:13px;color:#cbd5e1;margin:10px 0 4px}
+input[type=range]{width:100%;accent-color:#36c5d9;cursor:pointer}
+input[type=number],select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2c4157;background:#0b131e;color:#f8fafc;font-family:ui-monospace,monospace;font-size:14px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:12px}
+.kpi{background:#0b131e;border:1px solid #1e3144;border-radius:10px;padding:12px}
+.kpi .k{font:600 10px ui-monospace,monospace;color:#94a3b8;text-transform:uppercase}
+.kpi .v{font:800 20px ui-monospace,monospace;color:#36c5d9;margin-top:4px}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px ui-monospace,monospace}
+.ok{background:rgba(16,185,129,.18);color:#34d399;border:1px solid #10b981}
+.warn{background:rgba(245,185,66,.18);color:#f5b942;border:1px solid #f5b942}
+.err{background:rgba(239,68,68,.18);color:#f87171;border:1px solid #ef4444}
+button{background:#162739;color:#e6eef7;border:1px solid #36c5d9;border-radius:8px;padding:9px 14px;font:700 13px inherit;cursor:pointer}
+button:hover{background:#1e354d}
+button.primary{background:#36c5d9;color:#08111a;border-color:#36c5d9}
+canvas{width:100%;height:auto;background:#0a121c;border:1px solid #1f3145;border-radius:10px;display:block}
+footer{margin-top:20px;font:11px ui-monospace,monospace;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">DENRYU 50 MW HYDROPOWER LAB  •  WIDGET 10/12 • TECHNICAL LIBRARY TOOL</div>
+    <h1>SI Hydropower Engineering Unit Converter</h1>
+    <div class="sub">Instant bidirectional conversion for Head/Pressure, Volumetric Flow, Power, Torque, and Energy.</div>
+  </header>
+  <div class="grid">
+          <div class="card"><h2>Head & Hydrostatic Pressure</h2>
+            <label>Head (m H₂O)</label><input id="hm" type="number" value="85" step="0.5">
+            <div class="kpi-row"><div class="kpi"><div class="k">kPa</div><div class="v" id="hkpa">833.6</div></div><div class="kpi"><div class="k">bar</div><div class="v" id="hbar">8.34</div></div><div class="kpi"><div class="k">psi</div><div class="v" id="hpsi">120.9</div></div></div>
+          </div>
+          <div class="card"><h2>Volumetric Flow Rate</h2>
+            <label>Flow (m³/s)</label><input id="qm" type="number" value="60" step="1">
+            <div class="kpi-row"><div class="kpi"><div class="k">L/s</div><div class="v" id="qls">60,000</div></div><div class="kpi"><div class="k">ft³/s (cfs)</div><div class="v" id="qcfs">2,119</div></div></div>
+          </div>
+          <div class="card"><h2>Power & Energy</h2>
+            <label>Power (MW)</label><input id="pm" type="number" value="44.55" step="0.5">
+            <div class="kpi-row"><div class="kpi"><div class="k">Horsepower</div><div class="v" id="php">59,742</div></div><div class="kpi"><div class="k">GJ / hour</div><div class="v" id="pgj">160.4</div></div></div>
+          </div>
+        </div>
+  <footer>
+    <span>DENRYU Reference Plant (Unit 01 — Francis 50 MW / 24-Pole / 50 Hz)</span>
+    <span>100% Offline Standalone HTML5 • Zero External CDN</span>
+  </footer>
+</div>
+<script>
+function upd(){
+          const H=+hm.value||0, Q=+qm.value||0, P=+pm.value||0;
+          hkpa.textContent=(H*9.80665).toFixed(1); hbar.textContent=(H*0.0980665).toFixed(2); hpsi.textContent=(H*1.42233).toFixed(1);
+          qls.textContent=Math.round(Q*1000).toLocaleString(); qcfs.textContent=Math.round(Q*35.3147).toLocaleString();
+          php.textContent=Math.round(P*1341.022).toLocaleString(); pgj.textContent=(P*3.6).toFixed(1);
+        }
+        ['hm','qm','pm'].forEach(id=>document.getElementById(id).oninput=upd); upd();
+</script>
+</body>
+</html>

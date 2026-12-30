@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 712" width="840" height="712" role="img" aria-label="ISO 128 Print CAD Blueprint - Guide Vanes / Wicket Gates">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="712" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="684" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="672" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#0F766E" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">GUIDE VANES / WICKET GATES — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: TURBINE  |  AKA: Wicket Gates, Distributor Vanes</text>
+  <text x="808" y="39" text-anchor="end" fill="#0F766E" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-014</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-guide-vanes</text>
+
+  
+  <rect x="32" y="76" width="466" height="415" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+        <circle cx="263" cy="256" r="118" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="2.2" />
+        <circle cx="263" cy="256" r="88" fill="#FFFFFF" stroke="#124E89" stroke-width="1.6" />
+        <circle cx="263" cy="256" r="54" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="1.8" />
+        <rect x="64" y="202" width="110" height="88" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="2" />
+        <line x1="78" y1="254" x2="164" y2="254" stroke="#124E89" stroke-width="2.4" marker-end="url(#arrDim)" />
+        <line x1="325.0" y1="256" x2="341.8" y2="278.7" stroke="#B45309" stroke-width="2.4" /><line x1="322.0" y1="275.2" x2="330.9" y2="301.9" stroke="#B45309" stroke-width="2.4" /><line x1="313.2" y1="292.4" x2="313.4" y2="351.7" stroke="#B45309" stroke-width="2.4" /><line x1="299.4" y1="337.2" x2="291.0" y2="364.1" stroke="#B45309" stroke-width="2.4" /><line x1="282.2" y1="346" x2="265.8" y2="369" stroke="#B45309" stroke-width="2.4" /><line x1="263.0" y1="349" x2="240.3" y2="365.8" stroke="#B45309" stroke-width="2.4" /><line x1="243.8" y1="346" x2="217.1" y2="354.9" stroke="#B45309" stroke-width="2.4" /><line x1="226.6" y1="337.2" x2="198.3" y2="337.4" stroke="#B45309" stroke-width="2.4" /><line x1="212.8" y1="292.4" x2="185.9" y2="284" stroke="#B45309" stroke-width="2.4" /><line x1="204.0" y1="275.2" x2="181.0" y2="258.8" stroke="#B45309" stroke-width="2.4" /><line x1="201.0" y1="256" x2="184.2" y2="217.3" stroke="#B45309" stroke-width="2.4" /><line x1="204.0" y1="220.8" x2="195.1" y2="194.1" stroke="#B45309" stroke-width="2.4" /><line x1="212.8" y1="203.6" x2="212.6" y2="159.3" stroke="#B45309" stroke-width="2.4" /><line x1="226.6" y1="189.8" x2="235.0" y2="146.9" stroke="#B45309" stroke-width="2.4" /><line x1="243.8" y1="165.0" x2="260.2" y2="142.0" stroke="#B45309" stroke-width="2.4" /><line x1="263.0" y1="162.0" x2="285.7" y2="145.2" stroke="#B45309" stroke-width="2.4" /><line x1="282.2" y1="165.0" x2="308.9" y2="156.1" stroke="#B45309" stroke-width="2.4" /><line x1="299.4" y1="189.8" x2="327.7" y2="189.6" stroke="#B45309" stroke-width="2.4" /><line x1="313.2" y1="203.6" x2="340.1" y2="212" stroke="#B45309" stroke-width="2.4" /><line x1="322.0" y1="220.8" x2="345.0" y2="253.2" stroke="#B45309" stroke-width="2.4" />
+        <line x1="263" y1="86" x2="263" y2="421" stroke="#266CA9" stroke-dasharray="8 4 2 4" />
+        <line x1="56" y1="256" x2="420" y2="256" stroke="#266CA9" stroke-dasharray="8 4 2 4" />
+        <text x="263" y="429" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">VOLUTE Ø 8.6 m · 20 WICKET GATES · 12 STAY VANES</text>
+        
+
+  
+  <rect x="506" y="76" width="308" height="415" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#0F766E" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_GuideVanes · R=2.3m</text>
+  
+            <rect x="514" y="128" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Number of wicket gates</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Number of wicket gates (illustrative 20</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">vanes)</text>
+  <rect x="514" y="198" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="214" fill="#4A6075" font-family="monospace" font-size="8.8">opening range</text>
+            <text x="524" y="232" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">opening range (0–100%, nominal BEP around</text>
+  <text x="524" y="246.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">~75–85% opening depending on head)</text>
+  <rect x="514" y="268" width="292" height="77" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="284" fill="#4A6075" font-family="monospace" font-size="8.8">governor stroke rate limits</text>
+            <text x="524" y="302" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">governor stroke rate limits (closing time</text>
+  <text x="524" y="316.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">typically 5–12 s tuned against penstock</text>
+  <text x="524" y="331" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">surge).</text>
+  <text x="518" y="419" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="435" fill="#0F1E2E" font-family="sans-serif" font-size="10">Continuously regulate water flow rate (Q) entering the</text>
+  <text x="524" y="449" fill="#0F1E2E" font-family="sans-serif" font-size="10">runner, set the optimal tangential swirl velocity (v_u1)</text>
+  <text x="524" y="463" fill="#0F1E2E" font-family="sans-serif" font-size="10">required by the runner blades, and shut off water</text>
+  <text x="524" y="477" fill="#0F1E2E" font-family="sans-serif" font-size="10">admission to start, load-control, or stop the unit.</text>
+  <rect x="20" y="505" width="800" height="187" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="584" x2="820" y2="584" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="635" x2="820" y2="635" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="505" x2="480" y2="692" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="505" x2="650" y2="692" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="521" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="536" fill="#0F1E2E" font-family="sans-serif" font-size="10">Precision-machined cast martensitic stainless steel (e.g., CA6NM / 13Cr-4Ni) hydrofoil blades</text>
+  <text x="32" y="550.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">with upper and lower integral trunnion stems rotating in bronze/self-lubricating bushings inside</text>
+  <text x="32" y="564.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">the head cover and bottom ring; linked via levers, breaking links/shear pins, and twin</text>
+  <text x="32" y="578.6" fill="#0F1E2E" font-family="sans-serif" font-size="10">hydraulic servomotors acting on the regulating ring.</text>
+  <text x="32" y="600" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="615" fill="#0F1E2E" font-family="sans-serif" font-size="10">Concentric annular ring situated immediately between comp-stay-vanes and the outer inlet</text>
+  <text x="32" y="629.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">perimeter of comp-runner.</text>
+  <text x="32" y="651" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="665" fill="#124E89" font-family="monospace" font-size="9.5">guideVaneOpeningPct, actualFlowRateM3s, turbineEfficiency |</text>
+  <text x="32" y="678.5" fill="#124E89" font-family="monospace" font-size="9.5">stage-04-turbine-conversion</text>
+  <text x="492" y="521" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="536" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="600" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="615" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="651" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="665" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="521" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="536" fill="#0F766E" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-014</text>
+  <text x="662" y="600" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="615" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [0.0, 1.5, 0.0]</text>
+  <text x="662" y="651" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="665" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 14/36</text>
+</svg>

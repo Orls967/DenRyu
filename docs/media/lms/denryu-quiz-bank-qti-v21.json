@@ -1,0 +1,506 @@
+{
+  "qtiVersion": "2.1",
+  "title": "DENRYU 50-Question Hydroelectric Assessment Bank",
+  "items": [
+    {
+      "id": "q-01",
+      "prompt": "What is the nominal rated net head of DENRYU Unit 01?",
+      "correct": "85.0 m",
+      "distractors": [
+        "45.0 m",
+        "132.0 m",
+        "250.0 m"
+      ]
+    },
+    {
+      "id": "q-02",
+      "prompt": "What is the synchronous speed of a 24-pole generator on a 50 Hz grid?",
+      "correct": "250 rpm",
+      "distractors": [
+        "150 rpm",
+        "300 rpm",
+        "500 rpm"
+      ]
+    },
+    {
+      "id": "q-03",
+      "prompt": "How many double-curved blades are on the DENRYU Francis runner?",
+      "correct": "15 blades",
+      "distractors": [
+        "8 blades",
+        "20 blades",
+        "24 blades"
+      ]
+    },
+    {
+      "id": "q-04",
+      "prompt": "How many pivoting guide vanes (wicket gates) surround the Francis runner?",
+      "correct": "20 guide vanes",
+      "distractors": [
+        "12 guide vanes",
+        "15 guide vanes",
+        "24 guide vanes"
+      ]
+    },
+    {
+      "id": "q-05",
+      "prompt": "What is the primary purpose of the surge tank?",
+      "correct": "Absorb Joukowsky water-hammer pressure waves",
+      "distractors": [
+        "Store seasonal river water",
+        "Cool stator copper windings",
+        "Filter floating logs"
+      ]
+    },
+    {
+      "id": "q-06",
+      "prompt": "What happens to synchronous rotor RPM in Scenario E when grid load exceeds generation?",
+      "correct": "Remains strictly locked at 250 rpm",
+      "distractors": [
+        "Drops to 180 rpm",
+        "Accelerates to 350 rpm",
+        "Trips immediately to 0 rpm"
+      ]
+    },
+    {
+      "id": "q-07",
+      "prompt": "Why does the GSU transformer step voltage up from 11 kV to 132 kV?",
+      "correct": "Cut line current 12\u00d7 and I\u00b2R losses 144\u00d7",
+      "distractors": [
+        "Increase turbine head",
+        "Raise grid frequency to 60 Hz",
+        "Spin the rotor faster"
+      ]
+    },
+    {
+      "id": "q-08",
+      "prompt": "What fraction of river water volume is consumed during hydroelectric generation?",
+      "correct": "0% \u2014 100% mass is conserved downstream",
+      "distractors": [
+        "15% evaporated in runner",
+        "50% converted to electrons",
+        "5% lost in draft tube"
+      ]
+    },
+    {
+      "id": "q-09",
+      "prompt": "Which WarningCode triggers when Q/Q_BEP drops below 0.45?",
+      "correct": "DEEP_PART_LOAD_CAVITATION_RISK",
+      "distractors": [
+        "HIGH_HEAD_STRUCTURAL_LIMIT",
+        "ZERO_FLOW_MOTORING_RISK",
+        "POWER_CEILING_CLAMPED"
+      ]
+    },
+    {
+      "id": "q-10",
+      "prompt": "Which ANSI protection relay trips a synchronized unit drawing reverse power at zero flow?",
+      "correct": "ANSI 32 Reverse Power Relay",
+      "distractors": [
+        "ANSI 25 Synchrocheck",
+        "ANSI 87T Transformer Diff",
+        "ANSI 51 Overcurrent"
+      ]
+    },
+    {
+      "id": "q-11",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Reservoir'?",
+      "correct": "sub-reservoir-dam",
+      "distractors": [
+        "sub-turbine",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-12",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Dam'?",
+      "correct": "sub-reservoir-dam",
+      "distractors": [
+        "sub-turbine",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-13",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Water Intake'?",
+      "correct": "sub-reservoir-dam",
+      "distractors": [
+        "sub-turbine",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-14",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Trash Rack'?",
+      "correct": "sub-reservoir-dam",
+      "distractors": [
+        "sub-turbine",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-15",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Intake Gate'?",
+      "correct": "sub-reservoir-dam",
+      "distractors": [
+        "sub-turbine",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-16",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Spillway'?",
+      "correct": "sub-reservoir-dam",
+      "distractors": [
+        "sub-turbine",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-17",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Headrace'?",
+      "correct": "sub-water-conveyance",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-18",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Pressure Tunnel'?",
+      "correct": "sub-water-conveyance",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-19",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Surge Tank'?",
+      "correct": "sub-water-conveyance",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-20",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Penstock'?",
+      "correct": "sub-water-conveyance",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-21",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Main Inlet Valve'?",
+      "correct": "sub-water-conveyance",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-22",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Spiral Casing'?",
+      "correct": "sub-turbine",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-23",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Stay Vanes'?",
+      "correct": "sub-turbine",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-24",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Guide Vanes / Wicket Gates'?",
+      "correct": "sub-turbine",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-25",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Runner'?",
+      "correct": "sub-turbine",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-26",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Runner Blades'?",
+      "correct": "sub-turbine",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-27",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Main Shaft'?",
+      "correct": "sub-turbine",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-28",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Draft Tube'?",
+      "correct": "sub-turbine",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-29",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Rotor'?",
+      "correct": "sub-generator",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-discharge",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-30",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Stator'?",
+      "correct": "sub-generator",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-discharge",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-31",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Field Winding'?",
+      "correct": "sub-generator",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-discharge",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-32",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Stator Winding'?",
+      "correct": "sub-generator",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-discharge",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-33",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Excitation System'?",
+      "correct": "sub-generator",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-discharge",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-34",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Bearings'?",
+      "correct": "sub-generator",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-discharge",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-35",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Cooling System'?",
+      "correct": "sub-generator",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-discharge",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-36",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Generator Housing'?",
+      "correct": "sub-generator",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-discharge",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-37",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Generator Terminal'?",
+      "correct": "sub-electrical-transmission",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-water-conveyance"
+      ]
+    },
+    {
+      "id": "q-38",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Busbar'?",
+      "correct": "sub-electrical-transmission",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-water-conveyance"
+      ]
+    },
+    {
+      "id": "q-39",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Circuit Breaker'?",
+      "correct": "sub-electrical-transmission",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-water-conveyance"
+      ]
+    },
+    {
+      "id": "q-40",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Step-Up Transformer'?",
+      "correct": "sub-electrical-transmission",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-water-conveyance"
+      ]
+    },
+    {
+      "id": "q-41",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Switchyard'?",
+      "correct": "sub-electrical-transmission",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-water-conveyance"
+      ]
+    },
+    {
+      "id": "q-42",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Transmission Line'?",
+      "correct": "sub-electrical-transmission",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-water-conveyance"
+      ]
+    },
+    {
+      "id": "q-43",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Electrical Grid'?",
+      "correct": "sub-electrical-transmission",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-water-conveyance"
+      ]
+    },
+    {
+      "id": "q-44",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Draft Tube Outlet'?",
+      "correct": "sub-discharge",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-45",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Tailrace'?",
+      "correct": "sub-discharge",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-46",
+      "prompt": "Which DENRYU subsystem contains the canonical component 'Downstream Channel'?",
+      "correct": "sub-discharge",
+      "distractors": [
+        "sub-reservoir-dam",
+        "sub-generator",
+        "sub-electrical-transmission"
+      ]
+    },
+    {
+      "id": "q-47",
+      "prompt": "What is the approximate electrical power generated P_e in DENRYU Scenario A?",
+      "correct": "44.55 MW",
+      "distractors": [
+        "50.01 MW",
+        "12.50 MW",
+        "58.00 MW"
+      ]
+    },
+    {
+      "id": "q-48",
+      "prompt": "What is the approximate electrical power generated P_e in DENRYU Scenario B?",
+      "correct": "20.99 MW",
+      "distractors": [
+        "50.01 MW",
+        "12.50 MW",
+        "58.00 MW"
+      ]
+    },
+    {
+      "id": "q-49",
+      "prompt": "What is the approximate electrical power generated P_e in DENRYU Scenario C?",
+      "correct": "23.06 MW",
+      "distractors": [
+        "50.01 MW",
+        "12.50 MW",
+        "58.00 MW"
+      ]
+    },
+    {
+      "id": "q-50",
+      "prompt": "What is the approximate electrical power generated P_e in DENRYU Scenario D?",
+      "correct": "34.42 MW",
+      "distractors": [
+        "50.01 MW",
+        "12.50 MW",
+        "58.00 MW"
+      ]
+    }
+  ]
+}

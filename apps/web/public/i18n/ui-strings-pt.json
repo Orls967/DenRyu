@@ -1,0 +1,40 @@
+{
+  "lang": "pt",
+  "name": "Português (Brasil)",
+  "nav": {
+    "overview": "Visão Geral",
+    "anatomy": "Anatomia da Usina",
+    "journey": "Jornada de 9 Estágios",
+    "simulator": "Simulador Físico",
+    "insights": "Análise Técnica",
+    "library": "Biblioteca Técnica"
+  },
+  "inspectorTabs": {
+    "overview": "Visão Geral",
+    "principle": "Princípio",
+    "construction": "Construção",
+    "operation": "Operação",
+    "relations": "Relações",
+    "parameters": "Parâmetros",
+    "maintenance": "Falhas e Manut."
+  },
+  "controls": {
+    "run": "Executar",
+    "pause": "Pausar",
+    "step": "Passo +1s",
+    "reset": "Redefinir",
+    "netHead": "Queda Líquida (H)",
+    "flow": "Vazão Solicitada (Q)",
+    "gate": "Abertura das Pás Diretrizes",
+    "load": "Demanda da Rede"
+  },
+  "toolbar": {
+    "explode": "Vista Explodida",
+    "isolate": "Isolar Componente",
+    "sectionCut": "Corte Seccional",
+    "flowViz": "Fluxo Hidráulico",
+    "resetCamera": "Redefinir Câmera",
+    "fallback2D": "Esquema 2D"
+  },
+  "appTitle": "DENRYU — Explorador de Anatomia e Sistemas da Usina Hidrelétrica 50 MW"
+}

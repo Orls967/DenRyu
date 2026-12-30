@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410">
+  <rect width="1000" height="410" fill="#FFFFFF"/>
+  <line x1="15" y1="70" x2="985" y2="70" stroke="#0369A1" stroke-dasharray="5 4" stroke-width="1.5"/>
+  <text x="20" y="58" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">HEADWATER DATUM (Z_hw | 85.0 m NET HEAD) · LIGHT / CLASSROOM PRINT MODE</text>
+  <line x1="15" y1="332" x2="985" y2="332" stroke="#0369A1" stroke-dasharray="5 4" stroke-width="1.5"/>
+  <text x="20" y="396" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="11">TAILWATER DATUM (Z_tw) — ALL 36 CANONICAL COMPONENTS</text>
+  <path d="M 185 164 L 400 164 L 515 286 L 587 286 L 587 348 L 970 348" fill="none" stroke="#0369A1" stroke-width="8" stroke-opacity="0.32"/>
+  <path d="M 636 196 L 742 196 L 804 185 L 955 175" fill="none" stroke="#B45309" stroke-width="4.5" stroke-opacity="0.65"/>
+  <g id="comp-reservoir" data-component-id="comp-reservoir">
+    <rect x="20" y="70" width="185" height="115" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="112.5" y="130.5" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Reservoir</text>
+  </g>
+  <g id="comp-dam" data-component-id="comp-dam">
+    <rect x="205" y="55" width="60" height="255" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="235.0" y="185.5" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Concrete Dam</text>
+  </g>
+  <g id="comp-trash-rack" data-component-id="comp-trash-rack">
+    <rect x="186" y="145" width="18" height="38" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-water-intake" data-component-id="comp-water-intake">
+    <rect x="205" y="145" width="32" height="38" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-intake-gate" data-component-id="comp-intake-gate">
+    <rect x="232" y="120" width="16" height="65" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-spillway" data-component-id="comp-spillway">
+    <rect x="228" y="55" width="58" height="30" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="257.0" y="73.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Spillway</text>
+  </g>
+  <g id="comp-headrace" data-component-id="comp-headrace">
+    <rect x="265" y="152" width="65" height="24" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="297.5" y="167.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Headrace</text>
+  </g>
+  <g id="comp-pressure-tunnel" data-component-id="comp-pressure-tunnel">
+    <rect x="330" y="152" width="80" height="24" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="370.0" y="167.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Pressure Tunnel</text>
+  </g>
+  <g id="comp-surge-tank" data-component-id="comp-surge-tank">
+    <rect x="388" y="65" width="28" height="88" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-penstock" data-component-id="comp-penstock">
+    <rect x="410" y="165" width="95" height="125" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="457.5" y="230.5" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Penstock</text>
+  </g>
+  <g id="comp-main-inlet-valve" data-component-id="comp-main-inlet-valve">
+    <rect x="500" y="270" width="34" height="32" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-spiral-casing" data-component-id="comp-spiral-casing">
+    <rect x="536" y="264" width="72" height="42" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="572.0" y="288.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Spiral Casing</text>
+  </g>
+  <g id="comp-stay-vanes" data-component-id="comp-stay-vanes">
+    <rect x="546" y="272" width="12" height="26" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-guide-vanes" data-component-id="comp-guide-vanes">
+    <rect x="558" y="272" width="12" height="26" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-runner" data-component-id="comp-runner">
+    <rect x="570" y="270" width="34" height="30" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-runner-blades" data-component-id="comp-runner-blades">
+    <rect x="575" y="276" width="24" height="18" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-draft-tube" data-component-id="comp-draft-tube">
+    <rect x="572" y="302" width="88" height="66" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="616.0" y="338.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Draft Tube</text>
+  </g>
+  <g id="comp-main-shaft" data-component-id="comp-main-shaft">
+    <rect x="581" y="190" width="12" height="80" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-bearings" data-component-id="comp-bearings">
+    <rect x="569" y="205" width="36" height="18" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-generator-housing" data-component-id="comp-generator-housing">
+    <rect x="538" y="132" width="98" height="62" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="587.0" y="166.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Gen. Housing</text>
+  </g>
+  <g id="comp-stator" data-component-id="comp-stator">
+    <rect x="546" y="140" width="82" height="46" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="587.0" y="166.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Stator</text>
+  </g>
+  <g id="comp-stator-winding" data-component-id="comp-stator-winding">
+    <rect x="552" y="145" width="70" height="36" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="587.0" y="166.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Stator Winding</text>
+  </g>
+  <g id="comp-rotor" data-component-id="comp-rotor">
+    <rect x="560" y="148" width="54" height="30" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="587.0" y="166.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">24-Pole Rotor</text>
+  </g>
+  <g id="comp-field-winding" data-component-id="comp-field-winding">
+    <rect x="564" y="152" width="46" height="22" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="587.0" y="166.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Field Winding</text>
+  </g>
+  <g id="comp-excitation-system" data-component-id="comp-excitation-system">
+    <rect x="544" y="98" width="36" height="28" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-cooling-system" data-component-id="comp-cooling-system">
+    <rect x="636" y="144" width="22" height="38" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-generator-terminal" data-component-id="comp-generator-terminal">
+    <rect x="636" y="186" width="26" height="20" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-busbar" data-component-id="comp-busbar">
+    <rect x="662" y="188" width="45" height="14" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-circuit-breaker" data-component-id="comp-circuit-breaker">
+    <rect x="707" y="178" width="28" height="32" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  </g>
+  <g id="comp-step-up-transformer" data-component-id="comp-step-up-transformer">
+    <rect x="742" y="162" width="54" height="52" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="769.0" y="191.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">GSU Transformer</text>
+  </g>
+  <g id="comp-switchyard" data-component-id="comp-switchyard">
+    <rect x="804" y="158" width="58" height="56" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="833.0" y="189.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Switchyard</text>
+  </g>
+  <g id="comp-transmission-line" data-component-id="comp-transmission-line">
+    <rect x="862" y="118" width="68" height="85" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="896.0" y="163.5" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">HV Line</text>
+  </g>
+  <g id="comp-electrical-grid" data-component-id="comp-electrical-grid">
+    <rect x="932" y="148" width="52" height="56" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="958.0" y="179.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Grid</text>
+  </g>
+  <g id="comp-draft-tube-outlet" data-component-id="comp-draft-tube-outlet">
+    <rect x="660" y="325" width="42" height="43" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="681.0" y="349.5" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Outlet Bay</text>
+  </g>
+  <g id="comp-tailrace" data-component-id="comp-tailrace">
+    <rect x="702" y="332" width="140" height="38" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="772.0" y="354.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">Tailrace</text>
+  </g>
+  <g id="comp-downstream-channel" data-component-id="comp-downstream-channel">
+    <rect x="842" y="334" width="140" height="36" rx="3" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+    <text x="912.0" y="355.0" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="9" font-weight="700">River Channel</text>
+  </g>
+</svg>

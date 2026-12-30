@@ -1,0 +1,37 @@
+index,componentId,officialName,subsystemId,glbNodeName,boundingRadiusM,supportsCutaway,explodeVector,relatedStages,relatedSimVariables
+1,comp-reservoir,Reservoir,sub-reservoir-dam,Node_Comp_Reservoir,35.0,True,"[0.0, 0.0, 0.0]",stage-01-water-storage,netHeadM|hydraulicPowerW
+2,comp-dam,Dam,sub-reservoir-dam,Node_Comp_Dam,32.0,True,"[0.0, 0.0, 0.0]",stage-01-water-storage,netHeadM
+3,comp-water-intake,Water Intake,sub-reservoir-dam,Node_Comp_WaterIntake,6.0,False,"[0.0, 0.0, 0.0]",stage-02-water-intake,actualFlowRateM3s|requestedFlowRateM3s
+4,comp-trash-rack,Trash Rack,sub-reservoir-dam,Node_Comp_TrashRack,3.5,False,"[-4.0, 0.0, 0.0]",stage-02-water-intake,actualFlowRateM3s|netHeadM
+5,comp-intake-gate,Intake Gate,sub-reservoir-dam,Node_Comp_IntakeGate,4.5,False,"[0.0, 12.0, 0.0]",stage-02-water-intake,operatingCondition|actualFlowRateM3s
+6,comp-spillway,Spillway,sub-reservoir-dam,Node_Comp_Spillway,18.0,False,"[0.0, 0.0, 0.0]",stage-01-water-storage|stage-09-water-discharge,actualFlowRateM3s
+7,comp-headrace,Headrace,sub-water-conveyance,Node_Comp_Headrace,6.0,True,"[0.0, 2.0, 0.0]",stage-03-water-conveyance,actualFlowRateM3s|netHeadM
+8,comp-pressure-tunnel,Pressure Tunnel,sub-water-conveyance,Node_Comp_PressureTunnel,7.0,True,"[0.0, 2.0, 0.0]",stage-03-water-conveyance,actualFlowRateM3s|netHeadM
+9,comp-surge-tank,Surge Tank,sub-water-conveyance,Node_Comp_SurgeTank,9.0,True,"[0.0, 6.0, 0.0]",stage-03-water-conveyance,guideVaneOpeningPct|netHeadM
+10,comp-penstock,Penstock,sub-water-conveyance,Node_Comp_Penstock,22.0,True,"[0.0, 2.5, 0.0]",stage-03-water-conveyance,netHeadM|actualFlowRateM3s|hydraulicPowerW
+11,comp-main-inlet-valve,Main Inlet Valve,sub-water-conveyance,Node_Comp_MainInletValve,3.0,False,"[0.0, 0.0, 3.5]",stage-03-water-conveyance|stage-04-turbine-conversion,operatingCondition|actualFlowRateM3s
+12,comp-spiral-casing,Spiral Casing,sub-turbine,Node_Comp_SpiralCasing,5.2,True,"[-2.8, 0.0, 0.0]",stage-04-turbine-conversion,netHeadM|actualFlowRateM3s|hydraulicPowerW
+13,comp-stay-vanes,Stay Vanes,sub-turbine,Node_Comp_StayVanes,2.8,False,"[0.0, 2.5, 0.0]",stage-04-turbine-conversion,turbineEfficiency
+14,comp-guide-vanes,Guide Vanes / Wicket Gates,sub-turbine,Node_Comp_GuideVanes,2.3,False,"[0.0, 1.5, 0.0]",stage-04-turbine-conversion,guideVaneOpeningPct|actualFlowRateM3s|turbineEfficiency
+15,comp-runner,Runner,sub-turbine,Node_Comp_Runner,1.8,False,"[0.0, -3.2, 0.0]",stage-04-turbine-conversion,turbineMechanicalPowerW|turbineTorqueNm|turbineEfficiency|rotationalSpeedRpm
+16,comp-runner-blades,Runner Blades,sub-turbine,Node_Comp_RunnerBlades,1.5,False,"[0.0, -4.2, 0.0]",stage-04-turbine-conversion,turbineEfficiency|turbineTorqueNm
+17,comp-main-shaft,Main Shaft,sub-turbine,Node_Comp_MainShaft,4.5,False,"[0.0, 2.0, 0.0]",stage-05-mechanical-transmission,turbineTorqueNm|turbineMechanicalPowerW|rotationalSpeedRpm
+18,comp-draft-tube,Draft Tube,sub-turbine,Node_Comp_DraftTube,6.0,True,"[0.0, -2.5, 0.0]",stage-04-turbine-conversion|stage-09-water-discharge,netHeadM|turbineEfficiency
+19,comp-rotor,Rotor,sub-generator,Node_Comp_Rotor,3.2,False,"[0.0, 5.2, 0.0]",stage-05-mechanical-transmission|stage-06-electrical-generation,rotationalSpeedRpm|turbineTorqueNm|generatorEfficiency|electricalGeneratedPowerW
+20,comp-stator,Stator,sub-generator,Node_Comp_Stator,3.8,True,"[0.0, 0.0, 0.0]",stage-06-electrical-generation,generatorEfficiency|electricalGeneratedPowerW
+21,comp-field-winding,Field Winding,sub-generator,Node_Comp_FieldWinding,3.0,False,"[0.0, 5.8, 0.0]",stage-06-electrical-generation,generatorEfficiency|electricalGeneratedPowerW
+22,comp-stator-winding,Stator Winding,sub-generator,Node_Comp_StatorWinding,3.3,False,"[0.0, 1.4, 0.0]",stage-06-electrical-generation,electricalGeneratedPowerW|generatorEfficiency
+23,comp-excitation-system,Excitation System,sub-generator,Node_Comp_ExcitationSystem,2.5,False,"[0.0, 1.8, -3.0]",stage-06-electrical-generation,generatorEfficiency|electricalGeneratedPowerW
+24,comp-bearings,Bearings,sub-generator,Node_Comp_Bearings,2.4,False,"[0.0, 3.0, 0.0]",stage-05-mechanical-transmission|stage-06-electrical-generation,rotationalSpeedRpm|generatorEfficiency
+25,comp-cooling-system,Cooling System,sub-generator,Node_Comp_CoolingSystem,4.2,False,"[0.0, 0.0, -3.5]",stage-06-electrical-generation,generatorLossW|generatorEfficiency
+26,comp-generator-housing,Generator Housing,sub-generator,Node_Comp_GeneratorHousing,4.8,True,"[0.0, 7.5, 0.0]",stage-06-electrical-generation,generatorLossW
+27,comp-generator-terminal,Generator Terminal,sub-electrical-transmission,Node_Comp_GeneratorTerminal,2.2,False,"[0.0, 0.0, 0.0]",stage-06-electrical-generation|stage-07-voltage-transformation,electricalGeneratedPowerW|deliveredElectricalPowerW
+28,comp-busbar,Busbar,sub-electrical-transmission,Node_Comp_Busbar,4.5,False,"[0.0, 1.5, 0.0]",stage-07-voltage-transformation,deliveredElectricalPowerW
+29,comp-circuit-breaker,Circuit Breaker,sub-electrical-transmission,Node_Comp_CircuitBreaker,2.5,False,"[0.0, 2.2, 0.0]",stage-07-voltage-transformation,operatingCondition|deliveredElectricalPowerW
+30,comp-step-up-transformer,Step-Up Transformer,sub-electrical-transmission,Node_Comp_StepUpTransformer,4.5,True,"[0.0, 0.0, 0.0]",stage-07-voltage-transformation,deliveredElectricalPowerW
+31,comp-switchyard,Switchyard,sub-electrical-transmission,Node_Comp_Switchyard,9.0,False,"[0.0, 0.0, 0.0]",stage-08-power-transmission,deliveredElectricalPowerW
+32,comp-transmission-line,Transmission Line,sub-electrical-transmission,Node_Comp_TransmissionLine,18.0,False,"[0.0, 0.0, 0.0]",stage-08-power-transmission,deliveredElectricalPowerW|requestedLoadW
+33,comp-electrical-grid,Electrical Grid,sub-electrical-transmission,Node_Comp_ElectricalGrid,8.0,False,"[0.0, 0.0, 0.0]",stage-08-power-transmission,requestedLoadW|deliveredElectricalPowerW|synchronousSpeedRpm
+34,comp-draft-tube-outlet,Draft Tube Outlet,sub-discharge,Node_Comp_DraftTubeOutlet,5.0,False,"[0.0, 0.0, 0.0]",stage-09-water-discharge,actualFlowRateM3s|netHeadM
+35,comp-tailrace,Tailrace,sub-discharge,Node_Comp_Tailrace,14.0,True,"[0.0, 0.0, 0.0]",stage-09-water-discharge,actualFlowRateM3s|netHeadM
+36,comp-downstream-channel,Downstream Channel,sub-discharge,Node_Comp_DownstreamChannel,16.0,False,"[0.0, 0.0, 0.0]",stage-09-water-discharge,actualFlowRateM3s

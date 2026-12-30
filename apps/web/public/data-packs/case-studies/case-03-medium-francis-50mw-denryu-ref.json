@@ -1,0 +1,15 @@
+{
+  "id": "case-03-medium-francis-50mw-denryu-ref",
+  "name": "DENRYU Canonical Reference Unit (50 MW)",
+  "turbineType": "francis",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 85.0,
+    "ratedFlowRateM3s": 60.0,
+    "ratedElectricalMW": 44.55,
+    "gridFrequencyHz": 50,
+    "poleCount": 24,
+    "synchronousSpeedRpm": 250.0
+  },
+  "comparisonNotes": "Baseline 36-component vertical Francis storage digital twin."
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="AUTOMATIC VOLTAGE REGULATOR (AVR) CLOSED-LOOP PID ARCHITECTURE">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">AUTOMATIC VOLTAGE REGULATOR (AVR) CLOSED-LOOP PID ARCHITECTURE</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Maintains 11.0 kV stator terminal voltage across load transients via static thyristor field bridge</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-009 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">V_f(s) = G_PID(s) · (V_ref - V_t)</text>
+  
+        <circle cx="152" cy="224" r="20" fill="#1D2A38" stroke="#36C5D9" stroke-width="2"/>
+        <text x="152" y="229" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="16">Σ</text>
+        <line x1="48" y1="224" x2="128" y2="224" stroke="#36C5D9" stroke-width="2.4" marker-end="url(#aC)"/>
+        <text x="86" y="212" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10.5">V_ref (11 kV)</text>
+
+        <rect x="210" y="186" width="150" height="76" rx="8" fill="#1D2A38" stroke="#F5B942" stroke-width="2"/>
+        <text x="285" y="218" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="12" font-weight="700">PID + PSS</text>
+        <text x="285" y="238" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9.5">Kp + Ki/s + Kd·s</text>
+        <line x1="172" y1="224" x2="206" y2="224" stroke="#EEF4F8" stroke-width="2" marker-end="url(#aC)"/>
+
+        <rect x="404" y="186" width="164" height="76" rx="8" fill="#1D2A38" stroke="#2589D8" stroke-width="2"/>
+        <text x="486" y="218" text-anchor="middle" fill="#2589D8" font-family="monospace" font-size="12" font-weight="700">THYRISTOR BRIDGE</text>
+        <text x="486" y="238" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9.5">DC Field I_f → Slip Rings</text>
+        <line x1="360" y1="224" x2="400" y2="224" stroke="#F5B942" stroke-width="2" marker-end="url(#aE)"/>
+
+        <rect x="614" y="186" width="184" height="76" rx="8" fill="#1D2A38" stroke="#32C786" stroke-width="2"/>
+        <text x="706" y="218" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="12" font-weight="700">24-POLE GENERATOR</text>
+        <text x="706" y="238" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9.5">Stator 11 kV 3-Phase Out</text>
+        <line x1="568" y1="224" x2="610" y2="224" stroke="#2589D8" stroke-width="2" marker-end="url(#aW)"/>
+        <line x1="798" y1="224" x2="862" y2="224" stroke="#32C786" stroke-width="2.4" marker-end="url(#aG)"/>
+
+        <path d="M 824 224 L 824 344 L 152 344 L 152 248" fill="none" stroke="#36C5D9" stroke-width="2" marker-end="url(#aC)"/>
+        <rect x="380" y="320" width="220" height="44" rx="6" fill="#101B26" stroke="#36C5D9"/>
+        <text x="490" y="347" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10.5">PT VOLTAGE TRANSDUCER (V_t)</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-009</text>
+</svg>

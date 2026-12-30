@@ -1,0 +1,69 @@
+{
+  "scenarios": [
+    {
+      "id": "A",
+      "scenarioId": "scenario-a-normal",
+      "PeMW": 44.551816,
+      "PdelMW": 40.0,
+      "etaT": 0.918298,
+      "etaG": 0.970043,
+      "warnings": []
+    },
+    {
+      "id": "B",
+      "scenarioId": "scenario-b-reduced-flow",
+      "PeMW": 20.985667,
+      "PdelMW": 20.985667,
+      "etaT": 0.812806,
+      "etaG": 0.967936,
+      "warnings": [
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    },
+    {
+      "id": "C",
+      "scenarioId": "scenario-c-reduced-head",
+      "PeMW": 23.064415,
+      "PdelMW": 23.064415,
+      "etaT": 0.89632,
+      "etaG": 0.969109,
+      "warnings": [
+        "FLOW_CONSTRAINED_BY_GATE_OR_HEAD",
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    },
+    {
+      "id": "D",
+      "scenarioId": "scenario-d-efficiency-degradation",
+      "PeMW": 34.420388,
+      "PdelMW": 34.420388,
+      "etaT": 0.778557,
+      "etaG": 0.883964,
+      "warnings": [
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    },
+    {
+      "id": "E",
+      "scenarioId": "scenario-e-load-variation",
+      "PeMW": 44.551816,
+      "PdelMW": 44.551816,
+      "etaT": 0.918298,
+      "etaG": 0.970043,
+      "warnings": [
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    },
+    {
+      "id": "F",
+      "scenarioId": "scenario-f-fixed-manual",
+      "PeMW": 44.147283,
+      "PdelMW": 44.147283,
+      "etaT": 0.91,
+      "etaG": 0.97,
+      "warnings": [
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    }
+  ]
+}

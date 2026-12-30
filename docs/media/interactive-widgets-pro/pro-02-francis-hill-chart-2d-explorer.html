@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Francis Turbine 2D Efficiency Hill Chart Explorer (H × Q) — DENRYU Pro Widget</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#081019;color:#e6eef7;line-height:1.5;padding:24px;min-height:100vh}
+.wrap{max-width:1080px;margin:0 auto}
+header{border-left:4px solid #36c5d9;padding-left:16px;margin-bottom:20px}
+.eyebrow{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.12em;color:#36c5d9;text-transform:uppercase}
+h1{font-size:25px;font-weight:800;margin:6px 0 4px;color:#f8fafc}
+.sub{color:#94a3b8;font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px}
+.card{background:#0f1b29;border:1px solid #223549;border-radius:12px;padding:18px}
+.card h2{font:700 13px ui-monospace,monospace;color:#36c5d9;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+label{display:flex;justify-content:space-between;font-size:13px;color:#cbd5e1;margin:9px 0 4px}
+input[type=range]{width:100%;accent-color:#36c5d9;cursor:pointer}
+input[type=number],input[type=text],select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2b4057;background:#0a121c;color:#f8fafc;font-family:ui-monospace,monospace;font-size:13.5px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-top:12px}
+.kpi{background:#0a131f;border:1px solid #1e3145;border-radius:10px;padding:11px}
+.kpi .k{font:600 10px ui-monospace,monospace;color:#94a3b8;text-transform:uppercase}
+.kpi .v{font:800 19px ui-monospace,monospace;color:#36c5d9;margin-top:4px}
+button{background:#152638;color:#e6eef7;border:1px solid #36c5d9;border-radius:8px;padding:8px 13px;font:700 12.5px inherit;cursor:pointer}
+button.primary{background:#36c5d9;color:#081019}
+button.danger{background:#3a1418;border-color:#ef4444;color:#fca5a5}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px ui-monospace,monospace}
+.ok{background:rgba(16,185,129,.18);color:#34d399;border:1px solid #10b981}
+.warn{background:rgba(245,185,66,.18);color:#f5b942;border:1px solid #f5b942}
+.err{background:rgba(239,68,68,.18);color:#f87171;border:1px solid #ef4444}
+canvas{width:100%;height:auto;background:#09111b;border:1px solid #1f3145;border-radius:10px;display:block}
+footer{margin-top:20px;font:11px ui-monospace,monospace;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style></head>
+<body><div class="wrap">
+<header><div class="eyebrow">DENRYU PRO ENGINEERING LAB  •  PRO WIDGET 02/12 • TURBOMACHINERY</div><h1>Francis Turbine 2D Efficiency Hill Chart Explorer (H × Q)</h1><div class="sub">Click or drag anywhere on the Head vs Flow contour map to evaluate real-time Francis efficiency and electrical MW.</div></header>
+<div class="grid">
+          <div class="card"><h2>2D Hill Chart Map (Click to Probe)</h2><canvas id="cv" width="520" height="360" style="cursor:crosshair"></canvas></div>
+          <div class="card"><h2>Selected Operating Point</h2>
+            <div class="kpi-row">
+              <div class="kpi"><div class="k">Net Head H</div><div class="v" id="vh">85.0 m</div></div>
+              <div class="kpi"><div class="k">Flow Rate Q</div><div class="v" id="vq">60.0 m³/s</div></div>
+              <div class="kpi"><div class="k">Francis η_t</div><div class="v" id="ve" style="color:#34d399">92.0 %</div></div>
+              <div class="kpi"><div class="k">Elec Power P_e</div><div class="v" id="vp" style="color:#f5b942">44.55 MW</div></div>
+            </div>
+            <p id="zn" style="margin-top:14px;font-size:13px;color:#cbd5e1">Scenario A operating point (H = 85 m, Q = 60 m³/s).</p>
+          </div>
+        </div>
+<footer><span>DENRYU 50 MW Francis Unit 01 — Wave 6 Pro Offline Suite</span><span>100% Standalone HTML5 • Zero External CDN</span></footer>
+</div><script>// Same efficiency model as the DENRYU engine (operating curve, eta refs 0.92 / 0.975).
+function denryuEtaT(H,Q){if(H<=0||Q<=0)return 0;const q=Q/(58*Math.sqrt(H/85)),h=H/85;const kq=q<=1?Math.max(0.15,1-0.55*(1-q)**2-0.35*Math.max(0,0.65-q)**2):Math.max(0.35,1-0.85*(q-1)**2);return Math.max(0,Math.min(0.96,0.92*kq*(q*q/(q*q+0.0009))*Math.max(0.75,1-0.18*(h-1)**2)));}
+function denryuPe(H,Q){const pm=Math.min(58e6,1000*9.80665*Q*H*denryuEtaT(H,Q)),l=pm/50e6;return pm<=0?0:Math.min(55e6,pm*Math.max(0,Math.min(0.99,1-0.01/Math.max(0.02,l)-0.015*l/0.7225)));}
+const cv=document.getElementById('cv'), ctx=cv.getContext('2d'); let selH=85, selQ=60;
+        function evalPt(H,Q){return {et:denryuEtaT(H,Q), pe:denryuPe(H,Q)/1e6};}
+        function draw(){
+          for(let py=0;py<320;py+=4){for(let px=0;px<480;px+=4){
+            const Q=10+px/480*65, H=125-py/320*95, e=evalPt(H,Q).et;
+            const t=Math.max(0,Math.min(1,(e-0.50)/0.42));
+            ctx.fillStyle=`rgb(${Math.round(220*(1-t)+16*t)},${Math.round(50+160*t)},${Math.round(70+145*t)})`;
+            ctx.fillRect(px+30,py+10,4,4);
+          }}
+          const sx=30+(selQ-10)/65*480, sy=10+(125-selH)/95*320;
+          ctx.strokeStyle='#ffffff'; ctx.lineWidth=2; ctx.beginPath(); ctx.arc(sx,sy,7,0,Math.PI*2); ctx.stroke();
+          ctx.fillStyle='#f8fafc'; ctx.font='11px monospace'; ctx.fillText('Flow Q: 10..75 m³/s',200,350); ctx.fillText('H',8,170);
+          const r=evalPt(selH,selQ); vh.textContent=selH.toFixed(1)+' m'; vq.textContent=selQ.toFixed(1)+' m³/s'; ve.textContent=(r.et*100).toFixed(1)+' %'; vp.textContent=r.pe.toFixed(2)+' MW';
+          zn.textContent=r.et>0.88?'OPTIMAL BEP HILL ZONE':(selQ<30?'PART-LOAD SWIRL ZONE — Elevated draft tube pulsation':'OFF-BEP EFFICIENCY ROLL-OFF');
+        }
+        cv.onclick=e=>{const b=cv.getBoundingClientRect(), x=(e.clientX-b.left)*520/b.width-30, y=(e.clientY-b.top)*360/b.height-10; selQ=Math.max(10,Math.min(75,10+x/480*65)); selH=Math.max(30,Math.min(125,125-y/320*95)); draw();};
+        draw();</script></body></html>

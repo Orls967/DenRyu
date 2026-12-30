@@ -1,0 +1,36 @@
+{
+  "id": "choreo-stage-02-water-intake",
+  "stageId": "stage-02-water-intake",
+  "title": "Water Intake",
+  "cameraPresetKey": "cam-preset-intake-submerged",
+  "durationSeconds": 5.0,
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "highlightedComponentIds": [
+    "comp-water-intake",
+    "comp-trash-rack",
+    "comp-intake-gate"
+  ],
+  "transparentShellIds": [
+    "comp-reservoir"
+  ],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -18.0,
+      "flowMode": "intake"
+    },
+    {
+      "t": 0.5,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 0.0,
+      "flowMode": "intake"
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 18.0,
+      "flowMode": "intake"
+    }
+  ]
+}

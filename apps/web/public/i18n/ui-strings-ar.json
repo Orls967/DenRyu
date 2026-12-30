@@ -1,0 +1,40 @@
+{
+  "lang": "ar",
+  "name": "العربية",
+  "nav": {
+    "overview": "نظرة عامة",
+    "anatomy": "تشريح المحطة",
+    "journey": "رحلة الطاقة (9 مراحل)",
+    "simulator": "المحاكي الفيزيائي",
+    "insights": "رؤى هندسية",
+    "library": "المكتبة التقنية"
+  },
+  "inspectorTabs": {
+    "overview": "نظرة عامة",
+    "principle": "المبدأ",
+    "construction": "الإنشاء",
+    "operation": "التشغيل",
+    "relations": "العلاقات",
+    "parameters": "المعاملات",
+    "maintenance": "الأعطال والصيانة"
+  },
+  "controls": {
+    "run": "تشغيل",
+    "pause": "إيقاف مؤقت",
+    "step": "خطوة +1 ث",
+    "reset": "إعادة ضبط",
+    "netHead": "صافي الارتفاع (H)",
+    "flow": "التدفق المطلوب (Q)",
+    "gate": "فتح ريش التوجيه",
+    "load": "حمل الشبكة المطلوب"
+  },
+  "toolbar": {
+    "explode": "عرض مفكك",
+    "isolate": "عزل المكون",
+    "sectionCut": "قطع مقطعي",
+    "flowViz": "تصور التدفق",
+    "resetCamera": "إعادة ضبط الكاميرا",
+    "fallback2D": "مخطط ثنائي الأبعاد"
+  },
+  "appTitle": "DENRYU — مستكشف تشريح وأنظمة محطة الطاقة الكهرومائية 50 ميجاوات"
+}

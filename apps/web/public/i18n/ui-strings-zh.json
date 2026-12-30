@@ -1,0 +1,40 @@
+{
+  "lang": "zh",
+  "name": "中文 (简体)",
+  "nav": {
+    "overview": "总览",
+    "anatomy": "电厂解剖",
+    "journey": "9阶段能量旅程",
+    "simulator": "物理仿真器",
+    "insights": "工程洞察",
+    "library": "技术资料库"
+  },
+  "inspectorTabs": {
+    "overview": "概述",
+    "principle": "原理",
+    "construction": "构造",
+    "operation": "运行",
+    "relations": "关联",
+    "parameters": "参数",
+    "maintenance": "故障与维护"
+  },
+  "controls": {
+    "run": "运行",
+    "pause": "暂停",
+    "step": "单步 +1秒",
+    "reset": "重置",
+    "netHead": "净水头 (H)",
+    "flow": "请求流量 (Q)",
+    "gate": "导叶开度",
+    "load": "电网负荷需求"
+  },
+  "toolbar": {
+    "explode": "爆炸视图",
+    "isolate": "隔离部件",
+    "sectionCut": "剖面切割",
+    "flowViz": "流体可视化",
+    "resetCamera": "重置视角",
+    "fallback2D": "2D 工程原理图"
+  },
+  "appTitle": "DENRYU — 50 MW 水力发电厂解剖与能源系统浏览器"
+}

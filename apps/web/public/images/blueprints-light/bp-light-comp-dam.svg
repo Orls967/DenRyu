@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 575" width="840" height="575" role="img" aria-label="ISO 128 Print CAD Blueprint - Dam">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="575" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="547" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="535" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#124E89" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">DAM — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: RESERVOIR &amp; DAM  |  AKA: Concrete Gravity Dam, Impounding Structure</text>
+  <text x="808" y="39" text-anchor="end" fill="#124E89" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-002</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-dam</text>
+
+  
+  <rect x="32" y="76" width="466" height="338" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+        <path d="M 164 96 L 206 96 L 348 326 L 146 326 L 164 210 Z" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="2.2" />
+        <rect x="64" y="130" width="98" height="196" fill="#DBEAFE" fill-opacity="0.7" stroke="#124E89" stroke-width="1.4" />
+        <path d="M 162 130 L 162 326 L 98 326 Z" fill="#93C5FD" fill-opacity="0.45" stroke="#266CA9" stroke-dasharray="4 3" />
+        <rect x="200" y="246" width="18" height="24" rx="9" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5" />
+        <line x1="209" y1="270" x2="209" y2="344" stroke="#124E89" stroke-width="1.6" stroke-dasharray="5 3" />
+        <line x1="146" y1="326" x2="390" y2="326" stroke="#0F1E2E" stroke-width="2.5" />
+        <line x1="164" y1="84" x2="206" y2="84" stroke="#266CA9" marker-start="url(#arrDim)" marker-end="url(#arrDim)" />
+        <text x="185" y="79" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="9.5">CREST 12 m</text>
+        <line x1="146" y1="348" x2="348" y2="348" stroke="#266CA9" marker-start="url(#arrDim)" marker-end="url(#arrDim)" />
+        <text x="247" y="362" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">BASE WIDTH 68 m (0.75 H)</text>
+        <text x="112" y="274" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="9.5" font-weight="700">F_h = ½ρgh²L</text>
+        <text x="278" y="256" fill="#0F1E2E" font-family="monospace" font-size="9">INSPECTION GALLERY</text>
+        <text x="278" y="268" fill="#4A6075" font-family="monospace" font-size="8.5">&amp; GROUT CURTAIN</text>
+        
+
+  
+  <rect x="506" y="76" width="308" height="338" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#124E89" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_Dam · R=32.0m</text>
+  
+            <rect x="514" y="128" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Structural height</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Structural height (plant-dependent</text>
+            
+            <rect x="514" y="182" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="198" fill="#4A6075" font-family="monospace" font-size="8.8">illustrative 105 m)</text>
+            <text x="524" y="216" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">illustrative 105 m)</text>
+            
+            <rect x="514" y="236" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="252" fill="#4A6075" font-family="monospace" font-size="8.8">crest length</text>
+            <text x="524" y="270" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">crest length (plant-dependent)</text>
+            
+            <rect x="514" y="290" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="306" fill="#4A6075" font-family="monospace" font-size="8.8">factor of safety against sliding/overturning</text>
+  <text x="524" y="324" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">factor of safety against sliding/overturning</text>
+  <text x="518" y="356" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="372" fill="#0F1E2E" font-family="sans-serif" font-size="10">Safely impound reservoir water, resist hydrostatic, uplift,</text>
+  <text x="524" y="386" fill="#0F1E2E" font-family="sans-serif" font-size="10">and seismic forces, and provide structural integration for</text>
+  <text x="524" y="400" fill="#0F1E2E" font-family="sans-serif" font-size="10">the intake and spillway.</text>
+  <rect x="20" y="428" width="800" height="127" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="479" x2="820" y2="479" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="517" x2="820" y2="517" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="428" x2="480" y2="555" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="428" x2="650" y2="555" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="444" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="459" fill="#0F1E2E" font-family="sans-serif" font-size="10">Mass concrete or roller-compacted concrete (RCC) in stepped monolith blocks with vertical</text>
+  <text x="32" y="473.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">waterstops, internal inspection/drainage galleries, foundation grout curtain, and relief drains.</text>
+  <text x="32" y="495" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="510" fill="#0F1E2E" font-family="sans-serif" font-size="10">Across the river gorge between the reservoir and downstream valley.</text>
+  <text x="32" y="533" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="547" fill="#124E89" font-family="monospace" font-size="9.5">netHeadM  |  stage-01-water-storage</text>
+
+  <text x="492" y="444" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="459" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="495" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="510" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="533" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="547" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="444" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="459" fill="#124E89" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-002</text>
+  <text x="662" y="495" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="510" fill="#0F1E2E" font-family="monospace" font-size="9.5">YES · [0.0, 0.0, 0.0]</text>
+  <text x="662" y="533" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="547" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 02/36</text>
+</svg>

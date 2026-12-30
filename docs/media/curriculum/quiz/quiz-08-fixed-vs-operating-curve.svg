@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" rx="10" fill="#0B1016" stroke="#36C5D9" stroke-width="2"/>
+  <rect x="20" y="18" width="210" height="26" rx="5" fill="#151E27" stroke="#36C5D9"/>
+  <text x="125" y="35" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Q08 · EFFICIENCY MODEL</text>
+  <text x="620" y="35" text-anchor="end" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">DENRYU DIAGNOSTIC QUIZ</text>
+  <text x="24" y="82" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">At light load, why does Operating Curve (B) predict lower η_g than F</text>
+  <text x="24" y="104" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">ixed Manual (F)?</text>
+  <rect x="24" y="126" width="592" height="44" rx="6" fill="#151E27" stroke="#2B3B4A"/><text x="38" y="153" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">A) Fixed iron core &amp; windage losses become a larger fraction of total power</text>
+  <rect x="24" y="180" width="592" height="44" rx="6" fill="#151E27" stroke="#2B3B4A"/><text x="38" y="207" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">B) Copper resistance doubles at low current</text>
+  <rect x="24" y="234" width="592" height="44" rx="6" fill="#151E27" stroke="#2B3B4A"/><text x="38" y="261" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12.5">C) Wicket gates lock at 100%</text>
+  <rect x="24" y="294" width="592" height="46" rx="6" fill="#102C22" stroke="#32C786" stroke-width="1.5"/>
+  <text x="38" y="322" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">Answer: A · 40% fixed no-load losses penalize light-load efficiency</text>
+</svg>

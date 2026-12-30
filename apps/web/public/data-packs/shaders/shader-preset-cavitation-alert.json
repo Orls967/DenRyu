@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Draft Tube Cavitation & Vortex Focus",
+  "shader": "shaders/w5/denryu-velocity-streamline-ribbon.glsl",
+  "uniforms": {
+    "ramp": "textures/ramps/ramp-cavitation-sigma-risk.png",
+    "uIntensity": 1.3
+  }
+}

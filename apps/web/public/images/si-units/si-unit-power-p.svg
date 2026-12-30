@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 336" width="680" height="336" role="img" aria-label="SI Unit Card — Hydraulic, Mech &amp; Electrical Power">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B121B"/>
+      <stop offset="100%" stop-color="#131E2C"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#2589D8"/>
+    </linearGradient>
+    <pattern id="gridPat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2D3E" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="680" height="336" rx="12" fill="url(#bgGrad)"/>
+  <rect width="680" height="336" rx="12" fill="url(#gridPat)"/>
+  <rect x="0.75" y="0.75" width="678.5" height="334.5" rx="11.5" fill="none" stroke="#25364A" stroke-width="1.5"/>
+  <rect x="0" y="0" width="680" height="4" rx="2" fill="url(#accentGrad)"/>
+  <text x="24" y="34" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">DENRYU SI ENGINEERING UNITS  •  TECHNICAL LIBRARY REFERENCE</text>
+  <text x="24" y="66" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="23" font-weight="700">Hydraulic, Mech &amp; Electrical Power</text>
+  <rect x="520" y="20" width="136" height="58" rx="10" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-width="1.5"/>
+  <text x="588" y="45" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="17" font-weight="700">P_h, P_m, P_e</text>
+  <text x="588" y="67" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono,monospace" font-size="12">Unit: W</text>
+  <rect x="24" y="96" width="632" height="52" rx="8" fill="#101B28" stroke="#243548"/>
+  <text x="40" y="118" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">CONVERSION EQUIVALENCE</text>
+  <text x="40" y="138" fill="#F1F5F9" font-family="JetBrains Mono,monospace" font-size="13.5" font-weight="600">1 MW = 10^6 W = 1,341.02 hp (mechanical)</text>
+  <rect x="24" y="160" width="632" height="52" rx="8" fill="#101B28" stroke="#243548"/>
+  <text x="40" y="182" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="10">GOVERNING DENRYU EQUATION &amp; NOMINAL POINT</text>
+  <text x="40" y="202" fill="#E2E8F0" font-family="JetBrains Mono,monospace" font-size="12.5">P_e = ρ · g · Q · H · η_t · η_g</text>
+  <rect x="24" y="226" width="148" height="62" rx="8" fill="#0F1824" stroke="#25364A"/>
+  <text x="98" y="250" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">1 kW</text>
+  <text x="98" y="272" text-anchor="middle" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11">1,000 J/s</text>
+  <rect x="182" y="226" width="148" height="62" rx="8" fill="#0F1824" stroke="#25364A"/>
+  <text x="256" y="250" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">1 MW</text>
+  <text x="256" y="272" text-anchor="middle" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11">1,341 hp</text>
+  <rect x="340" y="226" width="148" height="62" rx="8" fill="#0F1824" stroke="#25364A"/>
+  <text x="414" y="250" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">44.55 MW</text>
+  <text x="414" y="272" text-anchor="middle" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11">59,745 hp</text>
+  <rect x="498" y="226" width="148" height="62" rx="8" fill="#0F1824" stroke="#25364A"/>
+  <text x="572" y="250" text-anchor="middle" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">50.01 MW</text>
+  <text x="572" y="272" text-anchor="middle" fill="#CBD5E1" font-family="Inter,system-ui,sans-serif" font-size="11">Hydraulic Input</text>
+  <text x="24" y="316" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="12">DENRYU Rated: P_h 50.01 MW -&gt; P_m 45.70 MW -&gt; P_e 44.55 MW</text>
+</svg>

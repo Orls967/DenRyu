@@ -1,0 +1,4 @@
+Criterion,WeightPct,Exemplary_90_100,Proficient_75_89,Developing_Under_75
+SI Physics Calculation Accuracy,35,Exact formulas & <0.5% error vs Rust engine,Correct setup with minor rounding error,Missing efficiency or sqrt(H/85) scaling
+WarningCode Root-Cause Diagnostics,35,Correct trigger + physical cause + mitigation,Identifies trigger without operator action,Confuses flow constraint vs load deficit
+CSV Data & Hill Chart Analysis,30,Complete plots with BEP & cavitation proof,Valid plots with brief interpretation,Missing datasets or unlabeled axes

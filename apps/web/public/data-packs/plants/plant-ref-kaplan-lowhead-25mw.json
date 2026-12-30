@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "turbineType": "kaplan",
+  "ratedNetHeadM": 18.0,
+  "ratedFlowRateM3s": 165.0,
+  "ratedMechanicalPowerW": 25000000,
+  "gridFrequencyHz": 50,
+  "poleCount": 48,
+  "synchronousSpeedRpm": 125.0
+}

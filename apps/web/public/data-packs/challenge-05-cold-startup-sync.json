@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "W3-DAT-017",
+  "plantId": "denryu-hydro-unit-01",
+  "title": "Challenge 05 \u2014 Cold Startup & Synchronization Ramp",
+  "description": "Unit accelerates from rest with 18% speed-no-load guide vane opening while generator circuit breaker remains open.",
+  "input": {
+    "netHeadM": 85.0,
+    "requestedFlowRateM3s": 12.0,
+    "guideVaneOpeningPct": 18.0,
+    "turbineEfficiencyRef": 0.92,
+    "generatorEfficiencyRef": 0.975,
+    "requestedLoadW": 0,
+    "operatingCondition": "startup",
+    "efficiencyMode": "operating_curve"
+  },
+  "referenceOutput": {
+    "actualFlowRateM3s": 12.0,
+    "hydraulicPowerMW": 10.002783,
+    "turbineMechanicalPowerMW": 5.275557,
+    "electricalGeneratedPowerMW": 0.0,
+    "deliveredElectricalPowerMW": 0.0,
+    "overallEfficiency": 0.0,
+    "warningCodes": [
+      "DEEP_PART_LOAD_CAVITATION_RISK",
+      "STARTUP_UNSYNCHRONIZED"
+    ]
+  },
+  "learningObjectives": [
+    "Verify P_e = 0 MW during unsynchronized ramp",
+    "List the 4 IEEE synchronization check conditions"
+  ]
+}

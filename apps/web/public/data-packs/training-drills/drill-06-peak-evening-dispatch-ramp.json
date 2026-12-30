@@ -1,0 +1,24 @@
+{
+  "id": "drill-06-peak-evening-dispatch-ramp",
+  "title": "Evening Peak Grid Dispatch Ramp (30 -> 48 MW)",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 8,
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Start at 30 MW partial load"
+    },
+    {
+      "order": 2,
+      "instruction": "Raise grid load demand to 48 MW (Scenario E)"
+    },
+    {
+      "order": 3,
+      "instruction": "Observe 250 rpm synchronous speed lock despite deficit warning"
+    },
+    {
+      "order": 4,
+      "instruction": "Verify nameplate electrical cap protection"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 332" width="560" height="332" role="img" aria-label="Generator Terminal Engineering Blueprint">
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2C3A" stroke-width="0.7" />
+    </pattern>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#36C5D9" />
+    </marker>
+    <marker id="arrWat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2589D8" />
+    </marker>
+    <marker id="arrEng" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5B942" />
+    </marker>
+    <marker id="arrWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B" />
+    </marker>
+    </defs>
+  <rect width="560" height="332" fill="#0B1016" />
+  <rect width="560" height="332" fill="url(#bpGrid)" opacity="0.65" />
+  <rect x="6" y="6" width="548" height="320" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2" />
+  
+  <rect x="14" y="14" width="532" height="36" rx="4" fill="#151E27" stroke="#2B3B4A" />
+  <text x="26" y="36" fill="#EEF4F8" font-family="sans-serif" font-size="13" font-weight="700">GENERATOR TERMINAL — TECHNICAL BLUEPRINT</text>
+  <text x="534" y="36" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="10">comp-generator-terminal</text>
+  
+      <rect x="44" y="88" width="256" height="160" rx="6" fill="#151E27" stroke="#F5B942" stroke-width="2" />
+      <line x1="22" y1="168" x2="72" y2="168" stroke="#F5B942" stroke-width="2.5" marker-end="url(#arrCyan)" />
+      <line x1="276" y1="168" x2="318" y2="168" stroke="#F5B942" stroke-width="2.5" marker-end="url(#arrEng)" />
+      <circle cx="172" cy="168" r="46" fill="#202C37" stroke="#F5B942" stroke-width="1.8" stroke-dasharray="6 4" />
+      <circle cx="172" cy="168" r="24" fill="none" stroke="#EEF4F8" stroke-width="1.8" />
+      <line x1="172" y1="112" x2="172" y2="224" stroke="#2B3B4A" stroke-dasharray="3 3" />
+      <line x1="116" y1="168" x2="228" y2="168" stroke="#2B3B4A" stroke-dasharray="3 3" />
+      <text x="172" y="236" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9.5">NODE: Node_Comp_GeneratorTerminal</text>
+      <rect x="330" y="88" width="204" height="44" rx="4" fill="#202C37" stroke="#2B3B4A" /><text x="342" y="106" fill="#9FB1C2" font-family="monospace" font-size="9">Rated line-to-line voltage</text><text x="342" y="123" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">Rated line-to-line voltage (illustrative 11.0 kV RMS, 50 Hz)</text><rect x="330" y="144" width="204" height="44" rx="4" fill="#202C37" stroke="#2B3B4A" /><text x="342" y="162" fill="#9FB1C2" font-family="monospace" font-size="9">rated continuous current</text><text x="342" y="179" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">rated continuous current (~2,500–3,000 A class)</text><rect x="330" y="200" width="204" height="44" rx="4" fill="#202C37" stroke="#2B3B4A" /><text x="342" y="218" fill="#9FB1C2" font-family="monospace" font-size="9">Basic Impulse Insulation Level</text>
+  <text x="342" y="235" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">Basic Impulse Insulation Level (BIL, e.g., 75–95 kV)</text>
+    
+  <line x1="18" y1="296" x2="542" y2="296" stroke="#2B3B4A" />
+  <text x="24" y="316" fill="#697D91" font-family="monospace" font-size="9">R_bound: 2.2 m  ·  Cutaway: SOLID  ·  Explode: [0.0, 0.0, 0.0]</text>
+  <text x="536" y="316" text-anchor="end" fill="#9FB1C2" font-family="monospace" font-size="9">DENRYU UNIT 01</text>
+        
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Loading Skeleton skel-3d-viewport.svg"><rect width="640" height="360" fill="#0B1016"/>
+          <rect x="16" y="16" width="608" height="328" rx="10" fill="#141D26" stroke="#2B3C4E"/>
+          <circle cx="320" cy="176" r="64" fill="none" stroke="#1D2A38" stroke-width="8"/>
+          <path d="M 320 112 A 64 64 0 0 1 384 176" fill="none" stroke="#36C5D9" stroke-width="4" stroke-linecap="round"/>
+          <rect x="210" y="274" width="220" height="14" rx="4" fill="#1D2A38"/>
+          <rect x="24" y="24" width="140" height="24" rx="6" fill="#1D2A38"/>
+          <rect x="524" y="24" width="90" height="24" rx="6" fill="#1D2A38"/></svg>

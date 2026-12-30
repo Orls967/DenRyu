@@ -1,0 +1,24 @@
+{
+  "id": "drill-02-full-load-rejection-emergency",
+  "title": "Full 45 MW Load Rejection & Surge Mitigation",
+  "difficulty": "advanced",
+  "estimatedMinutes": 8,
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Breaker 52G opens unexpectedly"
+    },
+    {
+      "order": 2,
+      "instruction": "Verify governor ramps gate closed in 8 s"
+    },
+    {
+      "order": 3,
+      "instruction": "Monitor surge tank oscillation & peak head < 128 m"
+    },
+    {
+      "order": 4,
+      "instruction": "Confirm overspeed stays below 135% mechanical trip"
+    }
+  ]
+}

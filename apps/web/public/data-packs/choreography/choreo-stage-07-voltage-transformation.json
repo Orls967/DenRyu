@@ -1,0 +1,36 @@
+{
+  "id": "choreo-stage-07-voltage-transformation",
+  "stageId": "stage-07-voltage-transformation",
+  "title": "Voltage Transformation",
+  "cameraPresetKey": "cam-preset-transformer-bay",
+  "durationSeconds": 5.0,
+  "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+  "highlightedComponentIds": [
+    "comp-busbar",
+    "comp-circuit-breaker",
+    "comp-step-up-transformer"
+  ],
+  "transparentShellIds": [
+    "comp-step-up-transformer"
+  ],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -18.0,
+      "flowMode": "transformer"
+    },
+    {
+      "t": 0.5,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 0.0,
+      "flowMode": "transformer"
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 18.0,
+      "flowMode": "transformer"
+    }
+  ]
+}

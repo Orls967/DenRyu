@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img" aria-label="BLADE CLOSE-UP">
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2C3A" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#36C5D9"/>
+    </marker>
+    <marker id="arrWat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2589D8"/>
+    </marker>
+    <marker id="arrEng" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5B942"/>
+    </marker>
+    <marker id="arrWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    </defs>
+  <rect width="320" height="180" fill="#0B1016"/>
+  <rect width="320" height="180" fill="url(#bpGrid)" opacity="0.65"/>
+  <rect x="6" y="6" width="308" height="168" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <text x="16" y="26" fill="#F5B942" font-family="monospace" font-size="10.5" font-weight="700">BLADE CLOSE-UP</text>
+  
+            <path d="M 76 74 Q 146 58 188 102 Q 222 136 250 138 Q 200 148 166 114 Q 130 84 76 74 Z" fill="#36C5D9" fill-opacity="0.45" stroke="#36C5D9" stroke-width="2.2"/>
+            <circle cx="80" cy="74" r="4" fill="#36C5D9"/><circle cx="246" cy="138" r="4" fill="#F5B942"/>
+            <text x="122" y="62" fill="#36C5D9" font-family="monospace" font-size="9">LE (Radial)</text>
+            <text x="200" y="156" fill="#F5B942" font-family="monospace" font-size="9">TE (Axial)</text>
+        
+</svg>

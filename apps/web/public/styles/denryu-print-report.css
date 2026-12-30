@@ -1,0 +1,11 @@
+/* DENRYU Wave 2 — Classroom & Lab Print Stylesheet (W2-CSS-002) */
+@media print {
+  * { background: transparent !important; color: #0F172A !important; box-shadow: none !important; text-shadow: none !important; }
+  body { background: #FFFFFF !important; font-family: 'Inter', sans-serif; font-size: 10pt; }
+  header, nav, footer, button, [data-testid="reduced-motion-toggle"] { display: none !important; }
+  canvas { border: 1px solid #CBD5E1 !important; max-height: 95mm !important; }
+  table { border-collapse: collapse !important; width: 100% !important; }
+  th, td { border: 1px solid #94A3B8 !important; padding: 4pt 6pt !important; }
+  .katex, .katex * { color: #0F172A !important; }
+  @page { size: A4 portrait; margin: 14mm; }
+}

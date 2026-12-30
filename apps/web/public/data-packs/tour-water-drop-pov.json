@@ -1,0 +1,80 @@
+{
+  "assetId": "W3-DAT-021",
+  "type": "camera_tour",
+  "name": "Water Drop Point-of-View Journey",
+  "loop": false,
+  "durationSec": 24,
+  "keyframes": [
+    {
+      "t": 0,
+      "pos": [
+        -78,
+        96,
+        34
+      ],
+      "target": [
+        -45,
+        84,
+        -4
+      ],
+      "label": "Reservoir Headwater"
+    },
+    {
+      "t": 5,
+      "pos": [
+        -52,
+        66,
+        22
+      ],
+      "target": [
+        -31,
+        61,
+        -6
+      ],
+      "label": "Intake Bellmouth"
+    },
+    {
+      "t": 11,
+      "pos": [
+        -8,
+        42,
+        46
+      ],
+      "target": [
+        -14,
+        34,
+        -1
+      ],
+      "label": "Penstock Descent"
+    },
+    {
+      "t": 17,
+      "pos": [
+        3.2,
+        1.4,
+        3.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "label": "Francis Runner Swirl"
+    },
+    {
+      "t": 24,
+      "pos": [
+        34,
+        8,
+        24
+      ],
+      "target": [
+        20,
+        -5,
+        0
+      ],
+      "label": "Tailrace River Return"
+    }
+  ],
+  "coordinateFrame": "apps/web/src/components-3d/presets.ts (+Y up, +X downstream, runner at origin)"
+}

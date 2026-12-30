@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" width="180" height="140">
+  <rect width="180" height="140" rx="8" fill="#111922" stroke="#2B3B4A" stroke-width="1.5"/>
+  <text x="12" y="20" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">STEP 03</text>
+  <path d="M24 44 L78 44 L148 96" fill="none" stroke="#60B2F5" stroke-width="10" stroke-linecap="round"/><rect x="66" y="20" width="22" height="30" fill="#2589D8" fill-opacity="0.5" stroke="#36C5D9" stroke-width="2"/>
+  <text x="12" y="118" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="700">Conveyance</text>
+  <text x="12" y="132" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8.5">Surge Tank &amp; Penstock</text>
+</svg>

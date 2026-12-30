@@ -1,0 +1,16 @@
+{
+  "baseInput": {
+    "netHeadM": 85.0,
+    "requestedFlowRateM3s": 60.0,
+    "guideVaneOpeningPct": 85.0,
+    "turbineEfficiencyRef": 0.92,
+    "generatorEfficiencyRef": 0.975,
+    "requestedLoadW": 40000000,
+    "operatingCondition": "normal",
+    "efficiencyMode": "operating_curve"
+  },
+  "sweepParameter": "netHeadM",
+  "minValue": 40.0,
+  "maxValue": 110.0,
+  "steps": 15
+}

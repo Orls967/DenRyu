@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 595" width="420" height="595" role="img" aria-label="Guide Vanes / Wicket Gates flashcard">
+<rect width="420" height="595" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM C · comp-guide-vanes</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Guide Vanes / Wicket Gates</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Concentric annular ring situated immediately between</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">comp-stay-vanes and the outer inlet perimeter of comp-runner.</text>
+<text x="20" y="182" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="202" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Continuously regulate water flow rate (Q) entering the runner, set</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">the optimal tangential swirl velocity (v_u1) required by the runner</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">blades, and shut off water admission to start, load-control, or stop</text>
+<text x="20" y="253" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">the unit.</text>
+<rect x="16" y="274" width="388" height="141" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="296" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="320" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Number of wicket gates (illustrative 20 vanes)</text>
+<text x="28" y="341" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• opening range (0–100%, nominal BEP around ~75–85% opening</text>
+<text x="38" y="357" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">depending on head)</text>
+<text x="28" y="378" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• governor stroke rate limits (closing time typically 5–12 s tuned</text>
+<text x="38" y="394" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">against penstock surge)</text>
+<rect x="16" y="429" width="388" height="130" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="451" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="475" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Shear pin breakage from debris jamming</text>
+<text x="28" y="496" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• bushing seizure or galling</text>
+<text x="28" y="517" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• end-clearance erosion increasing closed-gate leakage</text>
+<text x="28" y="538" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• hydraulic servomotor drift</text>
+<text x="210" y="577" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

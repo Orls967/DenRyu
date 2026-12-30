@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <rect width="640" height="320" rx="8" fill="#111922" stroke="#2B3B4A" stroke-width="1.8"/>
+  <text x="24" y="32" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="700">Sensitivity Sweep: Net Head H (25–120 m)</text>
+  <text x="24" y="49" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">Computed from exact SIMULATION_SPEC.md §5 equations · /api/v1/analytics/sensitivity-sweep</text>
+  <rect x="68" y="62" width="540" height="204" fill="#0B1016" stroke="#2B3B4A"/>
+  <line x1="68" y1="79.0" x2="608" y2="79.0" stroke="#EF4444" stroke-dasharray="5 3" stroke-width="1.2"/>
+  <text x="602" y="75.0" text-anchor="end" fill="#EF4444" font-family="JetBrains Mono, monospace" font-size="9">55 MW Electrical Ceiling</text>
+  <polyline points="68.0,244.1 82.2,240.4 96.4,236.5 110.6,232.5 124.8,228.3 139.1,223.9 153.3,219.3 167.5,214.6 181.7,209.7 195.9,204.7 210.1,199.6 224.3,194.3 238.5,188.9 252.7,183.4 266.9,177.8 281.2,172.0 295.4,166.2 309.6,160.2 323.8,154.1 338.0,148.0 352.2,141.8 366.4,135.4 380.6,129.0 394.8,122.5 409.1,115.9 423.3,109.3 437.5,104.5 451.7,100.1 465.9,95.8 480.1,91.5 494.3,87.2 508.5,83.0 522.7,79.0 536.9,79.0 551.2,79.0 565.4,79.0 579.6,79.0 593.8,79.0 608.0,79.0" fill="none" stroke="#F5B942" stroke-width="3"/>
+  <circle cx="390.3" cy="124.6" r="6" fill="#36C5D9" stroke="#0B1016" stroke-width="2"/>
+  <text x="400.3" y="114.6" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">Orifice Knee H ≈ 81.7 m</text>
+  <text x="338.0" y="298" text-anchor="middle" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="11">Net Hydraulic Head H (m)</text>
+  <text x="20" y="164.0" text-anchor="middle" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="11" transform="rotate(-90 20 164.0)">Elec. Power (MW)</text>
+</svg>

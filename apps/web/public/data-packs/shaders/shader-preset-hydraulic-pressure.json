@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Conduit Static Pressure Profile",
+  "shader": "shaders/w5/denryu-pressure-heatmap-conduit.glsl",
+  "uniforms": {
+    "ramp": "textures/ramps/ramp-pressure-blue-to-red.png",
+    "uIntensity": 1.15
+  }
+}

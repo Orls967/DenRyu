@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 392" width="760" height="392" role="img" aria-label="Construction &amp; Materials - Intake Gate">
+  <rect width="760" height="392" fill="#0B1016" />
+  <rect x="6" y="6" width="748" height="380" rx="10" fill="#141D26" stroke="#2B3C4E" stroke-width="1.5" />
+  <rect x="6" y="6" width="748" height="54" rx="10" fill="#1D2A37" />
+  <rect x="6" y="6" width="8" height="54" rx="4" fill="#2589D8" />
+  <text x="26" y="30" fill="#EEF4F8" font-family="sans-serif" font-size="15" font-weight="700">INTAKE GATE — CONSTRUCTION &amp; MATERIALS</text>
+  <text x="26" y="48" fill="#9FB1C2" font-family="monospace" font-size="9.5">TAB: CONSTRUCTION  ·  NODE: Node_Comp_IntakeGate  ·  W4-CNS-005</text>
+
+  <text x="30" y="88" fill="#2589D8" font-family="monospace" font-size="10.5" font-weight="700">STRUCTURAL / MATERIAL LAYERS</text>
+  
+            <rect x="30" y="104" width="320" height="56" rx="5" fill="#1D2A37" stroke="#2589D8" stroke-width="1.5" />
+            <rect x="30" y="104" width="28" height="56" rx="4" fill="#2589D8" fill-opacity="0.25" />
+            <text x="44" y="130" text-anchor="middle" fill="#2589D8" font-family="monospace" font-size="11" font-weight="700">L1</text>
+            <text x="68" y="130" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">Welded structural carbon steel skin plate and</text>
+  <text x="68" y="146.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">horizontal box girders</text>
+  <rect x="30" y="170" width="320" height="44" rx="5" fill="#1D2A37" stroke="#36C5D9" stroke-width="1.5" />
+            <rect x="30" y="170" width="28" height="44" rx="4" fill="#36C5D9" fill-opacity="0.25" />
+            <text x="44" y="196" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="11" font-weight="700">L2</text>
+            <text x="68" y="196" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">stainless-steel sealing seats</text>
+            
+            <rect x="30" y="224" width="320" height="44" rx="5" fill="#1D2A37" stroke="#F5B942" stroke-width="1.5" />
+            <rect x="30" y="224" width="28" height="44" rx="4" fill="#F5B942" fill-opacity="0.25" />
+            <text x="44" y="250" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">L3</text>
+            <text x="68" y="250" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">elastomeric J-seals</text>
+            
+            <rect x="30" y="278" width="320" height="44" rx="5" fill="#1D2A37" stroke="#32C786" stroke-width="1.5" />
+            <rect x="30" y="278" width="28" height="44" rx="4" fill="#32C786" fill-opacity="0.25" />
+            <text x="44" y="304" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">L4</text>
+            <text x="68" y="304" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">hydraulic cylinder hoist at deck level</text>
+            
+
+  <rect x="370" y="96" width="364" height="186" rx="8" fill="#101A23" stroke="#2B3C4E" />
+  <text x="386" y="116" fill="#F5B942" font-family="monospace" font-size="10" font-weight="700">ENGINEERING FABRICATION SPECIFICATION</text>
+  <text x="386" y="134" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">Welded structural carbon steel skin plate and</text><text x="386" y="154" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">horizontal box girders, stainless-steel</text><text x="386" y="174" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">sealing seats, elastomeric J-seals, hydraulic</text><text x="386" y="194" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">cylinder hoist at deck level, and bypass</text><text x="386" y="214" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">filling valve.</text>
+
+  <rect x="370" y="294" width="364" height="72" rx="8" fill="#1D2A37" stroke="#2589D8" stroke-width="1.2" />
+  <text x="386" y="316" fill="#EEF4F8" font-family="monospace" font-size="10">BOUNDING RADIUS : 4.5 m</text>
+  <text x="386" y="336" fill="#36C5D9" font-family="monospace" font-size="10">CUTAWAY SHELL   : SOLID STRUCTURAL BODY</text>
+  <text x="386" y="356" fill="#9FB1C2" font-family="monospace" font-size="10">EXPLODE VECTOR  : [0.0, 12.0, 0.0]</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "turbineType": "pelton",
+  "ratedNetHeadM": 520.0,
+  "ratedFlowRateM3s": 26.0,
+  "ratedMechanicalPowerW": 120000000,
+  "gridFrequencyHz": 50,
+  "poleCount": 12,
+  "synchronousSpeedRpm": 500.0
+}

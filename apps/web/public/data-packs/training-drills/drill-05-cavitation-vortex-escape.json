@@ -1,0 +1,20 @@
+{
+  "id": "drill-05-cavitation-vortex-escape",
+  "title": "Escaping Part-Load Draft Tube Vortex Zone",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 8,
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Observe rough vortex warning at Q = 22 m³/s (<45% BEP)"
+    },
+    {
+      "order": 2,
+      "instruction": "Increase guide vane opening to >= 65% or coordinate unit shutdown"
+    },
+    {
+      "order": 3,
+      "instruction": "Confirm Francis efficiency returns > 88%"
+    }
+  ]
+}

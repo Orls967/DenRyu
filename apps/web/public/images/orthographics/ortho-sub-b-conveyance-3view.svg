@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" role="img" aria-label="SUBSYSTEM B: HEADRACE, PRESSURE TUNNEL, SURGE TANK &amp; PENSTOCK 3-View Orthographic Plate">
+  <defs>
+    <pattern id="isoGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#E6EDF4" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2"/>
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="850" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1168" height="818" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.5"/>
+  <rect x="24" y="24" width="1152" height="802" fill="none" stroke="#0F1E2E" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="24" y="24" width="1152" height="54" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1.2"/>
+  <rect x="24" y="24" width="12" height="54" fill="#0E6495"/>
+  <text x="50" y="48" fill="#0F1E2E" font-family="sans-serif" font-size="18" font-weight="700">SUBSYSTEM B: HEADRACE, PRESSURE TUNNEL, SURGE TANK &amp; PENSTOCK</text>
+  <text x="50" y="68" fill="#4A6075" font-family="monospace" font-size="11">Conduit D = 3.8 m · Surge Tank D = 9.0 m · Penstock Angle 36° · Net Head 85 m</text>
+  <text x="1162" y="47" text-anchor="end" fill="#0E6495" font-family="monospace" font-size="14" font-weight="700">W3-ORT-002</text>
+  <text x="1162" y="66" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="10">ISO 128 3-VIEW ORTHOGRAPHIC PLATE</text>
+
+  <!-- View 1: Front Elevation (+Z) -->
+  <g transform="translate(36, 92)">
+    <rect width="560" height="330" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="230" height="24" fill="#0E6495"/>
+    <text x="12" y="16" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">1. FRONT ELEVATION (+Z VIEW)</text>
+    <rect x="74" y="110" width="180" height="32" fill="#DBEAFE" stroke="#0F1E2E" stroke-width="2"/>
+            <rect x="234" y="42" width="44" height="72" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2"/>
+            <path d="M 254 110 L 278 110 L 420 250 L 494 250 L 494 280 L 404 280 L 254 142 Z" fill="#DBEAFE" stroke="#0F1E2E" stroke-width="2"/>
+            <circle cx="468" cy="265" r="20" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+            <text x="256" y="34" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="9.5">SURGE TANK</text>
+            <text x="372" y="176" fill="#0F1E2E" font-family="monospace" font-size="10">INCLINED STEEL PENSTOCK</text>
+  </g>
+
+  <!-- View 2: Side Cross-Section (+X) -->
+  <g transform="translate(612, 92)">
+    <rect width="552" height="330" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="230" height="24" fill="#0E6495"/>
+    <text x="12" y="16" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">2. SIDE SECTION (+X PROFILE)</text>
+    <circle cx="252" cy="176" r="84" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="2.2"/>
+            <circle cx="252" cy="176" r="64" fill="#DBEAFE" stroke="#124E89" stroke-width="2"/>
+            <line x1="150" y1="176" x2="354" y2="176" stroke="#266CA9" stroke-dasharray="8 4 2 4"/>
+            <line x1="252" y1="74" x2="252" y2="278" stroke="#266CA9" stroke-dasharray="8 4 2 4"/>
+            <text x="252" y="294" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="10">PENSTOCK BORE Ø 3.80 m · WALL t = 28 mm</text>
+  </g>
+
+  <!-- View 3: Plan / Top View (+Y) -->
+  <g transform="translate(36, 438)">
+    <rect width="560" height="316" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="230" height="24" fill="#0E6495"/>
+    <text x="12" y="16" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="700">3. TOP PLAN VIEW (+Y AXIS)</text>
+    <rect x="54" y="148" width="430" height="30" fill="#DBEAFE" stroke="#0F1E2E" stroke-width="2"/>
+            <circle cx="242" cy="163" r="38" fill="#E4EFF8" stroke="#124E89" stroke-width="2"/>
+            <rect x="330" y="136" width="22" height="54" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="1.6"/>
+            <rect x="410" y="136" width="22" height="54" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="1.6"/>
+            <text x="242" y="220" text-anchor="middle" fill="#124E89" font-family="monospace" font-size="10">PLAN VIEW · ANCHOR SADDLE BLOCKS</text>
+  </g>
+
+  <!-- Engineering Legend & Component Index Box -->
+  <g transform="translate(612, 438)">
+    <rect width="552" height="316" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.5"/>
+    <rect width="552" height="26" fill="#0F1E2E"/>
+    <text x="14" y="17" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">SUBSYSTEM COMPONENT INVENTORY &amp; REFERENCE NOTES</text>
+    <text x="18" y="54" fill="#0E6495" font-family="monospace" font-size="10.5" font-weight="700">INCLUDED CANONICAL COMPONENTS (5 UNITS):</text>
+    <text x="22" y="78" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[01] Headrace</text><text x="22" y="100" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[02] Pressure Tunnel</text><text x="22" y="122" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[03] Surge Tank</text><text x="22" y="144" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[04] Penstock</text><text x="22" y="166" fill="#0F1E2E" font-family="sans-serif" font-size="11.5">[05] Main Inlet Valve</text>
+    <line x1="18" y1="274" x2="534" y2="274" stroke="#CBD8E6"/>
+    <text x="18" y="294" fill="#4A6075" font-family="monospace" font-size="9.5">COORDINATE CONVENTION: +Y UP · +X DOWNSTREAM · 1 UNIT = 1 METER</text>
+  </g>
+
+  <!-- Footer Strip -->
+  <rect x="24" y="768" width="1152" height="58" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1.2"/>
+  <text x="40" y="792" fill="#0F1E2E" font-family="monospace" font-size="11" font-weight="700">DENRYU — POWER PLANT ANATOMY &amp; ENERGY SYSTEMS EXPLORER (50 MW FRANCIS UNIT 01)</text>
+  <text x="40" y="812" fill="#4A6075" font-family="monospace" font-size="9.5">COMPONENTS: Headrace · Pressure Tunnel · Surge Tank · Penstock · Main Inlet Valve</text>
+  <text x="1162" y="802" text-anchor="end" fill="#0E6495" font-family="monospace" font-size="11" font-weight="700">FIRST ANGLE PROJECTION · PRINT A3</text>
+</svg>

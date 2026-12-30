@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img" aria-label="9-Stage Energy Conversion Flow">
+  <style>
+    .flow { animation: dashMove 1.4s linear infinite; }
+    .spin { transform-origin: 280px 145px; animation: rotSpin 5s linear infinite; }
+    .pulse { transform-origin: 280px 145px; animation: pulseAnim 1.8s ease-in-out infinite; }
+    .bob { animation: bobAnim 2.4s ease-in-out infinite; }
+    @keyframes dashMove { to { stroke-dashoffset: -48; } }
+    @keyframes rotSpin { to { transform: rotate(360deg); } }
+    @keyframes pulseAnim { 0%,100% { opacity: 0.65; } 50% { opacity: 1.0; } }
+    @keyframes bobAnim { 0%,100% { transform: translateY(-10px); } 50% { transform: translateY(12px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .spin, .pulse, .bob { animation: none !important; }
+    }
+  </style>
+  <rect width="560" height="240" rx="10" fill="#0B1016" stroke="#2B3C4E" stroke-width="1.5"/>
+  <text x="20" y="32" fill="#36C5D9" font-family="monospace" font-size="12" font-weight="700">9-STAGE ENERGY CONVERSION FLOW</text>
+  <text x="540" y="32" text-anchor="end" fill="#6A8095" font-family="monospace" font-size="9.5">CSS LIVE · REDUCED-MOTION SAFE</text>
+  <path class="flow" d="M 36 140 L 524 140" fill="none" stroke="#36C5D9" stroke-width="5" stroke-dasharray="14 10"/><circle cx="52" cy="140" r="14" fill="#1D2A37" stroke="#2589D8" stroke-width="2"/><text x="52" y="144" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">01</text><circle cx="108" cy="140" r="14" fill="#1D2A37" stroke="#2589D8" stroke-width="2"/><text x="108" y="144" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">02</text><circle cx="164" cy="140" r="14" fill="#1D2A37" stroke="#2589D8" stroke-width="2"/><text x="164" y="144" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">03</text><circle cx="220" cy="140" r="14" fill="#1D2A37" stroke="#2589D8" stroke-width="2"/><text x="220" y="144" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">04</text><circle cx="276" cy="140" r="14" fill="#1D2A37" stroke="#2589D8" stroke-width="2"/><text x="276" y="144" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">05</text><circle cx="332" cy="140" r="14" fill="#1D2A37" stroke="#F5B942" stroke-width="2"/><text x="332" y="144" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">06</text><circle cx="388" cy="140" r="14" fill="#1D2A37" stroke="#F5B942" stroke-width="2"/><text x="388" y="144" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">07</text><circle cx="444" cy="140" r="14" fill="#1D2A37" stroke="#F5B942" stroke-width="2"/><text x="444" y="144" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">08</text><circle cx="500" cy="140" r="14" fill="#1D2A37" stroke="#F5B942" stroke-width="2"/><text x="500" y="144" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">09</text>
+</svg>

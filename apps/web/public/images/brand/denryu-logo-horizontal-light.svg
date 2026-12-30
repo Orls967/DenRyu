@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80">
+  <rect width="360" height="80" rx="8" fill="#FFFFFF"/>
+  <rect x="12" y="14" width="52" height="52" rx="10" fill="#0F172A" stroke="#0284C7" stroke-width="2"/>
+  <circle cx="38" cy="40" r="16" fill="none" stroke="#36C5D9" stroke-width="3"/>
+  <path d="M38 24 C45 31, 45 49, 38 56 M22 40 C29 33, 47 33, 54 40" fill="none" stroke="#F5B942" stroke-width="2.4"/>
+  <text x="80" y="42" fill="#0F172A" font-family="Space Grotesk, sans-serif" font-size="28" font-weight="700" letter-spacing="2">DENRYU</text>
+  <text x="80" y="61" fill="#475569" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600">POWER PLANT ANATOMY &amp; ENERGY EXPLORER</text>
+</svg>

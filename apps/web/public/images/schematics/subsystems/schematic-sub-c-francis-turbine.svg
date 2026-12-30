@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#0B1016"/>
+  <rect x="8" y="8" width="784" height="464" rx="8" fill="#0E151E" stroke="#2B3B4A" stroke-width="2"/>
+  <text x="24" y="34" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">SUBSYSTEM C · FRANCIS REACTION TURBINE</text>
+  <text x="776" y="34" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">INTERACTIVE 2D SUBSYSTEM CUTAWAY · DENRYU UNIT-01</text>
+  <line x1="20" y1="44" x2="780" y2="44" stroke="#2B3B4A" stroke-width="1"/>
+  <g id="comp-main-inlet-valve" data-component-id="comp-main-inlet-valve">
+    <path d="M 40 175 L 155 175 L 155 265 L 40 265 Z" fill="#7E8F9F" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="96" y="158" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Main Inlet Valve (MIV)</text>
+  </g>
+  <g id="comp-spiral-casing" data-component-id="comp-spiral-casing">
+    <path d="M 155 150 L 660 150 L 660 285 L 155 285 Z" fill="#4E5E6E" fill-opacity="0.55" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="650" y="132" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">360° Tapering Spiral Casing</text>
+  </g>
+  <g id="comp-stay-vanes" data-component-id="comp-stay-vanes">
+    <path d="M 235 175 L 285 175 L 285 260 L 235 260 Z" fill="#7E8F9F" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="250" y="315" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Fixed Stay Vanes</text>
+  </g>
+  <g id="comp-guide-vanes" data-component-id="comp-guide-vanes">
+    <path d="M 295 175 L 350 175 L 350 260 L 295 260 Z" fill="#36C5D9" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="325" y="130" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">20 Pivoting Wicket Gates</text>
+  </g>
+  <g id="comp-runner" data-component-id="comp-runner">
+    <path d="M 365 165 L 520 165 L 520 275 L 365 275 Z" fill="#B6C4D1" fill-opacity="0.75" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="442" y="130" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Francis Mixed-Flow Runner</text>
+  </g>
+  <g id="comp-runner-blades" data-component-id="comp-runner-blades">
+    <path d="M 385 182 L 500 182 L 500 260 L 385 260 Z" fill="#F5B942" fill-opacity="0.88" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="442" y="224" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">15 Double-Curved Blades</text>
+  </g>
+  <g id="comp-draft-tube" data-component-id="comp-draft-tube">
+    <path d="M 375 275 L 515 275 L 555 360 L 760 360 L 760 445 L 375 445 Z" fill="#2589D8" fill-opacity="0.65" stroke="#CBD5E1" stroke-width="1.8"/>
+    <text x="585" y="412" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="11" font-weight="600">Expanding Elbow Draft Tube Diffuser</text>
+  </g>
+</svg>

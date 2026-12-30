@@ -1,0 +1,24 @@
+{
+  "id": "drill-03-dry-season-low-head-optimization",
+  "title": "Dry-Season Reservoir Drawdown (H = 55 m)",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 8,
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Set Net Head = 55 m"
+    },
+    {
+      "order": 2,
+      "instruction": "Observe orifice cap Q_avail = 49.23 m³/s"
+    },
+    {
+      "order": 3,
+      "instruction": "Align grid dispatch request to avoid GENERATION_DEFICIT"
+    },
+    {
+      "order": 4,
+      "instruction": "Check overall efficiency shift vs nominal Scenario A"
+    }
+  ]
+}

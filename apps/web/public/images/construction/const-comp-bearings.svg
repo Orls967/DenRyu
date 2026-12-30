@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 421" width="760" height="421" role="img" aria-label="Construction &amp; Materials - Bearings">
+  <rect width="760" height="421" fill="#0B1016" />
+  <rect x="6" y="6" width="748" height="409" rx="10" fill="#141D26" stroke="#2B3C4E" stroke-width="1.5" />
+  <rect x="6" y="6" width="748" height="54" rx="10" fill="#1D2A37" />
+  <rect x="6" y="6" width="8" height="54" rx="4" fill="#F5B942" />
+  <text x="26" y="30" fill="#EEF4F8" font-family="sans-serif" font-size="15" font-weight="700">BEARINGS — CONSTRUCTION &amp; MATERIALS</text>
+  <text x="26" y="48" fill="#9FB1C2" font-family="monospace" font-size="9.5">TAB: CONSTRUCTION  ·  NODE: Node_Comp_Bearings  ·  W4-CNS-024</text>
+
+  <text x="30" y="88" fill="#F5B942" font-family="monospace" font-size="10.5" font-weight="700">STRUCTURAL / MATERIAL LAYERS</text>
+  
+            <rect x="30" y="104" width="320" height="44" rx="5" fill="#1D2A37" stroke="#F5B942" stroke-width="1.5" />
+            <rect x="30" y="104" width="28" height="44" rx="4" fill="#F5B942" fill-opacity="0.25" />
+            <text x="44" y="130" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">L1</text>
+            <text x="68" y="130" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">Cast/fabricated steel bearing housing oil pot</text>
+  <rect x="30" y="158" width="320" height="44" rx="5" fill="#1D2A37" stroke="#36C5D9" stroke-width="1.5" />
+            <rect x="30" y="158" width="28" height="44" rx="4" fill="#36C5D9" fill-opacity="0.25" />
+            <text x="44" y="184" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="11" font-weight="700">L2</text>
+            <text x="68" y="184" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">mirror-finished forged steel thrust runner collar</text>
+  <rect x="30" y="212" width="320" height="73" rx="5" fill="#1D2A37" stroke="#F5B942" stroke-width="1.5" />
+            <rect x="30" y="212" width="28" height="73" rx="4" fill="#F5B942" fill-opacity="0.25" />
+            <text x="44" y="238" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">L3</text>
+            <text x="68" y="238" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">pivoted Babbitt-lined (tin-antimony-copper alloy)</text>
+  <text x="68" y="254.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">or PTFE-faced tilting pads mounted on spherical</text>
+  <text x="68" y="270.6" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">pivots/springs</text>
+  <rect x="30" y="295" width="320" height="56" rx="5" fill="#1D2A37" stroke="#32C786" stroke-width="1.5" />
+            <rect x="30" y="295" width="28" height="56" rx="4" fill="#32C786" fill-opacity="0.25" />
+            <text x="44" y="321" text-anchor="middle" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">L4</text>
+            <text x="68" y="321" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">immersed water-cooled copper/stainless</text>
+  <text x="68" y="337.3" fill="#EEF4F8" font-family="sans-serif" font-size="11.5">oil-cooler coils</text>
+  <rect x="370" y="96" width="364" height="203" rx="8" fill="#101A23" stroke="#2B3C4E" />
+  <text x="386" y="116" fill="#F5B942" font-family="monospace" font-size="10" font-weight="700">ENGINEERING FABRICATION SPECIFICATION</text>
+  <text x="386" y="134" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">Cast/fabricated steel bearing housing oil pot, mirror-finished</text>
+  <text x="386" y="154" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">forged steel thrust runner collar, pivoted Babbitt-lined</text>
+  <text x="386" y="174" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">(tin-antimony-copper alloy) or PTFE-faced tilting pads</text>
+  <text x="386" y="194" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">mounted on spherical pivots/springs, immersed water-cooled</text>
+  <text x="386" y="214" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">copper/stainless oil-cooler coils, high-pressure startup oil-lift</text>
+  <text x="386" y="234" fill="#9FB1C2" font-family="sans-serif" font-size="11.5">pump manifold, and embedded pad RTDs.</text>
+  <rect x="370" y="311" width="364" height="84" rx="8" fill="#1D2A37" stroke="#F5B942" stroke-width="1.2" />
+  <text x="386" y="345" fill="#EEF4F8" font-family="monospace" font-size="10">BOUNDING RADIUS : 2.4 m</text>
+  <text x="386" y="365" fill="#36C5D9" font-family="monospace" font-size="10">CUTAWAY SHELL   : SOLID STRUCTURAL BODY</text>
+  <text x="386" y="385" fill="#9FB1C2" font-family="monospace" font-size="10">EXPLODE VECTOR  : [0.0, 3.0, 0.0]</text>
+</svg>

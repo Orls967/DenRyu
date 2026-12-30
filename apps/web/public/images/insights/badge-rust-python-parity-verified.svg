@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120">
+  <rect width="460" height="120" rx="10" fill="#0E151E" stroke="#32C786" stroke-width="2"/>
+  <rect x="16" y="24" width="112" height="72" rx="6" fill="#151E27" stroke="#F5B942" stroke-width="1.8"/>
+  <text x="72" y="54" text-anchor="middle" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">RUST / WASM</text>
+  <text x="72" y="74" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">denryu-engine</text>
+  <rect x="332" y="24" width="112" height="72" rx="6" fill="#151E27" stroke="#36C5D9" stroke-width="1.8"/>
+  <text x="388" y="54" text-anchor="middle" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">PYTHON API</text>
+  <text x="388" y="74" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">FastAPI physics.py</text>
+  <line x1="128" y1="60" x2="332" y2="60" stroke="#32C786" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <rect x="160" y="34" width="140" height="52" rx="6" fill="#103628" stroke="#32C786" stroke-width="2"/>
+  <text x="230" y="56" text-anchor="middle" fill="#32C786" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">PARITY PASS</text>
+  <text x="230" y="74" text-anchor="middle" fill="#F1F5F9" font-family="JetBrains Mono, monospace" font-size="10">rel_err &lt; 1e-5</text>
+</svg>

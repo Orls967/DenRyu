@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 732 336" width="732" height="336" role="img" aria-label="Educational Comparison — Guide Vanes / Wicket Gates">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B121B" />
+      <stop offset="100%" stop-color="#131E2C" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#2589D8" />
+    </linearGradient>
+    <pattern id="gridPat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2D3E" stroke-width="0.6" opacity="0.5" />
+    </pattern>
+  </defs>
+  <rect width="732" height="336" rx="12" fill="url(#bgGrad)" />
+  <rect width="732" height="336" rx="12" fill="url(#gridPat)" />
+  <rect x="0.75" y="0.75" width="730.5" height="334.5" rx="11.5" fill="none" stroke="#25364A" stroke-width="1.5" />
+  <rect x="0" y="0" width="732" height="4" rx="2" fill="url(#accentGrad)" />
+  <text x="24" y="34" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">EDUCATIONAL TAKEAWAY  •  14/36  •  SUB C — FRANCIS TURBINE</text>
+  <text x="24" y="64" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700">Guide Vanes / Wicket Gates</text>
+  <rect x="24" y="88" width="332" height="202" rx="10" fill="#0E1B2A" stroke="#10B981" stroke-width="1.2" />
+  <rect x="24" y="88" width="332" height="32" rx="10" fill="#10B981" fill-opacity="0.16" />
+  <text x="42" y="109" fill="#34D399" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">REAL-WORLD HYDROPOWER PHYSICS</text>
+  <text x="42" y="146" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">Guide vanes act as the turbine's</text>
+  <text x="42" y="166" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">throttle AND steering wheel at the same</text>
+  <text x="42" y="186" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">time—they decide both how much water</text>
+  <text x="42" y="206" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">enters and at what angle it strikes the</text>
+  <text x="42" y="226" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">runner blades.</text>
+
+  <rect x="376" y="88" width="332" height="202" rx="10" fill="#0E1B2A" stroke="#10B981" stroke-width="1.2" />
+  <rect x="376" y="88" width="332" height="32" rx="10" fill="#10B981" fill-opacity="0.16" />
+  <text x="394" y="109" fill="#10B981" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">DENRYU DIGITAL TWIN REPRESENTATION</text>
+  <text x="394" y="146" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">The turbine governor commands hydraulic</text>
+  <text x="394" y="166" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">servomotors to rotate the regulating ring, pivoting all</text>
+  <text x="394" y="186" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">20–24 guide vanes synchronously from 0% (fully</text>
+  <text x="394" y="206" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">closed contact) to 100% (maximum rated opening).</text>
+  <text x="394" y="226" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">Shear pins fracture intentionally if debris jams a</text>
+  <text x="394" y="246" fill="#DCE7F3" font-family="Inter,system-ui,sans-serif" font-size="12">single gate, protecting adjacent linkage.</text>
+  <text x="24" y="316" fill="#64748B" font-family="JetBrains Mono,monospace" font-size="10">ID: comp-guide-vanes  •  Transparent educational abstraction boundary (Model Fidelity Policy)</text>
+</svg>

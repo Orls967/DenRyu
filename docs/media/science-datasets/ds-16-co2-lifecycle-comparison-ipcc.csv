@@ -1,0 +1,7 @@
+technology,median_gco2_per_kwh,min_gco2,max_gco2
+Hydro (DENRYU),24,1,2200
+Onshore Wind,11,7,56
+Nuclear,12,4,110
+Solar Utility PV,48,18,180
+Natural Gas CCGT,490,410,650
+Coal Subcritical,820,740,910

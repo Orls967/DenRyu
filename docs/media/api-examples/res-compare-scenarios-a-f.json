@@ -1,0 +1,96 @@
+{
+  "plantId": "denryu-hydro-unit-01",
+  "baselineScenarioId": "scenario-a-normal",
+  "comparisons": [
+    {
+      "id": "scenario-a-normal",
+      "name": "Scenario A — Normal Operation",
+      "hydraulicPowerW": 50013915.0,
+      "turbineMechanicalPowerW": 45927671.41843223,
+      "electricalGeneratedPowerW": 44551816.33113002,
+      "deliveredElectricalPowerW": 40000000.0,
+      "overallEfficiency": 0.8907884202052573,
+      "turbineTorqueNm": 1754307.823426524,
+      "deltaElectricalPowerVsBaselineW": 0.0,
+      "deltaOverallEfficiencyVsBaseline": 0.0,
+      "warningCodes": []
+    },
+    {
+      "id": "scenario-b-reduced-flow",
+      "name": "Scenario B — Reduced Water Flow",
+      "hydraulicPowerW": 26674088.0,
+      "turbineMechanicalPowerW": 21680847.342892423,
+      "electricalGeneratedPowerW": 20985667.07652323,
+      "deliveredElectricalPowerW": 20985667.07652323,
+      "overallEfficiency": 0.786743564635583,
+      "turbineTorqueNm": 828147.3660101073,
+      "deltaElectricalPowerVsBaselineW": -23566149.25460679,
+      "deltaOverallEfficiencyVsBaseline": -0.10404485556967424,
+      "warningCodes": [
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    },
+    {
+      "id": "scenario-c-reduced-head",
+      "name": "Scenario C — Reduced Head",
+      "hydraulicPowerW": 26552576.521912377,
+      "turbineMechanicalPowerW": 23799607.028784357,
+      "electricalGeneratedPowerW": 23064414.79568073,
+      "deliveredElectricalPowerW": 23064414.79568073,
+      "overallEfficiency": 0.8686318925263973,
+      "turbineTorqueNm": 909078.0245461552,
+      "deltaElectricalPowerVsBaselineW": -21487401.53544929,
+      "deltaOverallEfficiencyVsBaseline": -0.022156527678860005,
+      "warningCodes": [
+        "FLOW_CONSTRAINED_BY_GATE_OR_HEAD",
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    },
+    {
+      "id": "scenario-d-efficiency-degradation",
+      "name": "Scenario D — Efficiency Degradation",
+      "hydraulicPowerW": 50013915.0,
+      "turbineMechanicalPowerW": 38938677.94171428,
+      "electricalGeneratedPowerW": 34420387.605633646,
+      "deliveredElectricalPowerW": 34420387.605633646,
+      "overallEfficiency": 0.6882162215382188,
+      "turbineTorqueNm": 1487347.9372529224,
+      "deltaElectricalPowerVsBaselineW": -10131428.725496374,
+      "deltaOverallEfficiencyVsBaseline": -0.20257219866703846,
+      "warningCodes": [
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    },
+    {
+      "id": "scenario-e-load-variation",
+      "name": "Scenario E — Load Variation (High Demand)",
+      "hydraulicPowerW": 50013915.0,
+      "turbineMechanicalPowerW": 45927671.41843223,
+      "electricalGeneratedPowerW": 44551816.33113002,
+      "deliveredElectricalPowerW": 44551816.33113002,
+      "overallEfficiency": 0.8907884202052573,
+      "turbineTorqueNm": 1754307.823426524,
+      "deltaElectricalPowerVsBaselineW": 0.0,
+      "deltaOverallEfficiencyVsBaseline": 0.0,
+      "warningCodes": [
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    },
+    {
+      "id": "scenario-f-fixed-manual",
+      "name": "Scenario F — Fixed-Manual Textbook Verification",
+      "hydraulicPowerW": 50013915.0,
+      "turbineMechanicalPowerW": 45512662.65,
+      "electricalGeneratedPowerW": 44147282.7705,
+      "deliveredElectricalPowerW": 44147282.7705,
+      "overallEfficiency": 0.8826999999999999,
+      "turbineTorqueNm": 1738455.6561651314,
+      "deltaElectricalPowerVsBaselineW": -404533.5606300235,
+      "deltaOverallEfficiencyVsBaseline": -0.008088420205257352,
+      "warningCodes": [
+        "INSUFFICIENT_GENERATION_FOR_LOAD"
+      ]
+    }
+  ],
+  "isSyntheticEducationalModel": true
+}

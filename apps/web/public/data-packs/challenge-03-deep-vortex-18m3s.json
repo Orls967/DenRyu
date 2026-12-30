@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "W3-DAT-015",
+  "plantId": "denryu-hydro-unit-01",
+  "title": "Challenge 03 \u2014 Deep Part-Load Vortex Rope (18 m\u00b3/s)",
+  "description": "Throttling to 18 m\u00b3/s at 85 m head pushes Q/Q_BEP to 0.31 (< 0.45), triggering helical draft-tube cavitation risk.",
+  "input": {
+    "netHeadM": 85.0,
+    "requestedFlowRateM3s": 18.0,
+    "guideVaneOpeningPct": 30.0,
+    "turbineEfficiencyRef": 0.92,
+    "generatorEfficiencyRef": 0.975,
+    "requestedLoadW": 15000000,
+    "operatingCondition": "partial_load",
+    "efficiencyMode": "operating_curve"
+  },
+  "referenceOutput": {
+    "actualFlowRateM3s": 18.0,
+    "hydraulicPowerMW": 15.004174,
+    "turbineMechanicalPowerMW": 9.546272,
+    "electricalGeneratedPowerMW": 9.008432,
+    "deliveredElectricalPowerMW": 9.008432,
+    "overallEfficiency": 0.600395,
+    "warningCodes": [
+      "DEEP_PART_LOAD_CAVITATION_RISK",
+      "INSUFFICIENT_GENERATION_FOR_LOAD"
+    ]
+  },
+  "learningObjectives": [
+    "Find minimum flow Q that clears DEEP_PART_LOAD_CAVITATION_RISK",
+    "Compare \u03b7_t at 18 vs 58 m\u00b3/s"
+  ]
+}

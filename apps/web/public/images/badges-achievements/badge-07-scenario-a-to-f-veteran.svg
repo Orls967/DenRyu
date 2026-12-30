@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img" aria-label="Badge — Dispatch Veteran">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A121C"/>
+      <stop offset="100%" stop-color="#132030"/>
+    </linearGradient>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2F42" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="280" height="280" rx="12" fill="url(#bg)"/>
+  <rect width="280" height="280" rx="12" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="278.5" height="278.5" rx="11.5" fill="none" stroke="#25384D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="280" height="4" rx="2" fill="#F97316"/>
+  <polygon points="140,22 242,80 242,198 140,256 38,198 38,80" fill="#0D1927" stroke="#F97316" stroke-width="4"/>
+  <polygon points="140,36 230,87 230,191 140,242 50,191 50,87" fill="none" stroke="#F97316" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="140" y="76" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">DENRYU BADGE #07</text>
+  <rect x="74" y="94" width="132" height="32" rx="16" fill="#F97316" fill-opacity="0.2" stroke="#F97316" stroke-width="1.5"/>
+  <text x="140" y="115" text-anchor="middle" fill="#F97316" font-family="JetBrains Mono,monospace" font-size="13" font-weight="800">SCEN A–F</text>
+  <text x="140" y="162" text-anchor="middle" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="800">Dispatch Veteran</text>
+  <text x="140" y="192" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono,monospace" font-size="10">50 MW FRANCIS UNIT 01</text>
+  <text x="140" y="216" text-anchor="middle" fill="#F97316" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700">★ VERIFIED MASTERY ★</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="BERNOULLI ENERGY GRADE LINE (TEL) &amp; HYDRAULIC GRADE LINE (HGL)">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">BERNOULLI ENERGY GRADE LINE (TEL) &amp; HYDRAULIC GRADE LINE (HGL)</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Head balance from EL +86 m Reservoir through Penstock &amp; Francis Turbine to EL -5.5 m Tailrace</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-001 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">z + p/ρg + v²/2g = H_total</text>
+  
+        <line x1="60" y1="380" x2="840" y2="380" stroke="#9FB1C2" stroke-width="1.5"/>
+        <line x1="60" y1="100" x2="60" y2="380" stroke="#9FB1C2" stroke-width="1.5"/>
+        <path d="M 60 120 L 220 120 L 240 128 L 490 144 L 540 342 L 820 356" fill="none" stroke="#F5B942" stroke-width="3"/>
+        <path d="M 60 120 L 220 120 L 240 138 L 490 162 L 540 356 L 820 364" fill="none" stroke="#36C5D9" stroke-width="2.5" stroke-dasharray="7 4"/>
+        <path d="M 60 220 L 220 220 L 420 220 L 520 350 L 820 364" fill="none" stroke="#2589D8" stroke-width="6" stroke-opacity="0.45"/>
+        <rect x="492" y="324" width="52" height="44" rx="4" fill="#1D2A38" stroke="#F5B942" stroke-width="2"/>
+        <text x="518" y="350" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="9.5" font-weight="700">FRANCIS</text>
+        <line x1="518" y1="144" x2="518" y2="324" stroke="#32C786" stroke-width="2" marker-start="url(#aG)" marker-end="url(#aG)"/>
+        <text x="530" y="242" fill="#32C786" font-family="monospace" font-size="11" font-weight="700">H_net = 85.0 m (Extracted)</text>
+        <text x="270" y="114" fill="#F5B942" font-family="monospace" font-size="10.5" font-weight="700">TEL (Total Energy Line = HGL + v²/2g)</text>
+        <text x="270" y="178" fill="#36C5D9" font-family="monospace" font-size="10.5">HGL (Piezometric Head z + p/ρg)</text>
+        <text x="680" y="346" fill="#9FB1C2" font-family="monospace" font-size="10">Draft Tube Recovery → Tailwater</text>
+        <text x="450" y="405" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">AXIAL DISTANCE ALONG CONVEYANCE (Reservoir → Intake → Tunnel → Penstock → Turbine → Tailrace)</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-001</text>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-label="Persona — Museum &amp; Science Center Visitor">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B121B"/>
+      <stop offset="100%" stop-color="#131E2C"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#2589D8"/>
+    </linearGradient>
+    <pattern id="gridPat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2D3E" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="320" rx="12" fill="url(#bgGrad)"/>
+  <rect width="600" height="320" rx="12" fill="url(#gridPat)"/>
+  <rect x="0.75" y="0.75" width="598.5" height="318.5" rx="11.5" fill="none" stroke="#25364A" stroke-width="1.5"/>
+  <rect x="0" y="0" width="600" height="4" rx="2" fill="url(#accentGrad)"/>
+  <text x="28" y="34" fill="#A855F7" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">CHOOSE YOUR LEARNING PATH  •  PERSONA 05/06</text>
+  <text x="28" y="68" fill="#F8FAFC" font-family="Inter,system-ui,sans-serif" font-size="23" font-weight="700">Museum &amp; Science Center Visitor</text>
+  <text x="28" y="92" fill="#94A3B8" font-family="Inter,system-ui,sans-serif" font-size="13.5">Interactive Kiosk &amp; Public Outreach</text>
+  <line x1="28" y1="112" x2="572" y2="112" stroke="#1E3042"/>
+  <circle cx="42" cy="152" r="11" fill="#A855F7" fill-opacity="0.2" stroke="#A855F7"/>
+  <text x="42" y="156" text-anchor="middle" fill="#A855F7" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">1</text>
+  <text x="64" y="157" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="13.5">Enable Auto-Tour Cinema Mode &amp; Ambient Soundscape</text>
+  <circle cx="42" cy="192" r="11" fill="#A855F7" fill-opacity="0.2" stroke="#A855F7"/>
+  <text x="42" y="196" text-anchor="middle" fill="#A855F7" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">2</text>
+  <text x="64" y="197" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="13.5">Explore 6 Subsystem 360° Turntables &amp; Cutaways</text>
+  <circle cx="42" cy="232" r="11" fill="#A855F7" fill-opacity="0.2" stroke="#A855F7"/>
+  <text x="42" y="236" text-anchor="middle" fill="#A855F7" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">3</text>
+  <text x="64" y="237" fill="#E2E8F0" font-family="Inter,system-ui,sans-serif" font-size="13.5">Switch between 10 global languages + captions</text>
+
+  <rect x="28" y="268" width="180" height="32" rx="8" fill="#A855F7" fill-opacity="0.18" stroke="#A855F7"/>
+  <text x="118" y="289" text-anchor="middle" fill="#A855F7" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700">START RECOMMENDED TOUR -&gt;</text>
+</svg>

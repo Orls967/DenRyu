@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="DARCY-WEISBACH HEAD LOSS VS PENSTOCK DIAMETER OPTIMIZATION">
+  <defs>
+    <pattern id="pGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#182532" stroke-width="0.8"/>
+    </pattern>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#36C5D9"/></marker>
+    <marker id="aE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F5B942"/></marker>
+    <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2589D8"/></marker>
+    <marker id="aR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#EF4444"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#32C786"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#0B1016"/>
+  <rect x="8" y="8" width="884" height="444" rx="10" fill="url(#pGrid)" stroke="#2B3C4E" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="62" rx="10" fill="#141D26"/>
+  <rect x="8" y="8" width="8" height="62" rx="4" fill="#36C5D9"/>
+  <text x="30" y="34" fill="#EEF4F8" font-family="sans-serif" font-size="16.5" font-weight="700">DARCY-WEISBACH HEAD LOSS VS PENSTOCK DIAMETER OPTIMIZATION</text>
+  <text x="30" y="54" fill="#9FB1C2" font-family="monospace" font-size="10.5">Friction loss scales as D⁻⁵ while steel capital cost scales with D² — optimum occurs near D = 3.8 m</text>
+  <rect x="646" y="18" width="232" height="42" rx="6" fill="#0F1822" stroke="#36C5D9" stroke-width="1.2"/>
+  <text x="762" y="34" text-anchor="middle" fill="#6A8095" font-family="monospace" font-size="8.5">W3-PHY-017 · GOVERNING RELATION</text>
+  <text x="762" y="51" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="11" font-weight="700">h_f = f · (L/D) · (v²/2g)</text>
+  
+        <rect x="74" y="100" width="752" height="270" fill="#0F1822" stroke="#2B3C4E"/>
+        <polyline points="134.2,118.0 148.3,118.0 162.4,118.0 176.5,118.0 190.6,118.0 204.8,118.0 218.9,118.0 233.0,118.0 247.1,118.0 261.2,143.4 275.4,176.2 289.5,202.3 303.6,223.5 317.7,241.0 331.8,255.4 345.9,267.5 360.1,277.8 374.2,286.6 388.3,294.1 402.4,300.6 416.5,306.3 430.7,311.3 444.8,315.7 458.9,319.6 473.0,323.1 487.1,326.2 501.3,328.9 515.4,331.4 529.5,333.7 543.6,335.7 557.7,337.5 571.9,339.2 586.0,340.8 600.1,342.2 614.2,343.5 628.3,344.7 642.5,345.8 656.6,346.8 670.7,347.7 684.8,348.6 698.9,349.4 713.0,350.1 727.2,350.8 741.3,351.5 755.4,352.1 769.5,352.7 783.6,353.2 797.8,353.7 811.9,354.2 826.0,354.6" fill="none" stroke="#EF4444" stroke-width="2.6"/>
+        <polyline points="134.2,331.4 148.3,329.0 162.4,326.5 176.5,323.8 190.6,321.0 204.8,318.1 218.9,315.2 233.0,312.1 247.1,309.0 261.2,305.7 275.4,302.4 289.5,299.1 303.6,295.6 317.7,292.1 331.8,288.6 345.9,284.9 360.1,281.3 374.2,277.5 388.3,273.8 402.4,269.9 416.5,266.0 430.7,262.1 444.8,258.1 458.9,254.1 473.0,250.0 487.1,245.9 501.3,241.8 515.4,237.6 529.5,233.3 543.6,229.0 557.7,224.7 571.9,220.4 586.0,216.0 600.1,211.5 614.2,207.1 628.3,202.6 642.5,198.0 656.6,193.5 670.7,188.9 684.8,184.2 698.9,179.6 713.0,174.9 727.2,170.1 741.3,165.4 755.4,160.6 769.5,155.8 783.6,150.9 797.8,146.0 811.9,141.1 826.0,136.2" fill="none" stroke="#36C5D9" stroke-width="2.6"/>
+        <polyline points="134.2,224.7 148.3,223.5 162.4,222.2 176.5,220.9 190.6,219.5 204.8,218.1 218.9,216.6 233.0,215.0 247.1,213.5 261.2,224.6 275.4,239.3 289.5,250.7 303.6,259.6 317.7,266.5 331.8,272.0 345.9,276.2 360.1,279.5 374.2,282.1 388.3,283.9 402.4,285.3 416.5,286.2 430.7,286.7 444.8,286.9 458.9,286.9 473.0,286.5 487.1,286.0 501.3,285.3 515.4,284.5 529.5,283.5 543.6,282.4 557.7,281.1 571.9,279.8 586.0,278.4 600.1,276.9 614.2,275.3 628.3,273.6 642.5,271.9 656.6,270.1 670.7,268.3 684.8,266.4 698.9,264.5 713.0,262.5 727.2,260.5 741.3,258.4 755.4,256.3 769.5,254.2 783.6,252.1 797.8,249.9 811.9,247.6 826.0,245.4" fill="none" stroke="#F5B942" stroke-width="3.2"/>
+        <circle cx="352" cy="284" r="8" fill="#32C786" stroke="#EEF4F8" stroke-width="2"/>
+        <text x="368" y="278" fill="#32C786" font-family="monospace" font-size="11.5" font-weight="700">OPTIMAL PENSTOCK Ø = 3.80 m (v ≈ 5.3 m/s)</text>
+        <text x="150" y="138" fill="#EF4444" font-family="monospace" font-size="10.5">Energy Loss Cost ∝ D⁻⁵</text>
+        <text x="690" y="156" fill="#36C5D9" font-family="monospace" font-size="10.5">Steel Liner Cost ∝ D²</text>
+        <text x="560" y="218" fill="#F5B942" font-family="monospace" font-size="10.5">Total Lifecycle Cost</text>
+        <text x="450" y="398" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10.5">PENSTOCK INTERNAL DIAMETER D (2.0 m → 6.0 m)</text>
+        
+  <line x1="24" y1="426" x2="876" y2="426" stroke="#2B3C4E"/>
+  <text x="28" y="444" fill="#6A8095" font-family="monospace" font-size="9.5">DENRYU HYDRO UNIT 01 · UNIVERSITY ENGINEERING PHYSICS SERIES · 50 MW / 85 m / 50 Hz</text>
+  <text x="872" y="444" text-anchor="end" fill="#36C5D9" font-family="monospace" font-size="9.5">W3-PHY-017</text>
+</svg>

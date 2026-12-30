@@ -1,0 +1,32 @@
+{
+  "id": "choreo-macro-francis-pit",
+  "title": "Francis Turbine Pit Macro Reveal",
+  "cameraPresetKey": "cam-preset-turbine-cutaway",
+  "durationSeconds": 12.0,
+  "highlightedComponentIds": [
+    "comp-spiral-casing",
+    "comp-guide-vanes",
+    "comp-runner",
+    "comp-runner-blades"
+  ],
+  "transparentShellIds": [
+    "comp-spiral-casing"
+  ],
+  "keyframes": [
+    {
+      "t": 0.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": -35.0
+    },
+    {
+      "t": 0.45,
+      "explodeFactor": 0.35,
+      "orbitOffsetDeg": 15.0
+    },
+    {
+      "t": 1.0,
+      "explodeFactor": 0.0,
+      "orbitOffsetDeg": 55.0
+    }
+  ]
+}

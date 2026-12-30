@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "modelUrl": "models/ar/ar-tabletop-generator-24pole-1-20.glb",
+  "title": "24-Pole Synchronous Generator 1:20",
+  "tabletopScale": "1:20",
+  "maxSpanMeters": 0.42,
+  "fileSizeBytes": 34896,
+  "arPlacement": "floor_or_table",
+  "groundOriginY": 0,
+  "hotspots": [
+    {
+      "slot": "hotspot-poles",
+      "pos": [
+        0.12,
+        0.14,
+        0.08
+      ],
+      "label": "24 Salient Poles (250 rpm)"
+    },
+    {
+      "slot": "hotspot-stator",
+      "pos": [
+        -0.15,
+        0.14,
+        0
+      ],
+      "label": "11 kV 3-Phase Stator"
+    }
+  ],
+  "triangles": 536
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Hydropower Preliminary Design Capstone Sizer — DENRYU Pro Widget</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#081019;color:#e6eef7;line-height:1.5;padding:24px;min-height:100vh}
+.wrap{max-width:1080px;margin:0 auto}
+header{border-left:4px solid #36c5d9;padding-left:16px;margin-bottom:20px}
+.eyebrow{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.12em;color:#36c5d9;text-transform:uppercase}
+h1{font-size:25px;font-weight:800;margin:6px 0 4px;color:#f8fafc}
+.sub{color:#94a3b8;font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px}
+.card{background:#0f1b29;border:1px solid #223549;border-radius:12px;padding:18px}
+.card h2{font:700 13px ui-monospace,monospace;color:#36c5d9;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+label{display:flex;justify-content:space-between;font-size:13px;color:#cbd5e1;margin:9px 0 4px}
+input[type=range]{width:100%;accent-color:#36c5d9;cursor:pointer}
+input[type=number],input[type=text],select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2b4057;background:#0a121c;color:#f8fafc;font-family:ui-monospace,monospace;font-size:13.5px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-top:12px}
+.kpi{background:#0a131f;border:1px solid #1e3145;border-radius:10px;padding:11px}
+.kpi .k{font:600 10px ui-monospace,monospace;color:#94a3b8;text-transform:uppercase}
+.kpi .v{font:800 19px ui-monospace,monospace;color:#36c5d9;margin-top:4px}
+button{background:#152638;color:#e6eef7;border:1px solid #36c5d9;border-radius:8px;padding:8px 13px;font:700 12.5px inherit;cursor:pointer}
+button.primary{background:#36c5d9;color:#081019}
+button.danger{background:#3a1418;border-color:#ef4444;color:#fca5a5}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px ui-monospace,monospace}
+.ok{background:rgba(16,185,129,.18);color:#34d399;border:1px solid #10b981}
+.warn{background:rgba(245,185,66,.18);color:#f5b942;border:1px solid #f5b942}
+.err{background:rgba(239,68,68,.18);color:#f87171;border:1px solid #ef4444}
+canvas{width:100%;height:auto;background:#09111b;border:1px solid #1f3145;border-radius:10px;display:block}
+footer{margin-top:20px;font:11px ui-monospace,monospace;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style></head>
+<body><div class="wrap">
+<header><div class="eyebrow">DENRYU PRO ENGINEERING LAB  •  PRO WIDGET 12/12 • CAPSTONE DESIGN</div><h1>Hydropower Preliminary Design Capstone Sizer</h1><div class="sub">Size an entire hydroelectric station from scratch: Penstock ID, Runner Diameter, Synchronous Poles, Transformer MVA, & LCOE.</div></header>
+<div class="grid">
+          <div class="card"><h2>Project Design Inputs</h2>
+            <label>Net Head H <span id="vh">85 m</span></label><input id="h" type="range" min="25" max="300" value="85">
+            <label>Design Flow Q <span id="vq">60 m³/s</span></label><input id="q" type="range" min="10" max="250" value="60">
+            <label>Grid Frequency</label><select id="f"><option value="50" selected>50 Hz</option><option value="60">60 Hz</option></select>
+          </div>
+          <div class="card"><h2>Auto-Sized Plant Equipment</h2>
+            <div class="kpi-row">
+              <div class="kpi"><div class="k">Rated Power</div><div class="v" id="pw">44.6 MW</div></div>
+              <div class="kpi"><div class="k">Penstock ID (v=5.3m/s)</div><div class="v" id="pd">3.80 m</div></div>
+              <div class="kpi"><div class="k">Runner Ø (est)</div><div class="v" id="rd">2.65 m</div></div>
+              <div class="kpi"><div class="k">GSU Transformer</div><div class="v" id="tr">55 MVA</div></div>
+              <div class="kpi"><div class="k">Est. Annual Gen</div><div class="v" id="ag">235 GWh</div></div>
+              <div class="kpi"><div class="k">Est. LCOE</div><div class="v" id="lc" style="color:#34d399">$46/MWh</div></div>
+            </div>
+          </div>
+        </div>
+<footer><span>DENRYU 50 MW Francis Unit 01 — Wave 6 Pro Offline Suite</span><span>100% Standalone HTML5 • Zero External CDN</span></footer>
+</div><script>function upd(){
+          const H=+h.value, Q=+q.value; vh.textContent=H+' m'; vq.textContent=Q+' m³/s';
+          const P=1000*9.80665*Q*H*0.897/1e6, dPen=Math.sqrt(4*Q/(Math.PI*5.3)), dRun=dPen*0.70, mva=Math.ceil(P/0.85/5)*5, gwh=P*8760*0.60/1000, lcoe=Math.max(32,Math.min(85,58-Math.log10(Math.max(1,P))*7.2));
+          pw.textContent=P.toFixed(1)+' MW'; pd.textContent=dPen.toFixed(2)+' m'; rd.textContent=dRun.toFixed(2)+' m'; tr.textContent=mva+' MVA'; ag.textContent=gwh.toFixed(0)+' GWh'; lc.textContent='$'+lcoe.toFixed(0)+'/MWh';
+        }
+        ['h','q','f'].forEach(i=>document.getElementById(i).oninput=upd); upd();</script></body></html>

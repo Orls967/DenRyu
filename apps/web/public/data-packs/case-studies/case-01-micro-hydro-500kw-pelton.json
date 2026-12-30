@@ -1,0 +1,15 @@
+{
+  "id": "case-01-micro-hydro-500kw-pelton",
+  "name": "Micro-Hydro Community Pelton (500 kW)",
+  "turbineType": "pelton",
+  "isIllustrativeEducationalProfile": true,
+  "nominalSpecs": {
+    "ratedNetHeadM": 120.0,
+    "ratedFlowRateM3s": 0.52,
+    "ratedElectricalMW": 0.5,
+    "gridFrequencyHz": 50,
+    "poleCount": 6,
+    "synchronousSpeedRpm": 1000.0
+  },
+  "comparisonNotes": "High-head village micro-grid Pelton impulse turbine."
+}

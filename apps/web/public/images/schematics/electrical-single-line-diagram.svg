@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 380" width="1140" height="380" role="img" aria-label="DENRYU Electrical Single-Line Diagram">
+  <defs>
+    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2C3A" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#36C5D9"/>
+    </marker>
+    <marker id="arrWat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2589D8"/>
+    </marker>
+    <marker id="arrEng" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F5B942"/>
+    </marker>
+    <marker id="arrWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    </defs>
+  <rect width="1140" height="380" fill="#0B1016"/>
+  <rect width="1140" height="380" fill="url(#bpGrid)" opacity="0.65"/>
+  <rect x="6" y="6" width="1128" height="368" rx="6" fill="none" stroke="#2B3B4A" stroke-width="1.2"/>
+  
+  <text x="32" y="42" fill="#36C5D9" font-family="monospace" font-size="13" font-weight="700">IEC 60617 SINGLE-LINE DIAGRAM — DENRYU UNIT 01 (50 MW · 11 kV / 132 kV · 50 Hz)</text>
+  <!-- Generator -->
+  <circle cx="96" cy="210" r="38" fill="#151E27" stroke="#36C5D9" stroke-width="2.5"/>
+  <text x="96" y="205" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="20" font-weight="700">G</text>
+  <path d="M 82 222 Q 89 212 96 222 T 110 222" fill="none" stroke="#F5B942" stroke-width="2.2"/>
+  <text x="96" y="268" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="11">GEN UNIT 01</text>
+  <text x="96" y="284" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="10">11 kV · 24-Pole</text>
+  <!-- Excitation Branch -->
+  <line x1="96" y1="172" x2="96" y2="122" stroke="#36C5D9" stroke-width="2"/>
+  <rect x="46" y="84" width="100" height="38" rx="4" fill="#202C37" stroke="#36C5D9" stroke-width="1.5"/>
+  <text x="96" y="107" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10">STATIC AVR / DC</text>
+  <!-- Neutral Grounding -->
+  <line x1="96" y1="248" x2="96" y2="322" stroke="#9FB1C2" stroke-width="1.8"/>
+  <rect x="86" y="300" width="20" height="12" fill="#151E27" stroke="#9FB1C2"/>
+  <line x1="80" y1="322" x2="112" y2="322" stroke="#9FB1C2" stroke-width="2"/>
+  <line x1="86" y1="329" x2="106" y2="329" stroke="#9FB1C2" stroke-width="1.6"/>
+  <text x="120" y="314" fill="#697D91" font-family="monospace" font-size="9">NGT / NGR</text>
+  <!-- Main 11 kV IPB Busbar + CT + GCB -->
+  <line x1="134" y1="210" x2="430" y2="210" stroke="#F5B942" stroke-width="3.2"/>
+  <circle cx="195" cy="210" r="10" fill="none" stroke="#36C5D9" stroke-width="2"/>
+  <text x="195" y="190" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9">CT 87G</text>
+  <text x="258" y="232" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="10">11 kV IPB BUSBAR</text>
+  <!-- GCB -->
+  <rect x="316" y="194" width="32" height="32" fill="#151E27" stroke="#F5B942" stroke-width="2.2"/>
+  <line x1="322" y1="200" x2="342" y2="220" stroke="#F5B942" stroke-width="2"/>
+  <line x1="342" y1="200" x2="322" y2="220" stroke="#F5B942" stroke-width="2"/>
+  <text x="332" y="182" text-anchor="middle" fill="#F5B942" font-family="monospace" font-size="10">52G GCB</text>
+  <!-- GSU Transformer Delta / Wye -->
+  <circle cx="466" cy="210" r="34" fill="#151E27" stroke="#F5B942" stroke-width="2.4"/>
+  <polygon points="466,196 454,220 478,220" fill="none" stroke="#F5B942" stroke-width="2"/>
+  <circle cx="512" cy="210" r="34" fill="#151E27" stroke="#36C5D9" stroke-width="2.4"/>
+  <path d="M 512 210 L 512 195 M 512 210 L 499 220 M 512 210 L 525 220" fill="none" stroke="#36C5D9" stroke-width="2"/>
+  <text x="489" y="162" text-anchor="middle" fill="#EEF4F8" font-family="monospace" font-size="11" font-weight="700">GSU 60 MVA</text>
+  <text x="489" y="264" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10">11 kV Δ / 132 kV YNd11</text>
+  <!-- 132 kV Switchyard Bay -->
+  <line x1="546" y1="210" x2="960" y2="210" stroke="#36C5D9" stroke-width="3.2" marker-end="url(#arrCyan)"/>
+  <!-- Surge Arrester -->
+  <line x1="600" y1="210" x2="600" y2="262" stroke="#9FB1C2" stroke-width="2"/>
+  <rect x="590" y="262" width="20" height="32" fill="#202C37" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="600" y="314" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="9">SURGE ARR.</text>
+  <!-- HV SF6 Breaker -->
+  <rect x="668" y="194" width="32" height="32" fill="#151E27" stroke="#36C5D9" stroke-width="2.2"/>
+  <text x="684" y="182" text-anchor="middle" fill="#36C5D9" font-family="monospace" font-size="10">52-HV SF6</text>
+  <!-- Disconnector -->
+  <circle cx="752" cy="210" r="4" fill="#EEF4F8"/>
+  <line x1="756" y1="210" x2="788" y2="196" stroke="#EEF4F8" stroke-width="2.2"/>
+  <circle cx="792" cy="210" r="4" fill="#EEF4F8"/>
+  <text x="772" y="182" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9.5">89 DISC</text>
+  <!-- Line CT & ACSR -->
+  <circle cx="842" cy="210" r="10" fill="none" stroke="#36C5D9" stroke-width="2"/>
+  <text x="842" y="242" text-anchor="middle" fill="#9FB1C2" font-family="monospace" font-size="9">132 kV ACSR LINE</text>
+  <!-- Interconnected Grid Bus -->
+  <line x1="964" y1="130" x2="964" y2="290" stroke="#32C786" stroke-width="5"/>
+  <text x="984" y="205" fill="#32C786" font-family="monospace" font-size="13" font-weight="700">REGIONAL GRID</text>
+  <text x="984" y="224" fill="#9FB1C2" font-family="monospace" font-size="10">50.00 Hz SYNC</text>
+  <text x="984" y="240" fill="#9FB1C2" font-family="monospace" font-size="10">I²R LOSS ↓ 144×</text>
+    
+</svg>

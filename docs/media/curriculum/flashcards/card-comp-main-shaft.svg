@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 616" width="420" height="616" role="img" aria-label="Main Shaft flashcard">
+<rect width="420" height="616" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM C · comp-main-shaft</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Main Shaft</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Vertical central axis extending from the Francis runner hub upward</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">through the turbine head cover seal, intermediate flange coupling,</text>
+<text x="20" y="168" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">and generator thrust/guide bearings to comp-rotor.</text>
+<text x="20" y="199" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Transmit mechanical torque and rotational power reliably from the</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">submerged turbine runner to the generator rotor while carrying axial</text>
+<text x="20" y="253" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">hydraulic thrust and shaft weight.</text>
+<rect x="16" y="274" width="388" height="146" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="296" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="320" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Shaft torque (T = P_m / ω, e.g., ~1.74 MN·m at 45.5 MW, 250</text>
+<text x="38" y="336" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">rpm)</text>
+<text x="28" y="357" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• outer diameter (illustrative ~0.65–0.80 m solid or hollow-bored)</text>
+<text x="28" y="378" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• mechanical shaft seal leakage tolerance</text>
+<text x="28" y="399" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• lateral runout tolerance (&lt; 0.05 mm)</text>
+<rect x="16" y="434" width="388" height="146" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="456" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="480" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Shaft seal wear/overheating causing water ingress into turbine pit</text>
+<text x="28" y="501" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• bearing journal scoring</text>
+<text x="28" y="522" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• coupling bolt loosening under torsional shock (short-circuit torque</text>
+<text x="38" y="538" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">transient)</text>
+<text x="28" y="559" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• misalignment-induced cyclic bending fatigue</text>
+<text x="210" y="598" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

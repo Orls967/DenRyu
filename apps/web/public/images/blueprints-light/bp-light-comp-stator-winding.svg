@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 697" width="840" height="697" role="img" aria-label="ISO 128 Print CAD Blueprint - Stator Winding">
+  <defs>
+    <pattern id="isoGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E6EDF4" stroke-width="0.7" />
+    </pattern>
+    <pattern id="isoHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#266CA9" />
+    </marker>
+  </defs>
+  <rect width="840" height="697" fill="#FFFFFF" />
+  <rect x="14" y="14" width="812" height="669" fill="url(#isoGrid)" stroke="#0F1E2E" stroke-width="2.2" />
+  <rect x="20" y="20" width="800" height="657" fill="none" stroke="#0F1E2E" stroke-width="0.9" />
+
+  
+  <rect x="20" y="20" width="800" height="44" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="1" />
+  <rect x="20" y="20" width="8" height="44" fill="#B45309" />
+  <text x="40" y="40" fill="#0F1E2E" font-family="sans-serif" font-size="15" font-weight="700">STATOR WINDING — ISO 128 PRINT BLUEPRINT</text>
+  <text x="40" y="55" fill="#4A6075" font-family="monospace" font-size="9.5">SUBSYSTEM: GENERATOR  |  AKA: Armature Winding, Three-Phase Stator Coils</text>
+  <text x="808" y="39" text-anchor="end" fill="#B45309" font-family="monospace" font-size="11" font-weight="700">DWG NO: W3-BPL-022</text>
+  <text x="808" y="54" text-anchor="end" fill="#4A6075" font-family="monospace" font-size="9">comp-stator-winding</text>
+
+  
+  <rect x="32" y="76" width="466" height="400" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <text x="42" y="92" fill="#4A6075" font-family="monospace" font-size="8.5">VIEW A-A · ORTHOGRAPHIC SECTION · SCALE NTS (1 UNIT = 1 m)</text>
+  
+            <circle cx="263" cy="240" r="118" fill="url(#isoHatch)" stroke="#0F1E2E" stroke-width="2.2" />
+            <circle cx="263" cy="240" r="96" fill="#FFFFFF" stroke="#124E89" stroke-width="1.8" />
+            <circle cx="263" cy="240" r="76" fill="#F4F8FC" stroke="#0F1E2E" stroke-width="2" />
+            <circle cx="263" cy="240" r="26" fill="#E4EFF8" stroke="#0F1E2E" stroke-width="2" />
+            <rect x="342.0" y="236" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(0 347.0 224.0)" /><rect x="339.1" y="257.7" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(15 344.1 245.7)" /><rect x="330.7" y="278" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(30 335.7 266.0)" /><rect x="317.4" y="311.4" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(45 322.4 283.4)" /><rect x="300.0" y="324.7" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(60 305.0 296.7)" /><rect x="279.7" y="333.1" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(75 284.7 305.1)" /><rect x="258.0" y="336" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(90 263.0 308.0)" /><rect x="236.3" y="333.1" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(105 241.3 305.1)" /><rect x="216.0" y="324.7" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(120 221.0 296.7)" /><rect x="198.6" y="311.4" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(135 203.6 283.4)" /><rect x="185.3" y="278" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(150 190.3 266.0)" /><rect x="176.9" y="257.7" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(165 181.9 245.7)" /><rect x="174.0" y="236" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(180 179.0 224.0)" /><rect x="176.9" y="214.3" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(195 181.9 202.3)" /><rect x="185.3" y="194" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(210 190.3 182.0)" /><rect x="198.6" y="160.6" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(225 203.6 164.6)" /><rect x="216.0" y="147.3" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(240 221.0 151.3)" /><rect x="236.3" y="138.9" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(255 241.3 142.9)" /><rect x="258.0" y="136.0" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(270 263.0 140.0)" /><rect x="279.7" y="138.9" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(285 284.7 142.9)" /><rect x="300.0" y="147.3" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(300 305.0 151.3)" /><rect x="317.4" y="160.6" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(315 322.4 164.6)" /><rect x="330.7" y="194" width="10" height="8" fill="#B45309" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(330 335.7 182.0)" /><rect x="339.1" y="214.3" width="10" height="8" fill="#124E89" stroke="#0F1E2E" stroke-width="0.7" transform="rotate(345 344.1 202.3)" />
+            <line x1="263" y1="84" x2="263" y2="410" stroke="#266CA9" stroke-dasharray="8 4 2 4" />
+            <line x1="110" y1="240" x2="416" y2="240" stroke="#266CA9" stroke-dasharray="8 4 2 4" />
+            <text x="263" y="416" text-anchor="middle" fill="#266CA9" font-family="monospace" font-size="10">24 SALIENT POLES · AIR GAP 24 mm · STATOR OD 8.6 m · 250 RPM</text>
+            
+
+  
+  <rect x="506" y="76" width="308" height="400" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <rect x="506" y="76" width="308" height="24" fill="#B45309" />
+  <text x="518" y="92" fill="#FFFFFF" font-family="monospace" font-size="10" font-weight="700">BASELINE SPECIFICATION TABLE</text>
+  <text x="518" y="116" fill="#4A6075" font-family="monospace" font-size="8.8">NODE: Node_Comp_StatorWinding · R=3.3m</text>
+  
+            <rect x="514" y="128" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="144" fill="#4A6075" font-family="monospace" font-size="8.8">Rated line-to-line terminal voltage</text>
+            <text x="524" y="162" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">Rated line-to-line terminal voltage</text>
+  <text x="524" y="176.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">(10.5–13.8 kV typical class, plant-dependent</text>
+  <rect x="514" y="198" width="292" height="46" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="214" fill="#4A6075" font-family="monospace" font-size="8.8">illustrative 11.0 kV in DENRYU)</text>
+            <text x="524" y="232" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">illustrative 11.0 kV in DENRYU)</text>
+            
+            <rect x="514" y="252" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="268" fill="#4A6075" font-family="monospace" font-size="8.8">rated current</text>
+            <text x="524" y="286" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">rated current (~2.4–2.6 kA per phase at</text>
+  <text x="524" y="300.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">~45–50 MVA)</text>
+  <rect x="514" y="322" width="292" height="62" fill="#F4F8FC" stroke="#CBD8E6" stroke-width="1" />
+            <text x="524" y="338" fill="#4A6075" font-family="monospace" font-size="8.8">stator copper loss</text>
+            <text x="524" y="356" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">stator copper loss (propto I^2 R, dominant</text>
+  <text x="524" y="370.5" fill="#0F1E2E" font-family="monospace" font-size="10.2" font-weight="700">load-dependent loss term)</text>
+  <text x="518" y="404" fill="#124E89" font-family="monospace" font-size="9" font-weight="700">PRIMARY FUNCTION:</text>
+  <text x="524" y="420" fill="#0F1E2E" font-family="sans-serif" font-size="10">Serve as the stationary electrical conductor circuit where</text>
+  <text x="524" y="434" fill="#0F1E2E" font-family="sans-serif" font-size="10">the rotating rotor magnetic field induces three-phase AC</text>
+  <text x="524" y="448" fill="#0F1E2E" font-family="sans-serif" font-size="10">voltage and delivers load current out to the plant electrical</text>
+  <text x="524" y="462" fill="#0F1E2E" font-family="sans-serif" font-size="10">system.</text>
+  <rect x="20" y="490" width="800" height="187" fill="#FFFFFF" stroke="#0F1E2E" stroke-width="1.4" />
+  <line x1="20" y1="569" x2="820" y2="569" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="20" y1="620" x2="820" y2="620" stroke="#0F1E2E" stroke-width="1" />
+  <line x1="480" y1="490" x2="480" y2="677" stroke="#0F1E2E" stroke-width="1.2" />
+  <line x1="650" y1="490" x2="650" y2="677" stroke="#0F1E2E" stroke-width="1.2" />
+
+  <text x="32" y="506" fill="#4A6075" font-family="monospace" font-size="8.5">CONSTRUCTION &amp; MATERIALS</text>
+  <text x="32" y="521" fill="#0F1E2E" font-family="sans-serif" font-size="10">Transposed Roebel copper bars (reduces skin-effect &amp; circulating-current eddy losses inside</text>
+  <text x="32" y="535.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">thick conductors), insulated with high-voltage vacuum-pressure impregnated (VPI)</text>
+  <text x="32" y="549.4" fill="#0F1E2E" font-family="sans-serif" font-size="10">mica-epoxy groundwall tape + semi-conductive corona slot armor, wedged tightly in slots with</text>
+  <text x="32" y="563.6" fill="#0F1E2E" font-family="sans-serif" font-size="10">fiberglass ripple springs and braced at end-turns against short-circuit forces.</text>
+  <text x="32" y="585" fill="#4A6075" font-family="monospace" font-size="8.5">PHYSICAL LOCATION</text>
+  <text x="32" y="600" fill="#0F1E2E" font-family="sans-serif" font-size="10">Embedded inside longitudinal slots around the inner bore of comp-stator, with curved</text>
+  <text x="32" y="614.2" fill="#0F1E2E" font-family="sans-serif" font-size="10">end-turns projecting above and below the core iron.</text>
+  <text x="32" y="636" fill="#4A6075" font-family="monospace" font-size="8.5">RELATED SIM VARIABLES / STAGES</text>
+  <text x="32" y="650" fill="#124E89" font-family="monospace" font-size="9.5">electricalGeneratedPowerW, generatorEfficiency |</text>
+  <text x="32" y="663.5" fill="#124E89" font-family="monospace" font-size="9.5">stage-06-electrical-generation</text>
+  <text x="492" y="506" fill="#4A6075" font-family="monospace" font-size="8.5">PLANT SYSTEM</text>
+  <text x="492" y="521" fill="#0F1E2E" font-family="monospace" font-size="10" font-weight="700">DENRYU UNIT 01 (50 MW)</text>
+  <text x="492" y="585" fill="#4A6075" font-family="monospace" font-size="8.5">PROJECTION / UNITS</text>
+  <text x="492" y="600" fill="#0F1E2E" font-family="monospace" font-size="10">FIRST ANGLE · SI (m, kPa)</text>
+  <text x="492" y="636" fill="#4A6075" font-family="monospace" font-size="8.5">PRINT STANDARD</text>
+  <text x="492" y="650" fill="#0F1E2E" font-family="monospace" font-size="10">ISO 128 / 300 DPI SAFE</text>
+
+  <text x="662" y="506" fill="#4A6075" font-family="monospace" font-size="8.5">DOCUMENT ID</text>
+  <text x="662" y="521" fill="#B45309" font-family="monospace" font-size="10.5" font-weight="700">W3-BPL-022</text>
+  <text x="662" y="585" fill="#4A6075" font-family="monospace" font-size="8.5">CUTAWAY / EXPLODE</text>
+  <text x="662" y="600" fill="#0F1E2E" font-family="monospace" font-size="9.5">SOLID · [0.0, 1.4, 0.0]</text>
+  <text x="662" y="636" fill="#4A6075" font-family="monospace" font-size="8.5">REV / SHEET</text>
+  <text x="662" y="650" fill="#0F1E2E" font-family="monospace" font-size="10">REV 3.0 · SHEET 22/36</text>
+</svg>

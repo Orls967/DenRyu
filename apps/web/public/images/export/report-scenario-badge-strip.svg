@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="960" height="64">
+  <rect width="960" height="64" rx="6" fill="#111922" stroke="#2B3B4A"/>
+  <g font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">
+    <rect x="12" y="14" width="146" height="36" rx="5" fill="#103628" stroke="#32C786"/><text x="85" y="37" text-anchor="middle" fill="#32C786">A · NOMINAL BEP</text>
+    <rect x="170" y="14" width="146" height="36" rx="5" fill="#2A1F0D" stroke="#F59E0B"/><text x="243" y="37" text-anchor="middle" fill="#F59E0B">B · PART FLOW</text>
+    <rect x="328" y="14" width="146" height="36" rx="5" fill="#0F2636" stroke="#36C5D9"/><text x="401" y="37" text-anchor="middle" fill="#36C5D9">C · LOW HEAD</text>
+    <rect x="486" y="14" width="146" height="36" rx="5" fill="#2D230E" stroke="#F5B942"/><text x="559" y="37" text-anchor="middle" fill="#F5B942">D · DEGRADED EFF</text>
+    <rect x="644" y="14" width="146" height="36" rx="5" fill="#2D1418" stroke="#EF4444"/><text x="717" y="37" text-anchor="middle" fill="#EF4444">E · HIGH LOAD</text>
+    <rect x="802" y="14" width="146" height="36" rx="5" fill="#151E27" stroke="#94A3B8"/><text x="875" y="37" text-anchor="middle" fill="#CBD5E1">F · FIXED MANUAL</text>
+  </g>
+</svg>

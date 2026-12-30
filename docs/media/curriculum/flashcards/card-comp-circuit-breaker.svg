@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 633" width="420" height="633" role="img" aria-label="Circuit Breaker flashcard">
+<rect width="420" height="633" rx="12" fill="#0B1016" stroke="#36C5D9" stroke-width="2.5"/>
+<rect x="14" y="14" width="392" height="72" rx="8" fill="#151E27" stroke="#2B3B4A"/>
+<text x="28" y="38" fill="#36C5D9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SUBSYSTEM E · comp-circuit-breaker</text>
+<text x="28" y="68" fill="#F1F5F9" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Circuit Breaker</text>
+<text x="20" y="114" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PHYSICAL LOCATION</text>
+<text x="20" y="134" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Inline along comp-busbar between comp-generator-terminal and</text>
+<text x="20" y="151" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">comp-step-up-transformer (or paired on the high-voltage switchyard</text>
+<text x="20" y="168" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">bay side).</text>
+<text x="20" y="199" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PRIMARY FUNCTION</text>
+<text x="20" y="219" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">Synchronize the generator smoothly onto the live electrical grid,</text>
+<text x="20" y="236" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">carry continuous load current safely, and interrupt massive normal</text>
+<text x="20" y="253" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">or short-circuit fault currents within milliseconds to protect the</text>
+<text x="20" y="270" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="12">generator and transformer.</text>
+<rect x="16" y="291" width="388" height="146" rx="8" fill="#111922" stroke="#2B3B4A"/>
+<text x="28" y="313" fill="#F5B942" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">BASELINE ENGINEERING PARAMETERS</text>
+<text x="28" y="337" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• Rated voltage (11–15 kV class GCB)</text>
+<text x="28" y="358" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• continuous current (~3,000 A)</text>
+<text x="28" y="379" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• symmetrical interrupting rating (typically 40–63 kA RMS</text>
+<text x="28" y="400" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">• generator-fed faults exhibit high DC-offset asymmetry requiring</text>
+<text x="38" y="416" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11.5">special IEEE C37.013 GCB duty)</text>
+<rect x="16" y="451" width="388" height="146" rx="8" fill="#1C1517" stroke="#F59E0B" stroke-opacity="0.5"/>
+<text x="28" y="473" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">KEY FAILURE MODES &amp; INSPECTION</text>
+<text x="28" y="497" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• Contact erosion after repeated fault trips</text>
+<text x="28" y="518" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• trip-coil open circuit or mechanism spring latch failure ("breaker</text>
+<text x="38" y="534" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">failure")</text>
+<text x="28" y="555" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• SF6 seal leak / vacuum loss</text>
+<text x="28" y="576" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="11.5">• pole-discrepancy (one phase failing to close/open)</text>
+<text x="210" y="615" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">DENRYU 36-COMPONENT ENGINEERING FLASHCARD DECK</text>
+</svg>

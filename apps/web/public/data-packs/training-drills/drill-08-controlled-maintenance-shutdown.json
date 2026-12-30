@@ -1,0 +1,20 @@
+{
+  "id": "drill-08-controlled-maintenance-shutdown",
+  "title": "Controlled Unloading & Maintenance Dewatering",
+  "difficulty": "beginner",
+  "estimatedMinutes": 8,
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Ramp wicket gates smoothly from 85% down to 10%"
+    },
+    {
+      "order": 2,
+      "instruction": "Verify zero active power before opening Breaker 52G (avoid ANSI 32)"
+    },
+    {
+      "order": 3,
+      "instruction": "Close MIV spherical valve & insert draft tube stoplogs"
+    }
+  ]
+}

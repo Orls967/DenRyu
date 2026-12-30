@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" width="240" height="56" role="img" aria-label="DENRYU Monochrome Logo">
+  <rect x="4" y="4" width="48" height="48" rx="9" fill="none" stroke="currentColor" stroke-width="2.2"/>
+  <circle cx="28" cy="28" r="15" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="9 6"/>
+  <polygon points="29,15 21,29 28,29 26,41 35,26 28,26" fill="currentColor"/>
+  <text x="64" y="30" fill="currentColor" font-family="'Space Grotesk',sans-serif" font-size="22" font-weight="700" letter-spacing="2">DENRYU</text>
+  <text x="64" y="45" fill="currentColor" opacity="0.7" font-family="monospace" font-size="9">POWER PLANT ANATOMY EXPLORER</text>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "canvas": "#0B1016",
+        "surface": "#141D26",
+        "elevated": "#1D2A37",
+        "cyan-accent": "#36C5D9",
+        "water-accent": "#2589D8",
+        "energy-accent": "#F5B942"
+      }
+    }
+  }
+}
