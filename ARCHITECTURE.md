@@ -155,6 +155,23 @@ flowchart LR
 
 ---
 
+### 4.2 Asset Pipeline
+
+- `plugins/denryu-assets.ts` indexes `public/` and `docs/media/` as `virtual:denryu-assets`, serves `docs/media` at `media/` in development and copies it to `dist/media` at build time.
+- `src/assets/registry.ts` builds base-path safe URLs (`assetUrl`) and maps canonical IDs to files. Components never hard-code `/`-rooted paths.
+- `npm run check:assets` reads the source, stylesheets, docs and tests, and fails when any asset file has no place in the product.
+- `public/textures-512/` holds light copies of the PBR maps; see `ASSET_GUIDELINES.md` section 7.1.
+- Models, audio, animation players and the Learning Lab load on demand.
+
+![Zustand stores and data flow](docs/media/dev-arch/arch-01-zustand-4stores-dataflow.svg)
+![Rust crate modules](docs/media/dev-arch/arch-02-rust-crate-module-graph.svg)
+![Worker and WASM lifecycle](docs/media/dev-arch/arch-03-webworker-wasm-lifecycle.svg)
+![React Three Fiber scene graph](docs/media/dev-arch/arch-04-r3f-scene-graph-hierarchy.svg)
+![JSON validation pipeline](docs/media/dev-arch/arch-05-ssot-json-validation-pipeline.svg)
+![CI and GitHub Pages deployment](docs/media/dev-arch/arch-06-ci-cd-github-pages-deploy.svg)
+
+---
+
 ## 5. Simulation Data Flow (TypeScript ↔ Worker ↔ Rust/WASM)
 
 ```mermaid

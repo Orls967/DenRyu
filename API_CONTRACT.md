@@ -87,6 +87,18 @@ sequenceDiagram
 
 ---
 
+![Request sequence](docs/media/api/api-endpoint-sequence-diagram.svg)
+![Error envelope](docs/media/api/api-error-envelope-anatomy.svg)
+![Worker and WASM next to the API](docs/media/api/wasm-worker-architecture-diagram.svg)
+
+### Ready-made examples
+
+![OpenAPI](docs/media/api/api-openapi-swagger-logo.svg)
+
+`docs/media/api-examples/` holds the OpenAPI document, a Postman collection, and request/response pairs for each endpoint. `apps/api/scripts/export_reference_media.py` writes them from the running code, and `tests/test_media_fixtures.py` fails when they drift. Interactive docs are served at `/docs` while the API runs.
+
+---
+
 ## 5. Endpoint Specifications
 
 ### 5.1 Health Check

@@ -21,6 +21,7 @@ DENRYU is an interactive engineering laboratory—not an architectural vanity re
 
 1. **World Coordinate System:** Right-handed Three.js / glTF standard (`+Y` Up, `+X` Downstream from dam toward tailrace/switchyard, `+Z` lateral powerhouse width).
 2. **Canonical Units:** `1.0 scene unit = 1.0 meter` (`m`).
+   ![Axis reference](docs/media/dev/asset-coordinate-axis-reference.svg)
 3. **Origin (`[0, 0, 0]`):** Centerline axis intersection of the vertical turbine-generator unit at the **Francis runner horizontal centerline (`Y = 0`)**.
    - Setting `[0, 0, 0]` on the turbine shaft vertical axis (`X = 0, Z = 0`) makes axial rotation of `comp-runner`, `comp-runner-blades`, `comp-main-shaft`, and `comp-rotor` strictly around local/world `+Y` with zero translation drift!
 4. **Pivot Points:**
@@ -118,8 +119,20 @@ Never identify components by fragile fuzzy substring matching on arbitrary artis
 | Texture Resolution | `<= 1024×1024` (max `2048` for terrain/dam) | `<= 512×512` |
 | Max Pixel Ratio (`dpr`) | `Math.min(window.devicePixelRatio, 2)` | `Math.min(window.devicePixelRatio, 1.5)` |
 
+![Level-of-detail budget](docs/media/dev/asset-lod-budget-infographic.svg)
+
 - **Instancing Mandate:** `comp-trash-rack` bars, `comp-stay-vanes` (16), `comp-guide-vanes` (20), `comp-runner-blades` (15), `comp-rotor` poles (24), and `comp-cooling-system` radiator fins MUST use `THREE.InstancedMesh` or merged static buffers where individual per-item motion isn't needed.
 - **Lazy Loading & Disposal:** Heavy Level 3 interior detail sub-assemblies load progressively after initial overview shell mounts; geometries/materials/textures dispose cleanly on unmount (`useEffect` cleanup).
+
+---
+
+### 7.1 Texture copies
+
+The scene loads 512 px WebP copies from `public/textures-512/`, written by `apps/web/scripts/build-light-textures.mjs` (needs `cwebp`). "High texture detail" loads the original PNG maps. Devices that draw slower than about 18 frames per second, and browsers without a GPU, start with textures and reflections off (`AdaptiveQuality.tsx`).
+
+### 7.2 Render calibration
+
+Compare material or lighting changes against these targets (also in Learning Lab → Data and code → Render checks): `docs/media/qa/calib-hdri-chrome-matte-balls.png`, `calib-pbr-macbeth-colorchecker.png`, `calib-uv-checker-denryu-1024.png` and `calib-typography-specimen-sheet.svg`.
 
 ---
 

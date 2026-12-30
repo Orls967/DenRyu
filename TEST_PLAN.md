@@ -14,7 +14,17 @@
 | **Python Analytics & Validation** | `pytest` + `httpx.AsyncClient` | FastAPI endpoints, Pydantic 422 boundaries, NumPy sensitivity, cross-validation | `100%` pass; `<= 1e-5` parity vs. Rust reference vectors |
 | **Frontend Unit & Component** | `vitest` + `@testing-library/react` | Stores, formatters, schema loader, UI controls, Worker message bridge mock | `100%` pass; zero console errors |
 | **Data & Asset Integrity** | `vitest` / Node schema script | 36 `componentId`s across `PLANT_ANATOMY_SPEC`, JSON, `manifest.json`, `stages.json` | `0` orphan IDs or broken stage refs |
-| **End-to-End (E2E) Browser** | `playwright` | 6 pages, 10 critical user journeys, WebGL fallback, Reduced Motion, responsiveness | `100%` pass on Chromium |
+| **End-to-End (E2E) Browser** | `playwright` | 7 pages, 10 critical user journeys, WebGL fallback, Reduced Motion, responsiveness | `100%` pass on Chromium |
+
+---
+
+![Test pyramid](docs/media/dev/qa-test-pyramid-parity.svg)
+
+**Shared fixtures.** `docs/media/test-fixtures/*.json`, the API examples and the published JSON schemas are checked by both `apps/web/src/test/mediaFixtures.test.ts` (Rust/WASM) and `apps/api/tests/test_media_fixtures.py` (Python).
+
+**Visual baselines.** `docs/media/baselines/*.png` show the six pages before the asset installation. Use them for side-by-side review, not as pixel-equality gates.
+
+**Asset coverage.** `npm --prefix apps/web run check:assets` verifies that every installed file has a place in the product or the docs.
 
 ---
 

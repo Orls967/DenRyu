@@ -133,6 +133,21 @@ DENRYU blends four visual disciplines:
 
 ---
 
+### 6.7 Page 7: Learning Lab (`/resources`)
+- **Layout:** Section tabs (`Calculators`, `Quiz`, `Curriculum`, `Print and AR`, `Video`, `Data and code`, `Materials`, `Press kit`). Collections use one gallery with folder pills so long lists stay on one screen. `?section=` deep-links to a tab.
+
+### 6.8 Design system sheets
+Reference sheets for the tokens above. Machine-readable copies: `docs/media/design-system/denryu-design-tokens.w3c.json` and `denryu-tailwind-theme-extension.json`.
+
+![Colour palette](docs/media/design-system/denryu-color-palette-spec-sheet.svg)
+![Typography scale](docs/media/design-system/denryu-typography-scale-sheet.svg)
+![Spacing and elevation](docs/media/design-system/denryu-spacing-elevation-grid.svg)
+![Icon grid](docs/media/design-system/denryu-iconography-grid-spec.svg)
+![Component states](docs/media/design-system/denryu-component-states-matrix.svg)
+![Motion curves](docs/media/design-system/denryu-motion-easing-curves.svg)
+
+---
+
 ## 7. Accessibility, Reduced Motion & WebGL Fallback
 
 1. **Keyboard Navigation:** Every tree node, stage button, runner mode pill, slider, and tab is reachable via `Tab` / `Arrow` keys with visible `#36C5D9` focus outlines.

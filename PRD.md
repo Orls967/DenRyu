@@ -36,7 +36,7 @@ Existing hydroelectric educational materials suffer from three structural gaps:
 | `OBJ-02` | Visualize the full water-to-grid energy conversion chain | A 9-stage guided Energy Journey connects camera transitions, flow animation, component highlights, and energy-form equations seamlessly. |
 | `OBJ-03` | Provide one transparent, deterministic generation simulator | A Rust/WASM-powered Hydroelectric Power Generation Simulator evaluates hydraulic, mechanical, and electrical power under documented operating-point curves in `< 16 ms` per step. |
 | `OBJ-04` | Bridge simulation outputs to engineering interpretation | Engineering Insights converts live and scenario outputs into loss breakdowns, operating-point diagnostics, and optional Python-backed sensitivity analyses. |
-| `OBJ-05` | Maintain complete offline-core capability | All 6 primary pages and the core simulator run purely client-side on static hosting (GitHub Pages) even when the optional Python analytics backend is offline. |
+| `OBJ-05` | Maintain complete offline-core capability | All 7 pages and the core simulator run purely client-side on static hosting (GitHub Pages) even when the optional Python analytics backend is offline. |
 
 ### 1.5 Target Audience & Value Proposition
 
@@ -209,7 +209,7 @@ flowchart LR
 ### 7.1 In Scope (Locked)
 - Conventional storage hydroelectric power plant (single generating unit).
 - Vertical-shaft **Francis turbine** + salient-pole **synchronous generator** + step-up transformer + switchyard.
-- 6 pages: Overview, Plant Anatomy, Energy Journey, Generation Simulator, Engineering Insights, Technical Library.
+- 7 pages: Overview, Plant Anatomy, Energy Journey, Generation Simulator, Engineering Insights, Technical Library, and Learning Lab (teaching material, added after the first release).
 - 36 canonical physical components across 6 subsystems with deterministic 3D selection, explode, section cut, isolate, hide/show, and 5 Runner inspection modes.
 - 9-stage Energy Journey synchronized with 3D visualization.
 - 1 primary simulator (`Hydroelectric Power Generation Simulator`) in Rust/WASM + Web Worker.

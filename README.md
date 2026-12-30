@@ -16,6 +16,8 @@ An interactive 3D look inside a conventional storage hydroelectric power plant, 
 
 **[▶ Open the live demo](https://orls967.github.io/DenRyu/)**
 
+![DENRYU banner](docs/media/readme-hero-banner.png)
+
 ![DENRYU Overview: live 3D hydroelectric plant with the reference unit specification](docs/screenshots/01-overview-hero.png)
 
 </div>
@@ -36,6 +38,7 @@ An interactive 3D look inside a conventional storage hydroelectric power plant, 
   - [04 · Generation Simulator](#04--generation-simulator)
   - [05 · Engineering Insights](#05--engineering-insights)
   - [06 · Technical Library](#06--technical-library)
+  - [07 · Learning Lab](#07--learning-lab)
   - [Mobile layout](#mobile-layout)
 - [Reference unit & scenario presets](#reference-unit--scenario-presets)
 - [Physics model](#physics-model)
@@ -64,7 +67,7 @@ It covers one locked reference configuration in depth instead of many plant type
 
 - **Every component is explained.** 36 canonical components in 6 subsystems, each with location, purpose, principle, construction, operation, relationships, parameters, failure modes and maintenance.
 - **Every number is computed.** The simulator is a **Rust → WebAssembly** engine running in a Web Worker: hydraulic power, Francis efficiency curve, shaft torque, synchronous speed, generator losses and grid dispatch.
-- **Works offline.** All six pages run client-side. An optional **Python/FastAPI** service adds sensitivity sweeps and a cross-language parity check.
+- **Works offline.** All seven pages run client-side. An optional **Python/FastAPI** service adds sensitivity sweeps and a cross-language parity check.
 
 **Built for:** engineering students learning hydropower, educators who need a visual aid, and anyone curious about where grid electricity comes from.
 
@@ -74,16 +77,16 @@ It covers one locked reference configuration in depth instead of many plant type
 
 | Mode | What runs | What you get |
 |---|---|---|
-| **[GitHub Pages](https://orls967.github.io/DenRyu/)** (static) | React UI + Rust/WASM engine in your browser | All six pages. The FastAPI panel on Insights shows a graceful offline notice. |
+| **[GitHub Pages](https://orls967.github.io/DenRyu/)** (static) | React UI + Rust/WASM engine in your browser | All seven pages. The FastAPI panel on Insights shows a graceful offline notice. |
 | **Local full stack** | The above + FastAPI on `:8000` with `VITE_API_BASE_URL` set | Adds multi-point sensitivity sweeps and `< 1e-5` Rust ↔ Python parity validation. |
 
-> All screenshots below were captured from the deployed GitHub Pages site by [`apps/web/screenshots/capture.spec.ts`](apps/web/screenshots/capture.spec.ts) (see [Regenerating screenshots](#regenerating-screenshots)).
+> All screenshots below were captured from the production build by [`apps/web/screenshots/capture.spec.ts`](apps/web/screenshots/capture.spec.ts) (see [Regenerating screenshots](#regenerating-screenshots)).
 
 ---
 
 ## Feature tour
 
-The top bar has six pages. On the right, two badges show the motion setting (`Standard` / `Reduced`) and the reference unit (`UNIT 01 · 50 HZ · SYNTHETIC MODEL`). Routing uses `HashRouter` (`#/anatomy`, `#/journey`, …) so deep links work on GitHub Pages.
+The top bar has seven pages. On the right are the motion setting (`Standard` / `Reduced`), sound, help, and preferences (language, colour theme, audio). Routing uses `HashRouter` (`#/anatomy`, `#/journey`, …) so deep links work on GitHub Pages.
 
 ### 01 · Overview
 
@@ -225,6 +228,18 @@ A searchable glossary filtered by domain (Hydraulics, Turbomachinery, Electrical
 
 ---
 
+### 07 · Learning Lab
+
+Material for teaching and self-study: 24 calculators, a 50-question quiz in English and Indonesian, slides, flashcards, lab worksheets with instructor keys, 3D-print and laser-cut files, tabletop AR models, datasets, notebooks, video clips and a material library with every texture set on a live sample.
+
+![Learning Lab](docs/screenshots/08-learning-lab.png)
+
+The Simulator also has a **Control room** tab (alarm windows that follow the engine, example operator screens and procedures; an illustration, not real SCADA) and a **Practice** tab with challenges that compare your run with a stored reference.
+
+![Control room](docs/screenshots/04-simulator-control-room.png)
+
+---
+
 ### Mobile layout
 
 Below the desktop breakpoint, the top bar becomes a menu button and Plant Anatomy switches to `Hierarchy` / `3D Plant` / `Inspector` tabs. There is no horizontal overflow at 390 × 844.
@@ -277,7 +292,7 @@ Grid-tied modes lock rotor speed to $n_s$. `startup` ramps speed with the breake
 ```mermaid
 flowchart LR
   subgraph Browser["Browser (GitHub Pages)"]
-    UI["React UI<br/>6 pages · Zustand stores"]
+    UI["React UI<br/>7 pages · Zustand stores"]
     R3F["Three.js / R3F<br/>36-component plant scene"]
     W["Web Worker"]
     WASM["denryu-engine<br/>Rust → WASM"]
@@ -300,13 +315,36 @@ flowchart LR
 
 ---
 
+<details>
+<summary>Architecture poster and demo clips</summary>
+
+![System architecture](docs/media/architecture-system-diagram.svg)
+![Overview orbit](docs/media/demo-overview-orbit.gif)
+![Explode and section cut](docs/media/demo-anatomy-explode-cut.gif)
+
+</details>
+
+<details>
+<summary>Performance charts (illustrative)</summary>
+
+These drawings came with the asset pack. They are **not measurements of this build**.
+
+![WASM latency](docs/media/benchmarks/bench-01-wasm-vs-ts-step-latency.svg)
+![Frame time by detail level](docs/media/benchmarks/bench-02-lod0-lod1-lod2-gpu-frametime.svg)
+
+More are in Learning Lab → Data and code.
+
+</details>
+
+---
+
 ## Tech stack
 
 | Layer | Technology |
 |---|---|
 | Web UI | TypeScript, React 18, Vite 5, Tailwind CSS, Zustand, React Router (hash) |
 | 3D | Three.js, React Three Fiber, Drei |
-| Charts & math | Recharts, KaTeX |
+| Charts, math, animation | Recharts, KaTeX, lottie-web |
 | Simulation engine | Rust, `wasm-bindgen`, `serde-wasm-bindgen`, `wasm-pack`, Web Worker |
 | Optional analytics | Python 3.11+, FastAPI, Pydantic v2, NumPy, Docker |
 | Testing | `cargo test`, pytest, Vitest + Testing Library, Playwright |
@@ -324,7 +362,7 @@ DenRyu/
 │   │   │   ├── app/             # AppShell, navigation
 │   │   │   ├── components/      # UI primitives, WebGL boundary, 2D fallback
 │   │   │   ├── components-3d/   # PlantScene, subsystems A–F, flow effects, camera presets
-│   │   │   ├── features/        # overview, plant-anatomy, energy-journey, simulator, insights, library
+│   │   │   ├── features/        # overview, plant-anatomy, energy-journey, simulator, insights, library, resources
 │   │   │   ├── services/        # simulation bridge, analytics client
 │   │   │   ├── stores/          # Zustand stores
 │   │   │   └── workers/         # simulation.worker.ts (loads the WASM engine)
@@ -334,6 +372,7 @@ DenRyu/
 ├── crates/denryu-engine/        # Rust physics engine (hydraulics, turbine, generator, energy_conversion)
 ├── data/                        # Canonical plant, component, journey, scenario and glossary JSON
 ├── docs/screenshots/            # Images used in this README
+├── docs/media/                  # Lessons, video, prints, data (published at media/)
 ├── assets/ASSET_LICENSE_LOG.md  # Asset provenance
 └── *.md                         # Phase 0 engineering blueprint (PRD, specs, architecture)
 ```
@@ -388,15 +427,16 @@ Then start the web app with `VITE_API_BASE_URL=http://localhost:8000` to unlock 
 npm run test:rust                                   # Rust engine
 cd apps/api && pytest                               # FastAPI
 npm run typecheck && npm run lint && npm run test:web
+npm --prefix apps/web run check:assets              # every asset has a place
 npm --prefix apps/web run test:e2e                  # Playwright (builds + previews /DenRyu/)
 ```
 
 | Suite | Coverage |
 |---|---|
 | **Rust** (9 tests) | Scenarios A–E, fixed-manual textbook parity, shutdown / zero-flow guards, synchronous speed invariance, 500-case energy-conservation fuzz test |
-| **Python** (6 tests) | Health, plant config, head sensitivity sweep, validation errors, scenario comparison parity, output validation |
-| **Web** (17 tests) | Data integrity of all canonical JSON, anatomy tree / inspector, journey stages, simulator store + worker bridge, insights and library |
-| **E2E** (7 tests) | All 6 routes with zero console errors, 36-component search, 5-mode Runner, 9 stages, live WASM simulator + validation, offline Insights, WebGL2 fallback, 3D surviving route changes, reduced motion, no overflow at 1440 / 834 / 390 px |
+| **Python** (12 tests) | API examples and fixtures, health, plant config, head sensitivity sweep, validation errors, scenario comparison parity, output validation |
+| **Web** (23 tests) | Shared fixtures against the WASM engine, data integrity of all canonical JSON, anatomy tree / inspector, journey stages, simulator store + worker bridge, insights and library |
+| **E2E** (7 tests) | All 7 routes with zero console errors, 36-component search, 5-mode Runner, 9 stages, live WASM simulator + validation, offline Insights, WebGL2 fallback, 3D surviving route changes, reduced motion, no overflow at 1440 / 834 / 390 px |
 
 **GitHub Actions** ([`ci-deploy.yml`](.github/workflows/ci-deploy.yml)) runs on every push and PR to `main`: Rust tests → pytest → `wasm-pack` build → typecheck, lint and Vitest → `/DenRyu/` production build → deploy to GitHub Pages (on `main` only).
 
@@ -404,7 +444,8 @@ npm --prefix apps/web run test:e2e                  # Playwright (builds + previ
 
 ```bash
 cd apps/web
-SHOTS_BASE_URL=https://orls967.github.io/DenRyu/ npm run screenshots
+VITE_BASE_PATH=/DenRyu/ npm run build && VITE_BASE_PATH=/DenRyu/ npm run preview &
+SHOTS_BASE_URL=http://localhost:4173/DenRyu/ npm run screenshots
 ```
 
 Images are written to `docs/screenshots/`.

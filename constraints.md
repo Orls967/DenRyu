@@ -10,7 +10,8 @@
 
 1. **Single-Plant Scope Lock:** DENRYU models **only** a conventional storage-reservoir hydroelectric power plant with a single vertical-shaft **Francis turbine** generating unit.
 2. **Primary Experience Focus:** Interactive 3D component exploration (`Plant Anatomy`) and guided process storytelling (`Energy Journey`) are the primary user experiences; simulation exists to prove and reinforce those physical concepts.
-3. **One Primary Simulator Only:** Exactly one simulator (`Hydroelectric Power Generation Simulator`) is permitted. Do NOT introduce auxiliary mini-simulators (e.g., separate electrical grid dispatchers, reservoir hydrology planners, or dam structural FEA apps).
+3. **One Primary Simulator Only:** Exactly one simulator (`Hydroelectric Power Generation Simulator`) is permitted. Do NOT introduce auxiliary mini-simulators in the app's own pages or state (e.g., separate electrical grid dispatchers, reservoir hydrology planners, or dam structural FEA apps).
+   - **Exception, extra learning tools (*alat belajar tambahan*):** the self-contained HTML calculators in `docs/media/interactive-widgets*` may be shown in the Learning Lab. They run in a sandboxed frame, never read or write app state, and must use the same efficiency model as the engine wherever they show plant output.
 4. **Educational Purpose:** Every chart, equation, and component brief must explain engineering principles transparently without pretending to be an industrial control suite.
 
 ---
@@ -34,7 +35,7 @@
    - **TypeScript / React / Three.js:** UI, routing, 3D visualization, camera control, local diagnostic prose, chart rendering. **Zero core simulator physics formulas allowed in TypeScript.**
    - **Rust / WASM (via Web Worker):** Single source of truth for real-time simulator calculations (`hydraulics`, `turbine`, `generator`, `energy_conversion`).
    - **Python / FastAPI:** Optional higher-order analytics (`sensitivity`, `compare-scenarios`, `validate-output`). Do NOT duplicate single-step browser simulation behind mandatory API calls.
-2. **Offline-Core Independence:** All 6 pages and the Generation Simulator MUST function 100% cleanly when the Python backend is offline, unconfigured, or unreachable.
+2. **Offline-Core Independence:** All 7 pages and the Generation Simulator MUST function 100% cleanly when the Python backend is offline, unconfigured, or unreachable.
 3. **No Premature Abstraction:** Build strictly the directories and abstractions needed for the current phase; do NOT create empty speculative frameworks, ORMs, auth layers, or database engines.
 
 ---
@@ -67,6 +68,8 @@
 ---
 
 ## 7. Explicitly Out-of-Scope (Prohibited Features)
+
+> **Teaching material is allowed.** Static cards, 3D models and tables about Pelton, Kaplan, pumped-storage and other plants may be shown when labelled illustrative. Operator-screen and alarm artwork may be shown when labelled *Illustration, not real SCADA* (*ilustrasi, bukan SCADA nyata*). The items below stay prohibited as working features.
 
 - Solar PV/CSP, nuclear, coal-fired, wind turbine, pumped-storage, Pelton, or Kaplan multi-plant simulators.
 - Multi-plant regional electrical grid dispatch, OPF, or AC transient stability solvers.
