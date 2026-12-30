@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { PlantScene } from '@/components-3d/PlantScene';
 import { WebGLBoundary } from '@/components/WebGLBoundary';
@@ -7,6 +7,11 @@ import { useAnatomyStore } from '@/stores/anatomyStore';
 import type { ComponentId, RunnerInspectionMode } from '@/types/domain';
 import { AnatomyToolbar } from '@/features/plant-anatomy/AnatomyToolbar';
 import { ComponentInspector } from '@/features/plant-anatomy/ComponentInspector';
+import { PlantSchematic2DFallback } from '@/components/PlantSchematic2DFallback';
+import { ScenePanel } from '@/features/plant-anatomy/ScenePanel';
+import { ViewCube } from '@/components-3d/viewer/ViewCube';
+import { useProgressStore } from '@/stores/progressStore';
+import { useUiStore } from '@/stores/uiStore';
 import { HierarchyTree } from '@/features/plant-anatomy/HierarchyTree';
 
 type MobilePane = 'tree' | 'viewport' | 'inspector';
@@ -34,6 +39,8 @@ export function PlantAnatomyPage() {
   const cameraResetTick = useAnatomyStore((s) => s.cameraResetTick);
   const runnerMode = useAnatomyStore((s) => s.runnerMode);
 
+  const has3d = useUiStore((s) => s.webglSupported && !s.webglContextLost);
+
   const selectComponent = useAnatomyStore((s) => s.selectComponent);
   const setHoveredComponent = useAnatomyStore((s) => s.setHoveredComponent);
   const setRunnerMode = useAnatomyStore((s) => s.setRunnerMode);
@@ -48,6 +55,10 @@ export function PlantAnatomyPage() {
       setRunnerMode(modeParam);
     }
   }, [searchParams, selectComponent, setRunnerMode]);
+
+  const award = useProgressStore((s) => s.award);
+  const [flat, setFlat] = useState(false);
+  const zoomTimer = useRef<number>();
 
   const highlightedIds = useMemo(
     () => (selectedComponentId ? [selectedComponentId] : []),
@@ -107,7 +118,27 @@ export function PlantAnatomyPage() {
           <div className="p-2.5 z-10">
             <AnatomyToolbar />
           </div>
-          <div className="relative flex-1 min-h-[340px]">
+          <div
+            onPointerDown={(e) => {
+              if (e.button === 2 || e.shiftKey || e.ctrlKey) e.currentTarget.classList.add('is-panning');
+            }}
+            onPointerUp={(e) => e.currentTarget.classList.remove('is-panning')}
+            onPointerLeave={(e) => e.currentTarget.classList.remove('is-panning')}
+            onWheel={(e) => {
+              const el = e.currentTarget;
+              el.classList.add('is-zooming');
+              window.clearTimeout(zoomTimer.current);
+              zoomTimer.current = window.setTimeout(() => el.classList.remove('is-zooming'), 250);
+            }}
+            className={`scene-cursor relative flex-1 min-h-[340px] ${sectionCut.enabled ? 'is-slicing' : ''} ${isolatedComponentId ? 'is-isolated' : ''}`}>
+            {flat ? (
+              <PlantSchematic2DFallback
+                selectedComponentId={selectedComponentId}
+                highlightedComponentIds={highlightedIds}
+                onSelectComponent={handle3DSelect}
+                reason="Flat drawings of the same plant. Select a part to inspect it."
+              />
+            ) : (
             <WebGLBoundary
               selectedComponentId={selectedComponentId}
               highlightedComponentIds={highlightedIds}
@@ -128,8 +159,27 @@ export function PlantAnatomyPage() {
                 flowMode={flowMode}
                 onSelectComponent={handle3DSelect}
                 onHoverComponent={setHoveredComponent}
+                onUserOrbitStart={() => award('orbit')}
               />
             </WebGLBoundary>
+            )}
+            {has3d ? (
+              <button
+                type="button"
+                aria-pressed={flat}
+                onClick={() => setFlat((v) => !v)}
+                className="absolute left-2.5 top-2.5 z-20 rounded border border-subtle bg-surface/95 px-2.5 py-1.5 text-xs text-text-primary hover:border-cyan-accent"
+                style={flat ? { left: 'auto', right: 10, top: 'auto', bottom: 10 } : undefined}
+              >
+                {flat ? 'Back to 3D' : '2D drawings'}
+              </button>
+            ) : null}
+            {has3d && !flat ? (
+              <>
+                <ScenePanel />
+                <ViewCube className="absolute bottom-3 right-3 z-10 hidden sm:block" />
+              </>
+            ) : null}
           </div>
         </section>
 

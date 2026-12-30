@@ -1,18 +1,27 @@
-import { useEffect } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
-  Compass,
   Cpu,
-  LocateFixed,
   Pause,
   Play,
-  RotateCcw,
   Wrench,
 } from 'lucide-react';
 import { PlantScene } from '@/components-3d/PlantScene';
+import { assetUrl, stageAssets } from '@/assets/registry';
+import { AssetIcon } from '@/components/assets/AssetIcon';
+import { AssetImage } from '@/components/assets/AssetImage';
+import { LottiePlayer } from '@/components/assets/LottiePlayer';
+import { Narration } from '@/components/assets/Narration';
+import { useAssetJson } from '@/components/assets/useAssets';
+import { CinematicMenu, type Cinematic } from '@/features/energy-journey/CinematicMenu';
+import { StageMedia } from '@/features/energy-journey/StageMedia';
+import { useChoreography, type CameraTour } from '@/features/energy-journey/useChoreography';
+import { playSfx } from '@/services/audio';
+import { useProgressStore } from '@/stores/progressStore';
+import { useUiStore } from '@/stores/uiStore';
 import { WebGLBoundary } from '@/components/WebGLBoundary';
 import { KaTeXFormula } from '@/components/ui/KaTeXFormula';
 import { Badge, Button } from '@/components/ui/Primitives';
@@ -40,6 +49,52 @@ export function EnergyJourneyPage() {
   const setTransitionStatus = useJourneyStore((s) => s.setTransitionStatus);
 
   const stage = STAGE_MAP[currentStageId] ?? JOURNEY_STAGES[0];
+
+  const award = useProgressStore((s) => s.award);
+  const reducedMotion = useUiStore((s) => s.reducedMotion);
+  const [cinematic, setCinematic] = useState<Cinematic | null>(null);
+  const [waypoint, setWaypoint] = useState('');
+  const { data: tour } = useAssetJson<CameraTour>(cinematic?.kind === 'tour' ? cinematic.file : null);
+  const macro = cinematic?.kind === 'macro' ? cinematic.file : null;
+  const choreography = useChoreography(
+    cinematic?.kind === 'tour' ? null : (macro ?? stageAssets(stage.id).choreography),
+    !userCameraOverride,
+    macro ? `macro-${macro}` : recenterTick,
+  );
+  const stopCinematic = () => {
+    setCinematic(null);
+    setWaypoint('');
+    recenterCamera();
+  };
+  const cameraPath = useMemo(
+    () =>
+      tour && !reducedMotion
+        ? {
+            id: tour.assetId,
+            durationSec: tour.durationSec,
+            loop: tour.loop,
+            keyframes: tour.keyframes,
+            onWaypoint: setWaypoint,
+            onEnd: () => {
+              setCinematic(null);
+              setWaypoint('');
+              recenterCamera();
+            },
+          }
+        : null,
+    [tour, reducedMotion, recenterCamera],
+  );
+
+  // A stage change takes the camera back from any running flight.
+  useEffect(() => {
+    setCinematic(null);
+    setWaypoint('');
+    playSfx('audio/sfx/sfx-ui-stage-step.ogg');
+  }, [stage.id]);
+
+  useEffect(() => {
+    if (searchParams.get('play') === '1') useJourneyStore.getState().play();
+  }, [searchParams]);
 
   useEffect(() => {
     const stageParam = searchParams.get('stage');
@@ -89,10 +144,21 @@ export function EnergyJourneyPage() {
               </div>
             </div>
 
+            <CinematicMenu
+              active={cinematic}
+              waypoint={waypoint}
+              onStart={(c) => {
+                useJourneyStore.getState().pause();
+                setUserCameraOverride(false);
+                setCinematic(c);
+              }}
+              onStop={stopCinematic}
+            />
+
             {userCameraOverride ? (
               <div className="pointer-events-auto">
                 <Button size="sm" variant="primary" onClick={recenterCamera}>
-                  <LocateFixed className="h-3.5 w-3.5" />
+                  <AssetIcon src="icons/toolbar/icon-tool-recenter-camera.svg" />
                   Re-center Stage Camera
                 </Button>
               </div>
@@ -104,12 +170,20 @@ export function EnergyJourneyPage() {
             highlightedComponentIds={stage.highlightedComponentIds}
           >
             <PlantScene
-              cameraPresetKey={stage.cameraPresetKey}
+              cameraPresetKey={macro && choreography.pack ? choreography.pack.cameraPresetKey : stage.cameraPresetKey}
               cameraResetTick={recenterTick}
-              highlightedIds={stage.highlightedComponentIds}
-              transparentIds={stage.transparentShellIds}
+              highlightedIds={macro && choreography.pack ? choreography.pack.highlightedComponentIds : stage.highlightedComponentIds}
+              transparentIds={macro && choreography.pack ? choreography.pack.transparentShellIds : stage.transparentShellIds}
               flowMode={stage.animationMode}
-              onUserOrbitStart={() => setUserCameraOverride(true)}
+              explodeFactor={choreography.explode}
+              orbitSweep={choreography.sweep}
+              cameraPath={cameraPath}
+              onUserOrbitStart={() => {
+                award('orbit');
+                setCinematic(null);
+                setWaypoint('');
+                setUserCameraOverride(true);
+              }}
               onTransitionSettled={() => setTransitionStatus('settled')}
             />
           </WebGLBoundary>
@@ -134,6 +208,7 @@ export function EnergyJourneyPage() {
               0{stage.order}. {stage.title}
             </h1>
             <p className="mt-1.5 text-sm leading-relaxed text-text-primary">{stage.narrationText}</p>
+            <Narration kind="stage" id={stage.id} label={stage.title} className="mt-2" />
           </div>
 
           <div className="rounded-md border border-subtle bg-elevated/50 p-3 space-y-2 text-xs leading-relaxed text-text-secondary">
@@ -145,6 +220,8 @@ export function EnergyJourneyPage() {
             </div>
             <p>{stage.engineeringExplanation}</p>
           </div>
+
+          <StageMedia stage={stage} />
 
           <div className="rounded-md border border-status-warning/35 bg-status-warning/10 p-3 text-xs">
             <div className="font-mono uppercase tracking-wider text-status-warning mb-1">
@@ -234,15 +311,21 @@ export function EnergyJourneyPage() {
           {isLast ? (
             <div className="rounded-md border border-status-success/40 bg-status-success/10 p-3 space-y-2.5">
               <div className="flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-status-success">
-                <Compass className="h-3.5 w-3.5" />
+                <LottiePlayer name="journey-complete-burst" className="h-9 w-9" loop={false} />
                 Complete 9-Stage Energy Loop Reached
               </div>
               <p className="text-xs text-text-secondary">
                 Potential head in the reservoir has completed conversion into grid electrical energy and low-velocity tailrace return.
               </p>
+              <AssetImage src="images/brand-ext/cert-energy-journey-completion-en.svg" alt="Energy Journey completion certificate, name left blank" zoom />
+              <p className="text-xs text-text-secondary">
+                Print the certificate and write a name on it:{' '}
+                <a className="text-cyan-accent hover:underline" href={assetUrl('images/brand-ext/cert-energy-journey-completion-en.svg')} download>English</a>{' '}
+                <a className="text-cyan-accent hover:underline" href={assetUrl('images/brand-ext/cert-energy-journey-completion-id.svg')} download>Indonesia</a>
+              </p>
               <div className="flex flex-wrap gap-2">
                 <Button size="sm" variant="secondary" onClick={replay}>
-                  <RotateCcw className="h-3.5 w-3.5" />
+                  <AssetIcon src="icons/simulator/icon-sim-replay.svg" />
                   Replay Journey
                 </Button>
                 <Link to="/simulator">
@@ -325,6 +408,7 @@ export function EnergyJourneyPage() {
                         : 'border-subtle/50 bg-canvas/60 text-text-secondary hover:text-text-primary'
                   }`}
                 >
+                  <AssetIcon src={stageAssets(st.id).icon} className="h-4 w-4" />
                   <span className="font-mono text-[10px]">0{st.order}</span>
                   <span className="hidden xl:inline">{st.shortLabel.replace(/^\d+\s*/, '')}</span>
                 </button>

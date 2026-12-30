@@ -1,4 +1,5 @@
 import { Component, type ErrorInfo, type ReactNode } from 'react';
+import { StateArt } from '@/components/assets/Skeleton';
 import { Button, Panel } from '@/components/ui/Primitives';
 
 interface Props {
@@ -26,6 +27,7 @@ export class ErrorBoundary extends Component<Props, State> {
     if (this.state.hasError) {
       return (
         <Panel className="m-4 p-6 border-status-error/50">
+          <StateArt name="state-module-error-boundary" className="mb-4 w-72 max-w-full" />
           <h2 className="font-display text-lg font-semibold text-status-error">
             {this.props.fallbackTitle ?? 'Module Fault'}
           </h2>

@@ -4,15 +4,31 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DENRYU — Power Plant Anatomy &amp; Energy Systems Explorer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <meta name="description" content="Interactive 3D anatomy of a conventional Francis hydroelectric power plant, a 9-stage energy journey, and a Rust/WASM generation simulator. Synthetic educational model." />
+    <meta name="theme-color" content="#0B1016" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/images/brand-ext/denryu-favicon-dark-adaptive.svg" media="(prefers-color-scheme: light)" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/styles/denryu-print-report.css" media="print" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="DENRYU — Power Plant Anatomy &amp; Energy Systems Explorer" />
+    <meta property="og:description" content="Explore a Francis hydroelectric plant in 3D, follow its 9-stage energy conversion, and run a Rust/WASM simulator." />
+    <meta property="og:url" content="https://orls967.github.io/DenRyu/" />
+    <meta property="og:image" content="https://orls967.github.io/DenRyu/social/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://orls967.github.io/DenRyu/social/twitter-card.png" />
   </head>
   <body class="bg-canvas text-text-primary antialiased selection:bg-cyan-accent/20 selection:text-text-primary">
-    <div id="root"></div>
+    <div id="root">
+      <div style="display:flex;height:100vh;align-items:center;justify-content:center;background:#0b1016">
+        <img src="/images/brand/denryu-logo-stacked.svg" alt="DENRYU is loading" width="180" height="180" />
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

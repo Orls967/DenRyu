@@ -1,5 +1,7 @@
 import { create } from 'zustand';
 import { COMPONENT_MAP, SUBSYSTEM_MAP } from '@/services/dataLoader';
+import { COMPONENT_CAMERA } from '@/components-3d/presets';
+import { playSfx, playSonification, uiSound } from '@/services/audio';
 import type { ComponentId, RunnerInspectionMode, SubsystemId } from '@/types/domain';
 
 export interface SectionCutState {
@@ -13,6 +15,7 @@ interface AnatomyState {
   hoveredComponentId: ComponentId | null;
   expandedSubsystems: Record<SubsystemId, boolean>;
   hiddenComponentIds: Record<string, boolean>;
+  showAllComponents: () => void;
   isolatedComponentId: ComponentId | null;
   explodeFactor: number;
   sectionCut: SectionCutState;
@@ -55,6 +58,7 @@ export const useAnatomyStore = create<AnatomyState>((set, get) => ({
   hoveredComponentId: null,
   expandedSubsystems: { ...DEFAULT_EXPANDED },
   hiddenComponentIds: {},
+  showAllComponents: () => set({ hiddenComponentIds: {} }),
   isolatedComponentId: null,
   explodeFactor: 0,
   sectionCut: {
@@ -70,6 +74,7 @@ export const useAnatomyStore = create<AnatomyState>((set, get) => ({
   searchQuery: '',
 
   selectComponent: (id, opts) => {
+    if (id && id !== get().selectedComponentId) uiSound('select-component-pop');
     set((s) => {
       const nextExpanded = { ...s.expandedSubsystems };
       if (id && COMPONENT_MAP[id]) {
@@ -81,12 +86,17 @@ export const useAnatomyStore = create<AnatomyState>((set, get) => ({
         selectedComponentId: id,
         expandedSubsystems: nextExpanded,
         runnerMode: nextRunnerMode,
+        activeCameraPreset:
+          opts?.focusCamera && id ? (COMPONENT_CAMERA[id] ?? s.activeCameraPreset) : s.activeCameraPreset,
         cameraResetTick: opts?.focusCamera ? s.cameraResetTick + 1 : s.cameraResetTick,
       };
     });
   },
 
-  setHoveredComponent: (id) => set({ hoveredComponentId: id }),
+  setHoveredComponent: (id) => {
+    if (id && id !== get().hoveredComponentId) uiSound('hover-tick-soft');
+    set({ hoveredComponentId: id });
+  },
 
   toggleSubsystemExpanded: (id) =>
     set((s) => ({
@@ -119,6 +129,7 @@ export const useAnatomyStore = create<AnatomyState>((set, get) => ({
   setIsolateComponent: (id) => set({ isolatedComponentId: id }),
 
   toggleIsolateSelected: () => {
+    uiSound('isolate-focus-ping');
     const { selectedComponentId, isolatedComponentId } = get();
     if (!selectedComponentId) {
       set({ isolatedComponentId: null });
@@ -133,13 +144,18 @@ export const useAnatomyStore = create<AnatomyState>((set, get) => ({
   setExplodeFactor: (val) =>
     set({ explodeFactor: Math.max(0, Math.min(1, Number.isFinite(val) ? val : 0)) }),
 
-  setSectionCut: (partial) =>
+  setSectionCut: (partial) => {
+    if (partial.enabled && !get().sectionCut.enabled) {
+      playSfx('audio/sfx/sfx-ui-explode-cut.ogg', 0.7);
+      playSonification('section-cut-slide');
+    }
     set((s) => ({
       sectionCut: {
         ...s.sectionCut,
         ...partial,
       },
-    })),
+    }));
+  },
 
   setShowLabels: (val) => set({ showLabels: val }),
   setAutoFocusOnSelect: (val) => set({ autoFocusOnSelect: val }),
@@ -193,7 +209,8 @@ export const useAnatomyStore = create<AnatomyState>((set, get) => ({
 
   setSearchQuery: (q) => set({ searchQuery: q }),
 
-  resetAnatomyView: () =>
+  resetAnatomyView: () => {
+    uiSound('reset-defaults-sweep');
     set((s) => ({
       hiddenComponentIds: {},
       isolatedComponentId: null,
@@ -202,5 +219,6 @@ export const useAnatomyStore = create<AnatomyState>((set, get) => ({
       runnerMode: 'normal',
       activeCameraPreset: 'cam-preset-full-plant',
       cameraResetTick: s.cameraResetTick + 1,
-    })),
+    }));
+  },
 }));

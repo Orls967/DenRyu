@@ -8,6 +8,15 @@ import {
   SUBSYSTEM_MAP,
   getComponentNeighbors,
 } from '@/services/dataLoader';
+import { assetUrl, componentAssets, SUBSYSTEM_ASSETS } from '@/assets/registry';
+import { AssetIcon } from '@/components/assets/AssetIcon';
+import { AssetImage } from '@/components/assets/AssetImage';
+import { FigureTabs } from '@/components/assets/FigureTabs';
+import { Narration } from '@/components/assets/Narration';
+import { SoundButton } from '@/components/assets/SoundButton';
+import { COMPONENT_SOUNDS } from '@/features/plant-anatomy/componentSounds';
+import { InspectorModels, MechanismViewer } from '@/features/plant-anatomy/InspectorModels';
+import { useT } from '@/services/i18n';
 import { useAnatomyStore } from '@/stores/anatomyStore';
 import { Badge, Button, EmptyState, TabList } from '@/components/ui/Primitives';
 
@@ -36,12 +45,14 @@ export function ComponentInspector() {
   const selectComponent = useAnatomyStore((s) => s.selectComponent);
   const setRunnerMode = useAnatomyStore((s) => s.setRunnerMode);
 
+  const t = useT();
   const comp = selectedComponentId ? COMPONENT_MAP[selectedComponentId] : undefined;
 
   if (!comp) {
     return (
       <div className="flex h-full items-center justify-center bg-surface border-l border-subtle p-4">
         <EmptyState
+          art="empty-no-component"
           title="No Component Selected"
           description="Select any of the 36 plant components from the hierarchy tree or click a mesh in the 3D scene."
           action={
@@ -56,6 +67,8 @@ export function ComponentInspector() {
 
   const subsystem = SUBSYSTEM_MAP[comp.subsystemId];
   const neighbors = getComponentNeighbors(comp.id);
+  const art = componentAssets(comp.id);
+  const subArt = SUBSYSTEM_ASSETS[comp.subsystemId];
   const primaryStage = comp.relatedStageIds[0] ? STAGE_MAP[comp.relatedStageIds[0]] : undefined;
 
   return (
@@ -70,17 +83,31 @@ export function ComponentInspector() {
             <Badge variant="energy">Hero 5-Mode</Badge>
           ) : null}
         </div>
-        <h2 className="font-display text-lg font-semibold text-text-primary">
-          {comp.officialName}
-        </h2>
+        <div className="flex items-start gap-3">
+          <div className="min-w-0 flex-1">
+            <h2 className="flex items-center gap-2 font-display text-lg font-semibold text-text-primary">
+              <AssetIcon src={art.icon} className="h-5 w-5 text-cyan-accent" />
+              {comp.officialName}
+            </h2>
         {comp.alternativeNames.length > 0 ? (
           <p className="mt-0.5 text-xs text-text-muted">
             Also known as: {comp.alternativeNames.join(' · ')}
           </p>
         ) : null}
+            <Narration kind="component" id={comp.id} label={comp.officialName} className="mt-2" />
+            {COMPONENT_SOUNDS[comp.id] ? (
+              <div className="mt-1.5 flex flex-wrap gap-1.5" aria-label="Machine sounds (synthetic)" role="group">
+                {COMPONENT_SOUNDS[comp.id]?.map(([label, path]) => <SoundButton key={path} path={`audio/${path}.ogg`} label={label} />)}
+              </div>
+            ) : null}
+          </div>
+          <AssetImage src={art.render} alt={`${comp.officialName} render`} zoom eager className="!w-28 shrink-0" imgClassName="aspect-[4/3] w-full object-cover" />
+        </div>
       </div>
 
-      <TabList tabs={TABS} activeTab={activeTab} onChange={setActiveTab} className="px-2" />
+      <TabList
+        tabs={TABS.map((tab) => ({ ...tab, label: t('inspectorTabs', tab.id, tab.label), icon: `icons/tabs/icon-tab-${tab.id}.svg` }))}
+        activeTab={activeTab} onChange={setActiveTab} className="px-2" />
 
       <div className="flex-1 overflow-y-auto p-4 space-y-4 text-sm leading-relaxed text-text-secondary">
         {activeTab === 'overview' ? (
@@ -97,6 +124,15 @@ export function ComponentInspector() {
               </h3>
               <p>{comp.purpose}</p>
             </div>
+            <FigureTabs
+              key={comp.id}
+              figures={[
+                { label: 'Location', src: art.locator, alt: `${comp.officialName}: location in the plant` },
+                { label: 'Elevation', src: art.elevation, alt: `${comp.officialName}: elevation` },
+                { label: 'Study card', src: art.eduCard, alt: `${comp.officialName}: study card` },
+                { label: 'Flashcard', src: art.flashcard, alt: `${comp.officialName}: flashcard` },
+              ]}
+            />
             <div>
               <h3 className="text-xs font-mono uppercase tracking-wider text-text-muted mb-1">
                 Educational Takeaway
@@ -129,6 +165,14 @@ export function ComponentInspector() {
               </h3>
               <p><InlineMarkdown text={comp.engineeringPrinciple} /></p>
             </div>
+            <FigureTabs
+              key={comp.id}
+              figures={[
+                { label: 'Blueprint', src: art.blueprint, alt: `${comp.officialName}: blueprint` },
+                { label: 'For print', src: art.blueprintPrint, alt: `${comp.officialName}: blueprint for print` },
+                { label: 'Subsystem 3-view', src: subArt.orthographic, alt: `${comp.officialName}: subsystem three-view drawing` },
+              ]}
+            />
             <div>
               <h3 className="text-xs font-mono uppercase tracking-wider text-text-muted mb-1">
                 Related Simulation Variables
@@ -155,6 +199,8 @@ export function ComponentInspector() {
               </h3>
               <p><InlineMarkdown text={comp.constructionAndMaterials} /></p>
             </div>
+            <AssetImage src={art.construction} alt={`${comp.officialName}: construction layers`} zoom />
+            <InspectorModels componentId={comp.id} />
             <div className="rounded border border-subtle bg-elevated/40 p-3 text-xs space-y-1">
               <div className="flex justify-between">
                 <span className="text-text-muted">3D Mesh Node</span>
@@ -182,6 +228,8 @@ export function ComponentInspector() {
               </h3>
               <p><InlineMarkdown text={comp.operatingMechanism} /></p>
             </div>
+            <AssetImage src={art.operation} alt={`${comp.officialName}: how it operates`} zoom />
+            <MechanismViewer componentId={comp.id} />
             <div>
               <h3 className="text-xs font-mono uppercase tracking-wider text-text-muted mb-1">
                 Typical Operating Considerations
@@ -193,6 +241,7 @@ export function ComponentInspector() {
 
         {activeTab === 'relations' ? (
           <div className="space-y-4">
+            <AssetImage src={art.relations} alt={`${comp.officialName}: neighbouring components`} zoom />
             <div>
               <h3 className="text-xs font-mono uppercase tracking-wider text-text-muted mb-2">
                 Upstream Inputs ({neighbors.upstream.length})
@@ -214,9 +263,10 @@ export function ComponentInspector() {
                         >
                           {source.officialName}
                         </button>
-                        <Badge variant="neutral">{relation.kind.replace('_', ' ')}</Badge>
+                        <RelationKind kind={relation.kind} />
                       </div>
                       <p className="text-text-secondary">{relation.description}</p>
+                      <AssetImage src={`images/rel-edges/${relation.id}.svg`} alt={`Relation: ${relation.description}`} zoom />
                     </div>
                   ))}
                 </div>
@@ -244,9 +294,10 @@ export function ComponentInspector() {
                         >
                           {target.officialName}
                         </button>
-                        <Badge variant="neutral">{relation.kind.replace('_', ' ')}</Badge>
+                        <RelationKind kind={relation.kind} />
                       </div>
                       <p className="text-text-secondary">{relation.description}</p>
+                      <AssetImage src={`images/rel-edges/${relation.id}.svg`} alt={`Relation: ${relation.description}`} zoom />
                     </div>
                   ))}
                 </div>
@@ -290,7 +341,6 @@ export function ComponentInspector() {
                   <tr>
                     <th className="px-2.5 py-2">Parameter</th>
                     <th className="px-2.5 py-2">Value</th>
-                    <th className="px-2.5 py-2">Unit</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-subtle/60">
@@ -308,17 +358,18 @@ export function ComponentInspector() {
                         ) : null}
                       </td>
                       <td className="px-2.5 py-2 font-mono text-text-primary">{param.valueText}</td>
-                      <td className="px-2.5 py-2 font-mono text-text-muted">{param.unit || '—'}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
+            <AssetImage src={art.parameters} alt={`${comp.officialName}: parameter sheet`} zoom />
           </div>
         ) : null}
 
         {activeTab === 'maintenance' ? (
           <div className="space-y-4">
+            <AssetImage src={art.maintenance} alt={`${comp.officialName}: failure modes and maintenance`} zoom />
             <div>
               <h3 className="flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-status-warning mb-2">
                 <Wrench className="h-3.5 w-3.5" />
@@ -366,5 +417,20 @@ export function ComponentInspector() {
         </Link>
       </div>
     </div>
+  );
+}
+
+function RelationKind({ kind }: { kind: string }) {
+  const slug = kind.replace(/_/g, '-');
+  return (
+    <span className="group relative">
+      <Badge variant="neutral">
+        <AssetIcon src={`icons/relations/icon-rel-${slug}.svg`} className="mr-1 h-3 w-3" />
+        {kind.replace('_', ' ')}
+      </Badge>
+      <span className="pointer-events-none absolute right-0 top-6 z-20 hidden w-56 rounded border border-subtle bg-surface p-1 shadow-xl group-hover:block">
+        <img src={assetUrl(`images/rel-domains/domain-${slug}.svg`)} alt="" loading="lazy" className="w-full" />
+      </span>
+    </span>
   );
 }

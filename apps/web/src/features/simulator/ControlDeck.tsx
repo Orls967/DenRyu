@@ -1,4 +1,9 @@
-import { Play, Pause, RotateCcw, StepForward } from 'lucide-react';
+import { VariableSymbol } from '@/components/assets/VariableSymbol';
+import { AssetIcon } from '@/components/assets/AssetIcon';
+import { AssetImage } from '@/components/assets/AssetImage';
+import { GuideButton } from '@/components/assets/GuideButton';
+import { useT } from '@/services/i18n';
+import { playSfx, uiSound } from '@/services/audio';
 import { SCENARIO_PRESETS } from '@/services/dataLoader';
 import { useSimulatorStore } from '@/stores/simulatorStore';
 import type { EfficiencyMode, OperatingCondition } from '@/types/domain';
@@ -13,6 +18,9 @@ interface SliderControlProps {
   max: number;
   step: number;
   error?: string;
+  icon: string;
+  guide: string;
+  validation: string;
   onChange: (value: number) => void;
 }
 
@@ -25,14 +33,21 @@ function ParameterSliderInput({
   max,
   step,
   error,
+  icon,
+  guide,
+  validation,
   onChange,
 }: SliderControlProps) {
   return (
     <div className="space-y-1">
       <div className="flex items-center justify-between gap-2 text-xs">
-        <label htmlFor={id} className="font-medium text-text-primary">
-          {label}
-        </label>
+        <span className="flex min-w-0 items-center gap-1.5">
+          <VariableSymbol name={icon} />
+          <label htmlFor={id} className="font-medium text-text-primary">
+            {label}
+          </label>
+          <GuideButton label={label} items={[{ src: `images/sim-controls/ctrl-${guide}.svg`, title: label }, { src: `images/validation/val-${validation}.svg`, title: `${label}: accepted range` }]} />
+        </span>
         <div className="flex items-center gap-1">
           <input
             id={id}
@@ -57,13 +72,20 @@ function ParameterSliderInput({
         max={max}
         step={step}
         value={Math.max(min, Math.min(max, value))}
-        onChange={(e) => onChange(Number(e.target.value))}
+        onChange={(e) => {
+          playSfx('audio/sfx/sfx-ui-slider-tick.ogg', 0.4);
+          onChange(Number(e.target.value));
+        }}
+        onPointerUp={() => uiSound('slider-detent-notch')}
         className="h-1.5 w-full accent-[#36C5D9]"
       />
       {error ? (
-        <p role="alert" className="text-[11px] text-status-error">
-          {error}
-        </p>
+        <div className="space-y-1.5">
+          <p role="alert" className="text-[11px] text-status-error">
+            {error}
+          </p>
+          <AssetImage src={`images/validation/val-${validation}.svg`} alt={`${label}: accepted range`} zoom />
+        </div>
       ) : null}
     </div>
   );
@@ -78,6 +100,7 @@ const OPERATING_CONDITIONS: { value: OperatingCondition; label: string }[] = [
 ];
 
 export function ControlDeck() {
+  const t = useT();
   const input = useSimulatorStore((s) => s.input);
   const activeScenarioId = useSimulatorStore((s) => s.activeScenarioId);
   const isRunning = useSimulatorStore((s) => s.isRunning);
@@ -116,8 +139,8 @@ export function ControlDeck() {
           disabled={readinessDisabled}
           onClick={toggleRunning}
         >
-          {isRunning ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5" />}
-          {isRunning ? 'Pause' : 'Run'}
+          <AssetIcon src={`icons/simulator/icon-sim-${isRunning ? 'pause' : 'play'}.svg`} />
+          {isRunning ? t('controls', 'pause', 'Pause') : t('controls', 'run', 'Run')}
         </Button>
         <Button
           size="sm"
@@ -125,8 +148,8 @@ export function ControlDeck() {
           disabled={readinessDisabled}
           onClick={() => void stepOnce(1.0)}
         >
-          <StepForward className="h-3.5 w-3.5" />
-          Step +1s
+          <AssetIcon src="icons/simulator/icon-sim-step-forward.svg" />
+          {t('controls', 'step', 'Step +1s')}
         </Button>
         <Button
           size="sm"
@@ -134,8 +157,8 @@ export function ControlDeck() {
           disabled={readinessDisabled}
           onClick={() => void resetSimulator()}
         >
-          <RotateCcw className="h-3.5 w-3.5" />
-          Reset
+          <AssetIcon src="icons/simulator/icon-sim-reset.svg" />
+          {t('controls', 'reset', 'Reset')}
         </Button>
       </div>
 
@@ -158,6 +181,7 @@ export function ControlDeck() {
                     : 'border-subtle bg-elevated/50 text-text-secondary hover:text-text-primary'
                 }`}
               >
+                <AssetImage src={`images/scenarios/${preset.id}.svg`} alt="" imgClassName="mb-1 w-full h-auto rounded-sm" />
                 <span className="truncate">{preset.shortLabel}</span>
               </button>
             );
@@ -169,7 +193,10 @@ export function ControlDeck() {
       <div className="space-y-3.5 border-t border-subtle pt-3">
         <ParameterSliderInput
           id="sim-net-head"
-          label="Net Head (H)"
+          icon="net-head-h"
+          guide="net-head"
+          validation="head-range"
+          label={t('controls', 'netHead', 'Net Head (H)')}
           unit="m"
           value={input.netHeadM}
           min={0}
@@ -181,7 +208,10 @@ export function ControlDeck() {
 
         <ParameterSliderInput
           id="sim-flow-rate"
-          label="Requested Flow (Q)"
+          icon="flow-rate-q"
+          guide="flow-rate"
+          validation="flow-range"
+          label={t('controls', 'flow', 'Requested Flow (Q)')}
           unit="m³/s"
           value={input.requestedFlowRateM3s}
           min={0}
@@ -193,7 +223,10 @@ export function ControlDeck() {
 
         <ParameterSliderInput
           id="sim-guide-vane"
-          label="Guide Vane Opening"
+          icon="wicket-gate-ugv"
+          guide="guide-vane"
+          validation="gate-range"
+          label={t('controls', 'gate', 'Guide Vane Opening')}
           unit="%"
           value={input.guideVaneOpeningPct}
           min={0}
@@ -205,7 +238,10 @@ export function ControlDeck() {
 
         <ParameterSliderInput
           id="sim-requested-load"
-          label="Requested Grid Load"
+          icon="delivered-power-pdel"
+          guide="requested-load"
+          validation="load-range"
+          label={t('controls', 'load', 'Requested Grid Load')}
           unit="MW"
           value={Number((input.requestedLoadW / 1_000_000).toFixed(2))}
           min={0}
@@ -217,6 +253,9 @@ export function ControlDeck() {
 
         <ParameterSliderInput
           id="sim-turbine-eff"
+          icon="efficiency-eta"
+          guide="turbine-eff"
+          validation="efficiency-range"
           label="Turbine Peak Ref η"
           unit="—"
           value={input.turbineEfficiencyRef}
@@ -229,6 +268,9 @@ export function ControlDeck() {
 
         <ParameterSliderInput
           id="sim-generator-eff"
+          icon="efficiency-eta"
+          guide="generator-eff"
+          validation="efficiency-range"
           label="Generator Peak Ref η"
           unit="—"
           value={input.generatorEfficiencyRef}
@@ -243,8 +285,9 @@ export function ControlDeck() {
       {/* Mode & Condition Selectors */}
       <div className="space-y-3 border-t border-subtle pt-3 text-xs">
         <div className="space-y-1">
-          <span className="font-mono text-[11px] uppercase tracking-wider text-text-muted">
+          <span className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-text-muted">
             Efficiency Model
+            <GuideButton label="Efficiency model" items={[{ src: 'images/sim-controls/ctrl-mode-operating-curve.svg', title: 'Operating curve' }, { src: 'images/sim-controls/ctrl-mode-fixed-manual.svg', title: 'Fixed manual' }]} />
           </span>
           <div className="grid grid-cols-2 gap-1.5">
             {(
@@ -264,7 +307,10 @@ export function ControlDeck() {
                     : 'border-subtle bg-canvas text-text-secondary hover:text-text-primary'
                 }`}
               >
-                {opt.label}
+                <span className="inline-flex items-center gap-1.5">
+                  <AssetIcon src={`icons/simulator/icon-sim-${opt.id === 'fixed_manual' ? 'fixed' : 'curve'}-mode.svg`} />
+                  {opt.label}
+                </span>
               </button>
             ))}
           </div>
@@ -277,6 +323,10 @@ export function ControlDeck() {
           >
             Operating Condition
           </label>
+          <div className="flex items-center gap-2 text-cyan-accent">
+            <AssetIcon src={`icons/conditions/icon-cond-${input.operatingCondition.replace('_', '-')}.svg`} className="h-5 w-5" />
+            <GuideButton label="Operating condition" items={OPERATING_CONDITIONS.map((c) => ({ src: `images/sim-controls/ctrl-cond-${c.value.replace('_', '-')}.svg`, title: c.label }))} />
+          </div>
           <select
             id="sim-operating-condition"
             value={input.operatingCondition}
@@ -295,9 +345,10 @@ export function ControlDeck() {
       </div>
 
       {validationErrors.general ? (
-        <p role="alert" className="rounded border border-status-error/40 bg-status-error/10 p-2 text-xs text-status-error">
+        <div role="alert" className="rounded border border-status-error/40 bg-status-error/10 p-2 text-xs text-status-error">
           {validationErrors.general}
-        </p>
+          <AssetImage src="images/validation/val-nonfinite-guard.svg" alt="Which inputs are rejected" zoom className="mt-2" />
+        </div>
       ) : null}
     </Panel>
   );

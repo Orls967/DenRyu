@@ -5,6 +5,8 @@ interface UiState {
   webglSupported: boolean;
   webglContextLost: boolean;
   mobileNavOpen: boolean;
+  helpOpen: boolean;
+  setHelpOpen: (val: boolean) => void;
   setReducedMotion: (val: boolean) => void;
   toggleReducedMotion: () => void;
   setWebglSupported: (val: boolean) => void;
@@ -33,6 +35,8 @@ export const useUiStore = create<UiState>((set) => ({
   webglSupported: detectWebGL2Support(),
   webglContextLost: false,
   mobileNavOpen: false,
+  helpOpen: false,
+  setHelpOpen: (val) => set({ helpOpen: val }),
   setReducedMotion: (val) => set({ reducedMotion: val }),
   toggleReducedMotion: () => set((s) => ({ reducedMotion: !s.reducedMotion })),
   setWebglSupported: (val) => set({ webglSupported: val }),

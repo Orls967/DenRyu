@@ -1,4 +1,7 @@
 import type { ButtonHTMLAttributes, HTMLAttributes, ReactNode } from 'react';
+import { assetUrl } from '@/assets/registry';
+import { AssetIcon } from '@/components/assets/AssetIcon';
+import { uiSound } from '@/services/audio';
 
 export function Panel({
   className = '',
@@ -101,7 +104,7 @@ export function TabList<T extends string>({
   onChange,
   className = '',
 }: {
-  tabs: { id: T; label: string }[];
+  tabs: { id: T; label: string; icon?: string }[];
   activeTab: T;
   onChange: (id: T) => void;
   className?: string;
@@ -119,13 +122,17 @@ export function TabList<T extends string>({
             role="tab"
             type="button"
             aria-selected={active}
-            onClick={() => onChange(tab.id)}
-            className={`px-3 py-2 text-xs font-medium whitespace-nowrap border-b-2 transition-colors ${
+            onClick={() => {
+              uiSound('tab-switch-click');
+              onChange(tab.id);
+            }}
+            className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium whitespace-nowrap border-b-2 transition-colors ${
               active
                 ? 'border-cyan-accent text-cyan-accent'
                 : 'border-transparent text-text-secondary hover:text-text-primary'
             }`}
           >
+            {tab.icon ? <AssetIcon src={tab.icon} className="h-3.5 w-3.5" /> : null}
             {tab.label}
           </button>
         );
@@ -163,7 +170,7 @@ export function TooltipLabel({
 export function LoadingState({ message = 'Loading engineering module...' }: { message?: string }) {
   return (
     <div className="flex flex-col items-center justify-center gap-3 p-8 text-center">
-      <div className="h-7 w-7 animate-spin rounded-full border-2 border-subtle border-t-cyan-accent" />
+      <img src={assetUrl('images/ui/loader-francis-runner.svg')} alt="" className="h-12 w-12 animate-spin motion-reduce:animate-none" />
       <p className="text-xs font-mono uppercase tracking-wider text-text-secondary">{message}</p>
     </div>
   );
@@ -173,13 +180,17 @@ export function EmptyState({
   title,
   description,
   action,
+  art,
 }: {
   title: string;
   description: string;
   action?: ReactNode;
+  /** Illustration name from `images/ui`. */
+  art?: string;
 }) {
   return (
     <div className="flex flex-col items-center justify-center gap-2 rounded-md border border-dashed border-subtle bg-surface/50 p-6 text-center">
+      {art ? <img src={assetUrl(`images/ui/${art}.svg`)} alt="" className="mb-1 w-56 max-w-full" /> : null}
       <h3 className="text-sm font-semibold text-text-primary">{title}</h3>
       <p className="max-w-md text-xs text-text-secondary">{description}</p>
       {action ? <div className="mt-2">{action}</div> : null}

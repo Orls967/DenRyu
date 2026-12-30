@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 test.describe('DENRYU Core End-to-End Educational Journeys', () => {
-  test('navigates all 6 routes under /DenRyu/ subpath with zero console or page errors', async ({
+  test('navigates all 7 routes under /DenRyu/ subpath with zero console or page errors', async ({
     page,
   }) => {
     const errors: string[] = [];
@@ -73,6 +73,14 @@ test.describe('DENRYU Core End-to-End Educational Journeys', () => {
     await page.getByRole('button', { name: 'Turbomachinery' }).click();
     await page.getByLabel('Search technical library').fill('Francis');
     await expect(page.getByText(/Domain Glossary/)).toBeVisible();
+
+    // /resources: files published from docs/media
+    await page.getByRole('link', { name: 'Learning Lab' }).first().click();
+    await expect(page.getByRole('heading', { name: 'Learning Lab' })).toBeVisible();
+    const tool = page.locator('iframe');
+    await expect(tool).toBeVisible();
+    expect((await page.request.get(new URL((await tool.getAttribute('src'))!, page.url()).href)).ok()).toBe(true);
+    await expect(page.frameLocator('iframe').locator('h1')).toBeVisible();
 
     expect(errors).toEqual([]);
   });

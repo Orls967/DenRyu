@@ -70,8 +70,8 @@ export function SubFDischarge(props: Subsystem3DProps) {
               />
             </mesh>
             {/* Tailrace water surface */}
-            <mesh position={[0, 0.2, 0]}>
-              <boxGeometry args={[25, 3.2, 16.4]} />
+            <mesh position={[0, 0.25, 0]}>
+              <boxGeometry args={[25, 3.1, 16.4]} />
               <meshStandardMaterial
                 color="#2589D8"
                 roughness={0.18}
@@ -99,8 +99,8 @@ export function SubFDischarge(props: Subsystem3DProps) {
                 {...matOpacityProps(st, 1)}
               />
             </mesh>
-            <mesh position={[0, 0.1, 0]}>
-              <boxGeometry args={[28, 2.8, 17.5]} />
+            <mesh position={[0, 0.15, 0]}>
+              <boxGeometry args={[27.98, 2.7, 17.5]} />
               <meshStandardMaterial
                 color="#1F75BC"
                 roughness={0.2}

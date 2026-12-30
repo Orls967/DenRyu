@@ -1,32 +1,48 @@
-import { NavLink, Outlet } from 'react-router-dom';
-import {
-  Activity,
-  BookOpen,
-  Compass,
-  Cpu,
-  Gauge,
-  Layers,
-  Menu,
-  Sparkles,
-  X,
-} from 'lucide-react';
+import { NavLink, Outlet, useLocation } from 'react-router-dom';
+import { GraduationCap, Menu, X } from 'lucide-react';
+import { AudioDirector } from '@/app/AudioDirector';
+import { Footer } from '@/app/Footer';
+import { ProgressTracker } from '@/app/ProgressTracker';
+import { SettingsMenu } from '@/app/SettingsMenu';
+import { assetUrl } from '@/assets/registry';
+import { AssetIcon } from '@/components/assets/AssetIcon';
+import { Lightbox } from '@/components/assets/Lightbox';
+import { HelpDialog } from '@/components/HelpDialog';
+import { useT } from '@/services/i18n';
+import { useThemePack } from '@/services/theme';
+import { usePrefsStore } from '@/stores/prefsStore';
 import { useUiStore } from '@/stores/uiStore';
-import { Badge } from '@/components/ui/Primitives';
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Overview', icon: Compass, end: true },
-  { to: '/anatomy', label: 'Plant Anatomy', icon: Layers, end: false },
-  { to: '/journey', label: 'Energy Journey', icon: Activity, end: false },
-  { to: '/simulator', label: 'Simulator', icon: Gauge, end: false },
-  { to: '/insights', label: 'Insights', icon: Sparkles, end: false },
-  { to: '/library', label: 'Technical Library', icon: BookOpen, end: false },
+  { to: '/', key: 'overview', label: 'Overview', end: true },
+  { to: '/anatomy', key: 'anatomy', label: 'Plant Anatomy', end: false },
+  { to: '/journey', key: 'journey', label: 'Energy Journey', end: false },
+  { to: '/simulator', key: 'simulator', label: 'Simulator', end: false },
+  { to: '/insights', key: 'insights', label: 'Insights', end: false },
+  { to: '/library', key: 'library', label: 'Technical Library', end: false },
+  { to: '/resources', key: 'resources', label: 'Learning Lab', end: false },
 ];
+
+function NavIcon({ name }: { name: string }) {
+  return name === 'resources' ? (
+    <GraduationCap className="h-3.5 w-3.5" />
+  ) : (
+    <AssetIcon src={`icons/nav/icon-nav-${name}.svg`} className="h-3.5 w-3.5" />
+  );
+}
+
+/** Full-height workspaces have no room for a footer. */
+const WORKSPACE_ROUTES = ['/anatomy', '/journey'];
 
 export function AppShell() {
   const reducedMotion = useUiStore((s) => s.reducedMotion);
   const toggleReducedMotion = useUiStore((s) => s.toggleReducedMotion);
   const mobileNavOpen = useUiStore((s) => s.mobileNavOpen);
   const setMobileNavOpen = useUiStore((s) => s.setMobileNavOpen);
+  const language = usePrefsStore((s) => s.language);
+  const { pathname } = useLocation();
+  const t = useT();
+  useThemePack();
 
   return (
     <div className="flex min-h-screen flex-col overflow-x-hidden bg-canvas text-text-primary">
@@ -34,9 +50,7 @@ export function AppShell() {
         <div className="mx-auto flex h-14 max-w-[1800px] items-center justify-between gap-4 px-4">
           <div className="flex items-center gap-3">
             <NavLink to="/" className="flex items-center gap-2.5 group">
-              <div className="flex h-8 w-8 items-center justify-center rounded border border-cyan-accent/40 bg-cyan-accent/10 text-cyan-accent">
-                <Cpu className="h-4 w-4" />
-              </div>
+              <img src={assetUrl('images/brand/denryu-logo-mark.svg')} alt="" className="h-9 w-9" />
               <div className="leading-tight">
                 <div className="font-display text-sm font-bold tracking-wide text-text-primary group-hover:text-cyan-accent transition-colors">
                   DENRYU
@@ -48,22 +62,22 @@ export function AppShell() {
             </NavLink>
           </div>
 
-          <nav aria-label="Primary Navigation" className="hidden items-center gap-1 lg:flex">
-            {NAV_ITEMS.map(({ to, label, icon: Icon, end }) => (
+          <nav aria-label="Primary Navigation" className="hidden items-center gap-0.5 xl:flex">
+            {NAV_ITEMS.map(({ to, key, label, end }) => (
               <NavLink
                 key={to}
                 to={to}
                 end={end}
                 className={({ isActive }) =>
-                  `flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-medium transition-colors ${
+                  `flex items-center gap-1.5 rounded px-2.5 py-1.5 text-xs font-medium transition-colors ${
                     isActive
                       ? 'bg-cyan-accent/15 text-cyan-accent border border-cyan-accent/35'
                       : 'text-text-secondary hover:bg-elevated hover:text-text-primary border border-transparent'
                   }`
                 }
               >
-                <Icon className="h-3.5 w-3.5" />
-                <span>{label}</span>
+                <NavIcon name={key} />
+                <span className="whitespace-nowrap" lang={language}>{t('nav', key, label)}</span>
               </NavLink>
             ))}
           </nav>
@@ -74,7 +88,7 @@ export function AppShell() {
               onClick={toggleReducedMotion}
               aria-pressed={reducedMotion}
               data-testid="reduced-motion-toggle"
-              className={`hidden sm:inline-flex items-center gap-1.5 rounded border px-2.5 py-1 text-[11px] font-mono transition-colors ${
+              className={`hidden sm:inline-flex 2xl:inline-flex items-center gap-1.5 whitespace-nowrap rounded border px-2 py-1.5 text-[11px] font-mono transition-colors ${
                 reducedMotion
                   ? 'border-status-warning/50 bg-status-warning/15 text-status-warning'
                   : 'border-subtle bg-elevated text-text-secondary hover:text-text-primary'
@@ -84,15 +98,13 @@ export function AppShell() {
               <span>{reducedMotion ? 'Motion: Reduced' : 'Motion: Standard'}</span>
             </button>
 
-            <Badge variant="neutral" className="hidden xl:inline-flex">
-              Unit 01 · 50 Hz · Synthetic Model
-            </Badge>
+            <SettingsMenu />
 
             <button
               type="button"
               onClick={() => setMobileNavOpen(!mobileNavOpen)}
               aria-label="Toggle navigation menu"
-              className="inline-flex h-9 w-9 items-center justify-center rounded border border-subtle bg-elevated text-text-primary lg:hidden"
+              className="inline-flex h-9 w-9 items-center justify-center rounded border border-subtle bg-elevated text-text-primary xl:hidden"
             >
               {mobileNavOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
             </button>
@@ -100,9 +112,9 @@ export function AppShell() {
         </div>
 
         {mobileNavOpen ? (
-          <div className="border-t border-subtle bg-surface px-4 py-3 lg:hidden">
+          <div className="border-t border-subtle bg-surface px-4 py-3 xl:hidden">
             <nav aria-label="Mobile Navigation" className="grid grid-cols-2 gap-2 sm:grid-cols-3">
-              {NAV_ITEMS.map(({ to, label, icon: Icon, end }) => (
+              {NAV_ITEMS.map(({ to, key, label, end }) => (
                 <NavLink
                   key={to}
                   to={to}
@@ -116,8 +128,8 @@ export function AppShell() {
                     }`
                   }
                 >
-                  <Icon className="h-3.5 w-3.5" />
-                  <span>{label}</span>
+                  <NavIcon name={key} />
+                  <span className="whitespace-nowrap" lang={language}>{t('nav', key, label)}</span>
                 </NavLink>
               ))}
             </nav>
@@ -141,6 +153,11 @@ export function AppShell() {
       <main className="flex-1 flex flex-col">
         <Outlet />
       </main>
+      {WORKSPACE_ROUTES.includes(pathname) ? null : <Footer />}
+      <Lightbox />
+      <HelpDialog />
+      <AudioDirector />
+      <ProgressTracker />
     </div>
   );
 }

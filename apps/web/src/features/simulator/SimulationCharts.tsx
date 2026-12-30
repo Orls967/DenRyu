@@ -13,6 +13,8 @@ import {
   XAxis,
   YAxis,
 } from 'recharts';
+import { AssetIcon } from '@/components/assets/AssetIcon';
+import { GuideButton } from '@/components/assets/GuideButton';
 import type { EfficiencyCurvePoint, SimulationOutput } from '@/types/domain';
 import type { HistoryPoint } from '@/stores/simulatorStore';
 import { Panel } from '@/components/ui/Primitives';
@@ -26,6 +28,16 @@ const TOOLTIP_STYLE = {
   fontSize: '12px',
   color: '#F1F5F9',
 };
+
+function ChartTitle({ title, icon, guides }: { title: string; icon: string; guides: string[] }) {
+  return (
+    <span className="flex items-center gap-1.5">
+      <AssetIcon src={`icons/analytics/icon-chart-${icon}.svg`} className="h-4 w-4 text-cyan-accent" />
+      <h3 className="text-sm font-semibold text-text-primary">{title}</h3>
+      <GuideButton label={title} items={guides.map((src) => ({ src, title }))} />
+    </span>
+  );
+}
 
 export function SimulationCharts({
   output,
@@ -68,7 +80,7 @@ export function SimulationCharts({
       {/* 1. Power Conversion Cascade */}
       <Panel className="p-4">
         <div className="mb-3 flex items-center justify-between">
-          <h3 className="text-sm font-semibold text-text-primary">Power Conversion Cascade (MW)</h3>
+          <ChartTitle title="Power Conversion Cascade (MW)" icon="power-cascade" guides={['images/sim-charts-guide/chart-guide-01-power-cascade.svg', 'images/chart-guides/chart-guide-power-cascade.svg']} />
           <span className="font-mono text-[11px] text-text-muted">
             Losses: {formatPowerNumberMW(output.turbineLossW + output.generatorLossW).toFixed(2)} MW
           </span>
@@ -93,9 +105,7 @@ export function SimulationCharts({
       {/* 2. Francis Efficiency Operating Point */}
       <Panel className="p-4">
         <div className="mb-3 flex items-center justify-between">
-          <h3 className="text-sm font-semibold text-text-primary">
-            Francis Turbine Efficiency Curve (%)
-          </h3>
+          <ChartTitle title="Francis Turbine Efficiency Curve (%)" icon="efficiency-curve" guides={['images/sim-charts-guide/chart-guide-02-francis-eff-curve.svg', 'images/chart-guides/chart-guide-francis-efficiency-curve.svg']} />
           <span className="font-mono text-[11px] text-cyan-accent">
             BEP @ {output.bepFlowAtHeadM3s.toFixed(1)} m³/s
           </span>
@@ -138,9 +148,7 @@ export function SimulationCharts({
       {/* 3. Generation vs Requested Grid Load */}
       <Panel className="p-4">
         <div className="mb-3 flex items-center justify-between">
-          <h3 className="text-sm font-semibold text-text-primary">
-            Available Power vs. Requested Load
-          </h3>
+          <ChartTitle title="Available Power vs. Requested Load" icon="load-balance" guides={['images/sim-charts-guide/chart-guide-03-load-balance.svg', 'images/chart-guides/chart-guide-load-vs-generation.svg']} />
           <span
             className={`font-mono text-[11px] ${
               output.powerDeficitW > 0 ? 'text-status-error' : 'text-status-success'
@@ -171,9 +179,7 @@ export function SimulationCharts({
       {/* 4. Simulation Timeline */}
       <Panel className="p-4">
         <div className="mb-3 flex items-center justify-between">
-          <h3 className="text-sm font-semibold text-text-primary">
-            Power Dispatch Timeline (MW)
-          </h3>
+          <ChartTitle title="Power Dispatch Timeline (MW)" icon="dispatch-timeline" guides={['images/sim-charts-guide/chart-guide-04-dispatch-timeline.svg', 'images/chart-guides/chart-guide-dispatch-timeline.svg']} />
           <span className="font-mono text-[11px] text-text-muted">
             {history.length} samples · {output.timestampSimS.toFixed(1)} s
           </span>

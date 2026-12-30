@@ -1,3 +1,4 @@
+import { playSonification } from '@/services/audio';
 import { create } from 'zustand';
 import { JOURNEY_STAGES, STAGE_MAP } from '@/services/dataLoader';
 import type { EnergyJourneyStageId } from '@/types/domain';
@@ -58,6 +59,7 @@ export const useJourneyStore = create<JourneyState>((set, get) => ({
     if (currentStageIndex < JOURNEY_STAGES.length - 1) {
       get().goToIndex(currentStageIndex + 1);
     } else if (playbackStatus === 'playing') {
+      playSonification('journey-complete-fanfare');
       set({ playbackStatus: 'completed', stageStatus: 'completed' });
     }
   },

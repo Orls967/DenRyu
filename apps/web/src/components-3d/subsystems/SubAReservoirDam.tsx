@@ -216,7 +216,7 @@ export function SubAReservoirDam(props: Subsystem3DProps) {
   return (
     <group name="Subsystem_Reservoir_Dam">
       {/* Decorative valley backdrop (not selectable) */}
-      <mesh geometry={valleyGeo} receiveShadow raycast={noRaycast} userData={{ isDecorative: true }}>
+      <mesh geometry={valleyGeo} receiveShadow raycast={noRaycast} userData={{ isDecorative: true, surfaceOwner: 'Valley' }}>
         <meshStandardMaterial color="#26313B" roughness={0.97} metalness={0} flatShading />
       </mesh>
 

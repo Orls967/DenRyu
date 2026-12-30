@@ -6,6 +6,13 @@ const OUT_DIR = path.resolve(process.cwd(), '../../docs/screenshots');
 mkdirSync(OUT_DIR, { recursive: true });
 const file = (name: string) => path.join(OUT_DIR, `${name}.png`);
 
+// Skip the first-visit tour, which would cover the page.
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => {
+    if (window === window.top) localStorage.setItem('denryu-prefs-v1', JSON.stringify({ onboardingSeen: true }));
+  });
+});
+
 async function settle(page: Page, ms = 1500) {
   await page.waitForTimeout(ms);
 }
@@ -105,6 +112,12 @@ test('desktop gallery', async ({ page }) => {
   await settle(page, 6000);
   await page.getByRole('button', { name: /Pause/ }).first().click().catch(() => undefined);
   await shot(page, '04-simulator-running', true);
+  await page.getByRole('tab', { name: 'Control room' }).click();
+  await settle(page, 1200);
+  await page.getByRole('tab', { name: 'Control room' }).evaluate((el) => window.scrollBy(0, el.getBoundingClientRect().top - 90));
+  await settle(page, 800);
+  await page.screenshot({ path: file('04-simulator-control-room') });
+  await page.getByRole('tab', { name: 'Gauges' }).click();
   await page.getByRole('button', { name: /B: Reduced Flow/i }).click();
   await settle(page, 2500);
   await shot(page, '04-simulator-scenario-b-warning', true);
@@ -140,6 +153,11 @@ test('insights and library', async ({ page }) => {
   await page.getByLabel('Search technical library').fill('Francis');
   await settle(page, 1000);
   await shot(page, '06-library-search');
+
+  // 07 · Learning Lab
+  await nav(page, 'Learning Lab');
+  await settle(page, 2500);
+  await shot(page, '08-learning-lab');
 });
 
 test('mobile gallery', async ({ browser }) => {
@@ -151,6 +169,7 @@ test('mobile gallery', async ({ browser }) => {
     colorScheme: 'dark',
     baseURL: test.info().project.use.baseURL,
   });
+  await ctx.addInitScript(() => localStorage.setItem('denryu-prefs-v1', JSON.stringify({ onboardingSeen: true })));
   const page = await ctx.newPage();
   for (const [route, name] of [
     ['', 'overview'],

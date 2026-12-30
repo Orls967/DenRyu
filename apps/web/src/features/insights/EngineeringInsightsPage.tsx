@@ -3,8 +3,6 @@ import { Link } from 'react-router-dom';
 import {
   Activity,
   CheckCircle2,
-  CloudOff,
-  LineChart as LineChartIcon,
   SlidersHorizontal,
 } from 'lucide-react';
 import {
@@ -19,6 +17,14 @@ import {
   XAxis,
   YAxis,
 } from 'recharts';
+import { assetUrl } from '@/assets/registry';
+import { AssetIcon } from '@/components/assets/AssetIcon';
+import { StateArt } from '@/components/assets/Skeleton';
+import { AssetImage } from '@/components/assets/AssetImage';
+import { FigureTabs } from '@/components/assets/FigureTabs';
+import { LiveDiagram } from '@/components/assets/LiveDiagram';
+import { ReportExport } from '@/features/insights/ReportExport';
+import { useProgressStore } from '@/stores/progressStore';
 import { Badge, Button, LoadingState, Panel, SectionHeader } from '@/components/ui/Primitives';
 import {
   NOMINAL_BASELINE,
@@ -52,7 +58,31 @@ const TOOLTIP_STYLE = {
   color: '#F1F5F9',
 };
 
+const SWEEP_GUIDE: Record<string, [string, string]> = {
+  netHeadM: ['sweep-net-head-orifice-knee', 'Head sweep: where the gate starts to limit flow'],
+  requestedFlowRateM3s: ['sweep-flow-rate-bep-peak', 'Flow sweep: efficiency peaks at the best efficiency point'],
+  guideVaneOpeningPct: ['sweep-guide-vane-throttling', 'Guide vane sweep: throttling range'],
+};
+
+const CURVES = [
+  { label: 'Hill chart', src: 'images/charts/chart-francis-synthetic-hill-contour.svg', alt: 'Synthetic Francis hill chart' },
+  { label: 'Generator losses', src: 'images/charts/chart-generator-loss-composition.svg', alt: 'Generator loss composition' },
+  { label: 'Scenario radar', src: 'images/charts/chart-scenario-a-to-f-radar.svg', alt: 'Scenarios A to F on one radar chart' },
+  { label: 'Startup ramp', src: 'images/charts/chart-startup-speed-ramp-30s.svg', alt: 'Speed during the 30 second startup ramp' },
+  { label: 'Turbine choice', src: 'images/charts/chart-turbine-selection-head-flow.svg', alt: 'Turbine type by head and flow' },
+];
+
+const PROCESS = [
+  { label: 'Energy balance', src: 'images/diagrams/diagram-sankey-nominal-50mw.svg', alt: 'Sankey diagram at 50 MW hydraulic input' },
+  { label: 'Velocity triangles', src: 'images/diagrams/diagram-francis-velocity-triangles.svg', alt: 'Francis runner velocity triangles' },
+  { label: 'Draft tube', src: 'images/diagrams/diagram-draft-tube-pressure-recovery.svg', alt: 'Pressure recovery in the draft tube' },
+  { label: 'Wicket gates', src: 'images/diagrams/diagram-wicket-gate-kinematics.svg', alt: 'Wicket gate kinematics' },
+  { label: '24 poles', src: 'images/diagrams/diagram-salient-pole-24-emf.svg', alt: 'EMF of the 24-pole generator' },
+];
+
 export function EngineeringInsightsPage() {
+  const award = useProgressStore((s) => s.award);
+  useEffect(() => award('insights'), [award]);
   const simInput = useSimulatorStore((s) => s.input);
   const simOutput = useSimulatorStore((s) => s.output);
   const workerStatus = useSimulatorStore((s) => s.workerStatus);
@@ -172,6 +202,7 @@ export function EngineeringInsightsPage() {
       ) : (
         <>
           {/* Rule-based Diagnostics + Loss Chart */}
+          <ReportExport input={simInput} output={currentOutput} diagnostics={diagnostics} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
             <div className="lg:col-span-7 min-w-0 space-y-3">
               <h2 className="flex items-center gap-2 text-sm font-mono uppercase tracking-wider text-text-secondary">
@@ -190,7 +221,8 @@ export function EngineeringInsightsPage() {
                 return (
                   <Panel key={item.id} className={`p-4 space-y-2 ${borderClass}`}>
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <h3 className="font-display text-base font-semibold text-text-primary">
+                      <h3 className="flex items-center gap-2 font-display text-base font-semibold text-text-primary">
+                        <AssetIcon src={`icons/analytics/icon-cat-${item.category}.svg`} className="h-4 w-4 text-cyan-accent" />
                         {item.title}
                       </h3>
                       <Badge
@@ -207,8 +239,13 @@ export function EngineeringInsightsPage() {
                         {item.category}
                       </Badge>
                     </div>
-                    <p className="text-xs leading-relaxed text-text-secondary">{item.summary}</p>
-                    <p className="text-xs text-text-primary">{item.recommendation}</p>
+                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-[1fr_200px]">
+                      <div className="space-y-2">
+                        <p className="text-xs leading-relaxed text-text-secondary">{item.summary}</p>
+                        <p className="text-xs text-text-primary">{item.recommendation}</p>
+                      </div>
+                      <AssetImage src={`images/insights/${item.id}.svg`} alt={`Reference card: ${item.title}`} zoom className="self-start" />
+                    </div>
                     <div className="flex flex-wrap gap-1.5 pt-1">
                       {item.components.map((cid) => (
                         <Link
@@ -310,6 +347,20 @@ export function EngineeringInsightsPage() {
             </div>
           </div>
 
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+            <Panel className="min-w-0 space-y-3 p-4">
+              <h2 className="text-sm font-semibold text-text-primary">Reference curves</h2>
+              <FigureTabs figures={CURVES} />
+            </Panel>
+            <Panel className="min-w-0 space-y-3 p-4">
+              <h2 className="text-sm font-semibold text-text-primary">Process diagrams</h2>
+              <FigureTabs figures={PROCESS} />
+            </Panel>
+          </div>
+          <Panel className="mx-auto max-w-3xl p-4">
+            <LiveDiagram name="live-hill-chart-bep-tracker" title="How the operating point moves on the hill chart" />
+          </Panel>
+
           {/* Scenario A-E Comparison Matrix */}
           <Panel className="p-4 sm:p-5 space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -392,7 +443,7 @@ export function EngineeringInsightsPage() {
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
                 <h2 className="flex items-center gap-2 font-display text-base font-semibold text-text-primary">
-                  <LineChartIcon className="h-4 w-4 text-cyan-accent" />
+                  <AssetIcon src="icons/simulator/icon-sim-api-parity.svg" className="h-4 w-4 text-cyan-accent" />
                   Optional FastAPI Sensitivity Sweep & Cross-Language Parity Check
                 </h2>
                 <p className="text-xs text-text-secondary">
@@ -425,9 +476,14 @@ export function EngineeringInsightsPage() {
               </div>
             </div>
 
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <AssetImage src={`images/insights/${SWEEP_GUIDE[sweepParam][0]}.svg`} alt={SWEEP_GUIDE[sweepParam][1]} zoom />
+              <AssetImage src="images/insights/sweep-load-dispatch-clamp.svg" alt="Load sweep: delivered power stops at the available power" zoom />
+            </div>
+
             {backendNote ? (
-              <div className="flex items-center gap-2 rounded border border-subtle bg-elevated/40 px-3 py-2 text-xs text-text-secondary">
-                <CloudOff className="h-4 w-4 shrink-0 text-text-muted" />
+              <div className="flex flex-wrap items-center gap-3 rounded border border-subtle bg-elevated/40 px-3 py-2 text-xs text-text-secondary">
+                <StateArt name="state-backend-offline" className="w-48 max-w-full" />
                 <span>{backendNote}</span>
               </div>
             ) : null}
@@ -438,6 +494,7 @@ export function EngineeringInsightsPage() {
                   <span className="font-mono text-cyan-accent">
                     Local Derivative: {(sweepResult.sensitivityAtBasePoint.localDerivativeElecPowerPerUnit / 1e6).toFixed(3)} MW / unit ({sweepResult.sensitivityAtBasePoint.unit})
                   </span>
+                  {parityResult?.passed ? <img src={assetUrl('images/insights/badge-rust-python-parity-verified.svg')} alt="" className="h-8 w-auto" /> : null}
                   {parityResult ? (
                     <Badge variant={parityResult.passed ? 'success' : 'error'}>
                       <CheckCircle2 className="h-3 w-3" />

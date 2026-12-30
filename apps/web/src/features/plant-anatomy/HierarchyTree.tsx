@@ -1,4 +1,7 @@
-import { ChevronDown, ChevronRight, Eye, EyeOff, Focus, Search, X } from 'lucide-react';
+import { ChevronDown, ChevronRight, Search, X } from 'lucide-react';
+import { assetUrl, componentAssets, SUBSYSTEM_ASSETS } from '@/assets/registry';
+import { AssetIcon } from '@/components/assets/AssetIcon';
+import { uiSound } from '@/services/audio';
 import { COMPONENTS, SUBSYSTEMS } from '@/services/dataLoader';
 import { useAnatomyStore } from '@/stores/anatomyStore';
 import type { ComponentId, SubsystemId } from '@/types/domain';
@@ -9,6 +12,7 @@ export function HierarchyTree() {
   const hoveredComponentId = useAnatomyStore((s) => s.hoveredComponentId);
   const expandedSubsystems = useAnatomyStore((s) => s.expandedSubsystems);
   const hiddenComponentIds = useAnatomyStore((s) => s.hiddenComponentIds);
+  const showAllComponents = useAnatomyStore((s) => s.showAllComponents);
   const isolatedComponentId = useAnatomyStore((s) => s.isolatedComponentId);
   const searchQuery = useAnatomyStore((s) => s.searchQuery);
 
@@ -39,7 +43,15 @@ export function HierarchyTree() {
           <span className="text-xs font-mono uppercase tracking-wider text-text-secondary">
             Plant Hierarchy (36)
           </span>
-          {isolatedComponentId ? <Badge variant="cyan">Isolated</Badge> : null}
+          <span className="flex items-center gap-1.5">
+            {Object.values(hiddenComponentIds).some(Boolean) ? (
+              <button type="button" onClick={showAllComponents} className="flex items-center gap-1 rounded px-1 text-[11px] text-cyan-accent hover:underline">
+                <AssetIcon src="icons/toolbar/icon-tool-show-all.svg" className="h-3.5 w-3.5" />
+                Show all
+              </button>
+            ) : null}
+            {isolatedComponentId ? <Badge variant="cyan">Isolated</Badge> : null}
+          </span>
         </div>
         <div className="relative">
           <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-text-muted" />
@@ -48,7 +60,11 @@ export function HierarchyTree() {
             aria-label="Search plant components"
             placeholder="Search 36 components..."
             value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
+            onChange={(e) => {
+              setSearchQuery(e.target.value);
+              const q = e.target.value.trim().toLowerCase();
+              if (q.length > 2) uiSound(COMPONENTS.some((c) => c.officialName.toLowerCase().includes(q)) ? 'search-found-blip' : 'search-empty-thud');
+            }}
             className="w-full rounded border border-subtle bg-canvas py-1.5 pl-8 pr-7 text-xs text-text-primary placeholder:text-text-muted focus:border-cyan-accent focus:outline-none"
           />
           {searchQuery ? (
@@ -65,6 +81,12 @@ export function HierarchyTree() {
       </div>
 
       <div className="flex-1 overflow-y-auto p-2 space-y-1.5">
+        {query && !COMPONENTS.some((c) => matchesQuery(c.id)) ? (
+          <div className="p-3 text-center text-xs text-text-secondary">
+            <img src={assetUrl('images/ui/state-unknown-component-404.svg')} alt="" className="mx-auto mb-2 w-full" />
+            No component matches “{searchQuery}”.
+          </div>
+        ) : null}
         {SUBSYSTEMS.map((sub) => {
           const subComponents = COMPONENTS.filter((c) => c.subsystemId === sub.id);
           const visibleMatches = subComponents.filter((c) => matchesQuery(c.id));
@@ -86,6 +108,7 @@ export function HierarchyTree() {
                   ) : (
                     <ChevronRight className="h-3.5 w-3.5 shrink-0 text-text-muted" />
                   )}
+                  <AssetIcon src={SUBSYSTEM_ASSETS[sub.id as SubsystemId].icon} className="h-4 w-4 text-cyan-accent" />
                   <span className="font-mono text-[10px] text-cyan-accent">{sub.code}</span>
                   <span className="truncate">{sub.name}</span>
                   <span className="ml-auto font-mono text-[10px] text-text-muted">
@@ -99,10 +122,13 @@ export function HierarchyTree() {
                   onClick={() => toggleSubsystemVisibility(sub.id as SubsystemId)}
                   className="ml-1.5 rounded p-1 text-text-muted hover:bg-elevated hover:text-text-primary"
                 >
-                  {allHidden ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}
+                  <AssetIcon src={`icons/toolbar/icon-tool-${allHidden ? 'hidden' : 'visible'}-eye.svg`} />
                 </button>
               </div>
 
+              {isExpanded ? (
+                <img src={assetUrl(SUBSYSTEM_ASSETS[sub.id as SubsystemId].ribbon)} alt="" loading="lazy" className="w-full opacity-90" />
+              ) : null}
               {isExpanded ? (
                 <div className="border-t border-subtle/50 px-1.5 py-1 space-y-0.5">
                   {visibleMatches.map((comp) => {
@@ -128,6 +154,7 @@ export function HierarchyTree() {
                           onClick={() => selectComponent(comp.id, { focusCamera: true })}
                           className="flex flex-1 items-center gap-1.5 text-left truncate"
                         >
+                          <img src={assetUrl(componentAssets(comp.id).thumb)} alt="" loading="lazy" className="h-6 w-6 shrink-0 rounded-sm border border-subtle/70 object-cover" />
                           <span
                             className={`truncate ${isHidden ? 'line-through opacity-50' : ''}`}
                           >
@@ -147,7 +174,7 @@ export function HierarchyTree() {
                             onClick={() => selectComponent(comp.id, { focusCamera: true })}
                             className="rounded p-1 opacity-60 hover:opacity-100 hover:bg-surface"
                           >
-                            <Focus className="h-3 w-3" />
+                            <AssetIcon src="icons/toolbar/icon-tool-focus-target.svg" className="h-3 w-3" />
                           </button>
                           <button
                             type="button"
@@ -156,11 +183,7 @@ export function HierarchyTree() {
                             onClick={() => toggleComponentVisibility(comp.id)}
                             className="rounded p-1 opacity-70 hover:opacity-100 hover:bg-surface"
                           >
-                            {isHidden ? (
-                              <EyeOff className="h-3 w-3 text-text-muted" />
-                            ) : (
-                              <Eye className="h-3 w-3" />
-                            )}
+                            <AssetIcon src={`icons/toolbar/icon-tool-${isHidden ? 'hidden' : 'visible'}-eye.svg`} className="h-3 w-3" />
                           </button>
                         </div>
                       </div>

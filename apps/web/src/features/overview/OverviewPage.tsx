@@ -8,19 +8,28 @@ import {
 } from '@/services/dataLoader';
 import { formatFlowM3s, formatHeadM, formatPowerMW, formatRpm } from '@/services/formatters';
 import { PlantScene } from '@/components-3d/PlantScene';
+import { SUBSYSTEM_ASSETS } from '@/assets/registry';
+import { VariableSymbol } from '@/components/assets/VariableSymbol';
+import { AssetImage } from '@/components/assets/AssetImage';
+import { LiveDiagram } from '@/components/assets/LiveDiagram';
+import { LearningPaths } from '@/features/overview/LearningPaths';
+import { OnboardingTour } from '@/features/overview/OnboardingTour';
+import { ProgressPanel } from '@/features/overview/ProgressPanel';
+import { useProgressStore } from '@/stores/progressStore';
+import { usePrefsStore } from '@/stores/prefsStore';
 import { WebGLBoundary } from '@/components/WebGLBoundary';
 import { Badge, Button, LoadingState, Panel } from '@/components/ui/Primitives';
 import { useAnatomyStore } from '@/stores/anatomyStore';
 import type { ComponentId } from '@/types/domain';
 
 const CONVERSION_CHAIN = [
-  { step: '01', label: 'Water Source', detail: 'Reservoir headwater elevation', compId: 'comp-reservoir' as ComponentId },
-  { step: '02', label: 'Water Intake', detail: 'Trash rack & bellmouth', compId: 'comp-water-intake' as ComponentId },
-  { step: '03', label: 'Conveyance', detail: 'Tunnel, surge tank & penstock', compId: 'comp-penstock' as ComponentId },
-  { step: '04', label: 'Francis Turbine', detail: 'Spiral casing, vanes & runner', compId: 'comp-runner' as ComponentId },
-  { step: '05', label: 'Generator', detail: '24-pole synchronous AC', compId: 'comp-rotor' as ComponentId },
-  { step: '06', label: 'Electrical Output', detail: 'Step-up transformer & grid', compId: 'comp-step-up-transformer' as ComponentId },
-  { step: '07', label: 'Water Discharge', detail: 'Draft tube & tailrace return', compId: 'comp-tailrace' as ComponentId },
+  { step: '01', image: 'images/overview/chain-01-water-source.svg', label: 'Water Source', detail: 'Reservoir headwater elevation', compId: 'comp-reservoir' as ComponentId },
+  { step: '02', image: 'images/overview/chain-02-water-intake.svg', label: 'Water Intake', detail: 'Trash rack & bellmouth', compId: 'comp-water-intake' as ComponentId },
+  { step: '03', image: 'images/overview/chain-03-conveyance.svg', label: 'Conveyance', detail: 'Tunnel, surge tank & penstock', compId: 'comp-penstock' as ComponentId },
+  { step: '04', image: 'images/overview/chain-04-francis-turbine.svg', label: 'Francis Turbine', detail: 'Spiral casing, vanes & runner', compId: 'comp-runner' as ComponentId },
+  { step: '05', image: 'images/overview/chain-05-generator.svg', label: 'Generator', detail: '24-pole synchronous AC', compId: 'comp-rotor' as ComponentId },
+  { step: '06', image: 'images/overview/chain-06-electrical-output.svg', label: 'Electrical Output', detail: 'Step-up transformer & grid', compId: 'comp-step-up-transformer' as ComponentId },
+  { step: '07', image: 'images/overview/chain-07-water-discharge.svg', label: 'Water Discharge', detail: 'Draft tube & tailrace return', compId: 'comp-tailrace' as ComponentId },
 ];
 
 export function OverviewPage() {
@@ -28,6 +37,10 @@ export function OverviewPage() {
   const selectComponent = useAnatomyStore((s) => s.selectComponent);
   const setCameraPreset = useAnatomyStore((s) => s.setCameraPreset);
   const [hoveredId, setHoveredId] = useState<ComponentId | null>(null);
+
+  const award = useProgressStore((s) => s.award);
+  const [tourOpen, setTourOpen] = useState(false);
+  const onboardingSeen = usePrefsStore((s) => s.onboardingSeen);
 
   const hoveredMeta = hoveredId ? COMPONENT_MAP[hoveredId] : null;
 
@@ -49,6 +62,7 @@ export function OverviewPage() {
               hoveredId={hoveredId}
               onHoverComponent={setHoveredId}
               onSelectComponent={handle3DSelect}
+              onUserOrbitStart={() => award('orbit')}
             />
           </Suspense>
         </WebGLBoundary>
@@ -90,6 +104,9 @@ export function OverviewPage() {
           <div className="pointer-events-auto hidden sm:inline-flex w-fit items-center gap-2 rounded border border-subtle bg-surface/85 px-3 py-1.5 text-[11px] font-mono text-text-secondary">
             <Compass className="h-3.5 w-3.5 text-cyan-accent" />
             <span>Drag to orbit · Scroll to zoom · Click any 3D structure to inspect</span>
+            <button type="button" onClick={() => setTourOpen(true)} className="ml-1 text-cyan-accent underline-offset-2 hover:underline">
+              {onboardingSeen ? 'Quick start' : 'New here? Quick start'}
+            </button>
           </div>
         </div>
 
@@ -122,31 +139,31 @@ export function OverviewPage() {
 
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             <div className="rounded border border-subtle bg-elevated/50 p-3">
-              <div className="text-[11px] font-mono uppercase text-text-muted">Rated Net Head</div>
+              <div className="flex items-center gap-1.5 text-[11px] font-mono uppercase text-text-muted"><VariableSymbol name="net-head-h" />Rated Net Head</div>
               <div className="mt-1 font-mono text-lg font-semibold tabular-nums text-water-accent">
                 {formatHeadM(PLANT_CONFIG.nominalSpecs.ratedNetHeadM)}
               </div>
             </div>
             <div className="rounded border border-subtle bg-elevated/50 p-3">
-              <div className="text-[11px] font-mono uppercase text-text-muted">Nominal Flow</div>
+              <div className="flex items-center gap-1.5 text-[11px] font-mono uppercase text-text-muted"><VariableSymbol name="flow-rate-q" />Nominal Flow</div>
               <div className="mt-1 font-mono text-lg font-semibold tabular-nums text-water-accent">
                 {formatFlowM3s(PLANT_CONFIG.nominalSpecs.ratedFlowRateM3s)}
               </div>
             </div>
             <div className="rounded border border-subtle bg-elevated/50 p-3">
-              <div className="text-[11px] font-mono uppercase text-text-muted">Scenario A Output</div>
+              <div className="flex items-center gap-1.5 text-[11px] font-mono uppercase text-text-muted"><VariableSymbol name="elec-power-pe" />Scenario A Output</div>
               <div className="mt-1 font-mono text-lg font-semibold tabular-nums text-energy-accent">
                 {formatPowerMW(PLANT_CONFIG.nominalSpecs.nominalElectricalOutputW)}
               </div>
             </div>
             <div className="rounded border border-subtle bg-elevated/50 p-3">
-              <div className="text-[11px] font-mono uppercase text-text-muted">Sync Speed</div>
+              <div className="flex items-center gap-1.5 text-[11px] font-mono uppercase text-text-muted"><VariableSymbol name="sync-speed-ns" />Sync Speed</div>
               <div className="mt-1 font-mono text-lg font-semibold tabular-nums text-cyan-accent">
                 {formatRpm(PLANT_CONFIG.nominalSpecs.synchronousSpeedRpm)}
               </div>
             </div>
             <div className="rounded border border-subtle bg-elevated/50 p-3">
-              <div className="text-[11px] font-mono uppercase text-text-muted">Grid Frequency</div>
+              <div className="flex items-center gap-1.5 text-[11px] font-mono uppercase text-text-muted"><VariableSymbol name="grid-frequency-hz" />Grid Frequency</div>
               <div className="mt-1 font-mono text-lg font-semibold tabular-nums text-text-primary">
                 {PLANT_CONFIG.nominalSpecs.gridFrequencyHz} Hz
               </div>
@@ -186,17 +203,21 @@ export function OverviewPage() {
                 key={item.step}
                 type="button"
                 onClick={() => handle3DSelect(item.compId)}
-                className="flex flex-col justify-between rounded-md border border-subtle bg-surface p-3 text-left transition-colors hover:border-cyan-accent/60 hover:bg-elevated/70"
+                className="flex flex-col rounded-md border border-subtle bg-surface p-3 text-left transition-colors hover:border-cyan-accent/60 hover:bg-elevated/70"
               >
-                <span className="font-mono text-[10px] uppercase tracking-wider text-cyan-accent">
-                  Stage {item.step}
-                </span>
+                <AssetImage src={item.image} alt="" imgClassName="mb-2 w-full h-auto rounded-sm" />
                 <span className="mt-1 text-sm font-semibold text-text-primary">{item.label}</span>
                 <span className="mt-0.5 text-[11px] text-text-secondary">{item.detail}</span>
               </button>
             ))}
           </div>
         </div>
+
+        <div className="mx-auto max-w-3xl">
+          <LiveDiagram name="live-9stage-energy-flow-animated" title="Energy flow through the nine stages" />
+        </div>
+
+        <LearningPaths />
 
         {/* 6 Subsystem Portal Cards */}
         <div className="space-y-3">
@@ -216,6 +237,7 @@ export function OverviewPage() {
                 className="flex flex-col justify-between p-4 transition-colors hover:border-cyan-accent/50"
               >
                 <div>
+                  <AssetImage src={SUBSYSTEM_ASSETS[sub.id].cover} alt="" className="mb-3 overflow-hidden rounded border border-subtle" imgClassName="aspect-[16/9] w-full object-cover" />
                   <div className="flex items-center justify-between gap-2">
                     <Badge variant="cyan">Subsystem {sub.code}</Badge>
                     <span className="font-mono text-xs text-text-muted">
@@ -248,7 +270,10 @@ export function OverviewPage() {
             ))}
           </div>
         </div>
+
+        <ProgressPanel />
       </section>
+      {tourOpen ? <OnboardingTour onClose={() => setTourOpen(false)} /> : null}
     </div>
   );
 }

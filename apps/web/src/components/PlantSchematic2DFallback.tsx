@@ -1,4 +1,11 @@
-import type { ComponentId } from '@/types/domain';
+import { useState } from 'react';
+import { assetUrl, componentAssets, SUBSYSTEM_ASSETS } from '@/assets/registry';
+import { AssetIcon } from '@/components/assets/AssetIcon';
+import { AssetImage } from '@/components/assets/AssetImage';
+import { StateArt } from '@/components/assets/Skeleton';
+import { useUiStore } from '@/stores/uiStore';
+import { SUBSYSTEMS } from '@/services/dataLoader';
+import type { ComponentId, SubsystemId } from '@/types/domain';
 import { COMPONENT_MAP } from '@/services/dataLoader';
 import { Badge } from '@/components/ui/Primitives';
 
@@ -98,6 +105,16 @@ function clampRange(v: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, v));
 }
 
+const DRAWINGS: { id: string; label: string; src: string }[] = [
+  { id: 'section', label: 'Detailed cross-section', src: 'images/schematics/plant-cross-section-2d-master.svg' },
+  { id: 'contrast', label: 'High-contrast cross-section', src: 'images/schematics/plant-cross-section-2d-high-contrast.svg' },
+  { id: 'print', label: 'Cross-section for print', src: 'images/schematics/plant-cross-section-2d-light-print.svg' },
+  { id: 'hgl', label: 'Hydraulic grade line', src: 'images/schematics/hydraulic-grade-line-profile.svg' },
+  { id: 'sld', label: 'Electrical single-line diagram', src: 'images/schematics/electrical-single-line-diagram.svg' },
+  { id: 'graph', label: 'Component relationships', src: 'images/schematics/component-relationship-graph-36.svg' },
+  ...SUBSYSTEMS.map((sub) => ({ id: sub.id, label: `${sub.code}: ${sub.name}`, src: SUBSYSTEM_ASSETS[sub.id as SubsystemId].schematic })),
+];
+
 export function PlantSchematic2DFallback({
   selectedComponentId,
   highlightedComponentIds = [],
@@ -109,6 +126,11 @@ export function PlantSchematic2DFallback({
   onSelectComponent?: (id: ComponentId) => void;
   reason?: string;
 }) {
+  const contextLost = useUiStore((state) => state.webglContextLost);
+  const [drawingId, setDrawingId] = useState('interactive');
+  const [hoverId, setHoverId] = useState<ComponentId | null>(null);
+  const drawing = DRAWINGS.find((d) => d.id === drawingId);
+  const detailId = hoverId ?? selectedComponentId ?? null;
   return (
     <div
       data-testid="webgl-2d-fallback"
@@ -116,10 +138,39 @@ export function PlantSchematic2DFallback({
     >
       <div className="flex flex-wrap items-center justify-between gap-2 pb-2">
         <Badge variant="warning">2D Schematic Mode (WebGL2 Fallback)</Badge>
-        <span className="text-xs text-text-secondary">{reason}</span>
+        <label className="flex items-center gap-2 text-xs text-text-secondary">
+          Drawing
+          <select value={drawingId} onChange={(e) => setDrawingId(e.target.value)} className="rounded border border-subtle bg-canvas px-2 py-1 text-xs text-text-primary">
+            <option value="interactive">Interactive schematic</option>
+            {DRAWINGS.map((d) => (
+              <option key={d.id} value={d.id}>{d.label}</option>
+            ))}
+          </select>
+        </label>
+        <span className="flex w-full items-center gap-3 text-xs text-text-secondary">
+          {contextLost ? <StateArt name="state-webgl-context-lost" className="hidden w-40 sm:block" /> : null}
+          {reason}
+        </span>
       </div>
+      {drawing ? (
+        <div className="flex-1 overflow-auto rounded border border-subtle bg-[#0E151E] p-2">
+          <AssetImage src={drawing.src} alt={drawing.label} zoom />
+        </div>
+      ) : (
 
-      <div className="relative flex-1 overflow-auto rounded border border-subtle bg-[#0E151E] p-2">
+      <div
+        className="relative flex-1 overflow-auto rounded border border-subtle bg-[#0E151E] p-2"
+        style={{ backgroundImage: `url(${assetUrl('images/ui/pattern-blueprint-grid.svg')})` }}
+      >
+        {detailId ? (
+          <div className="pointer-events-none absolute bottom-3 right-3 z-10 hidden w-56 overflow-hidden rounded border border-subtle bg-surface shadow-xl md:block">
+            <img src={assetUrl(componentAssets(detailId).popover)} alt="" className="w-full" />
+            <div className="flex items-center gap-1.5 px-2 py-1 text-[11px] text-text-primary">
+              <AssetIcon src={componentAssets(detailId).icon} className="h-3.5 w-3.5 text-cyan-accent" />
+              {COMPONENT_MAP[detailId]?.officialName}
+            </div>
+          </div>
+        ) : null}
         <svg
           viewBox="0 0 1000 410"
           className="h-full w-full min-w-[680px]"
@@ -162,6 +213,10 @@ export function PlantSchematic2DFallback({
                 role="button"
                 tabIndex={0}
                 aria-label={`Select ${comp?.officialName ?? spot.label}`}
+                onMouseEnter={() => setHoverId(spot.id)}
+                onMouseLeave={() => setHoverId(null)}
+                onFocus={() => setHoverId(spot.id)}
+                onBlur={() => setHoverId(null)}
                 onClick={() => onSelectComponent?.(spot.id)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
@@ -240,6 +295,7 @@ export function PlantSchematic2DFallback({
           })}
         </svg>
       </div>
+      )}
     </div>
   );
 }

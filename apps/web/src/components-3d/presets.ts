@@ -80,12 +80,44 @@ export const CAMERA_PRESETS: Record<string, CameraPreset> = {
   },
 };
 
-export const ANATOMY_CAMERA_MENU: CameraPreset[] = [
-  CAMERA_PRESETS['cam-preset-full-plant'],
-  CAMERA_PRESETS['cam-preset-dam-overview'],
-  CAMERA_PRESETS['cam-preset-conveyance-profile'],
-  CAMERA_PRESETS['cam-preset-turbine-cutaway'],
-  CAMERA_PRESETS['cam-preset-generator-hall'],
-  CAMERA_PRESETS['cam-preset-switchyard-grid'],
-  CAMERA_PRESETS['cam-preset-tailrace-exit'],
-];
+export const ANATOMY_CAMERA_MENU: CameraPreset[] = Object.values(CAMERA_PRESETS);
+
+/** Closest preset for each component, used by "focus camera". */
+export const COMPONENT_CAMERA: Record<string, string> = {
+  'comp-reservoir': 'cam-preset-dam-overview',
+  'comp-dam': 'cam-preset-full-plant',
+  'comp-water-intake': 'cam-preset-intake-submerged',
+  'comp-trash-rack': 'cam-preset-intake-submerged',
+  'comp-intake-gate': 'cam-preset-intake-submerged',
+  'comp-spillway': 'cam-preset-full-plant',
+  'comp-headrace': 'cam-preset-conveyance-profile',
+  'comp-pressure-tunnel': 'cam-preset-conveyance-profile',
+  'comp-surge-tank': 'cam-preset-full-plant',
+  'comp-penstock': 'cam-preset-conveyance-profile',
+  'comp-main-inlet-valve': 'cam-preset-turbine-cutaway',
+  'comp-spiral-casing': 'cam-preset-turbine-cutaway',
+  'comp-stay-vanes': 'cam-preset-turbine-cutaway',
+  'comp-guide-vanes': 'cam-preset-turbine-cutaway',
+  'comp-runner': 'cam-preset-turbine-cutaway',
+  'comp-runner-blades': 'cam-preset-turbine-cutaway',
+  'comp-main-shaft': 'cam-preset-shaft-coupling',
+  'comp-bearings': 'cam-preset-shaft-coupling',
+  'comp-draft-tube': 'cam-preset-turbine-cutaway',
+  'comp-generator-housing': 'cam-preset-generator-hall',
+  'comp-stator': 'cam-preset-generator-hall',
+  'comp-stator-winding': 'cam-preset-generator-hall',
+  'comp-rotor': 'cam-preset-generator-hall',
+  'comp-field-winding': 'cam-preset-generator-hall',
+  'comp-cooling-system': 'cam-preset-generator-hall',
+  'comp-excitation-system': 'cam-preset-generator-hall',
+  'comp-generator-terminal': 'cam-preset-generator-hall',
+  'comp-busbar': 'cam-preset-transformer-bay',
+  'comp-circuit-breaker': 'cam-preset-transformer-bay',
+  'comp-step-up-transformer': 'cam-preset-transformer-bay',
+  'comp-switchyard': 'cam-preset-switchyard-grid',
+  'comp-transmission-line': 'cam-preset-switchyard-grid',
+  'comp-electrical-grid': 'cam-preset-switchyard-grid',
+  'comp-draft-tube-outlet': 'cam-preset-tailrace-exit',
+  'comp-tailrace': 'cam-preset-tailrace-exit',
+  'comp-downstream-channel': 'cam-preset-tailrace-exit',
+};

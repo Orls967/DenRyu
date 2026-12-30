@@ -1,3 +1,15 @@
+/* Self-hosted fonts: the core app makes no third-party requests. */
+@font-face { font-family: 'Inter'; src: url('/fonts/inter-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('/fonts/inter-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('/fonts/inter-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('/fonts/inter-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('/fonts/jetbrains-mono-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('/fonts/jetbrains-mono-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('/fonts/jetbrains-mono-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Space Grotesk'; src: url('/fonts/space-grotesk-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Space Grotesk'; src: url('/fonts/space-grotesk-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Space Grotesk'; src: url('/fonts/space-grotesk-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -54,3 +66,12 @@ body,
 ::-webkit-scrollbar-thumb:hover {
   background: var(--denryu-text-muted);
 }
+
+/* Pointer shapes over the 3D viewport */
+.scene-cursor canvas { cursor: url('/icons/cursors/cursor-orbit-3d.svg') 16 16, grab; }
+.scene-cursor canvas:active { cursor: url('/icons/cursors/cursor-orbit-grabbing.svg') 16 16, grabbing; }
+.scene-cursor.is-slicing canvas { cursor: url('/icons/cursors/cursor-section-slice.svg') 16 16, crosshair; }
+.scene-cursor.is-isolated canvas { cursor: url('/icons/cursors/cursor-inspect-reticle.svg') 16 16, crosshair; }
+.scene-cursor.is-panning canvas { cursor: url('/icons/cursors/cursor-pan-crosshair.svg') 16 16, move; }
+.scene-cursor.is-zooming canvas { cursor: url('/icons/cursors/cursor-zoom-lens.svg') 16 16, zoom-in; }
+button:disabled, input:disabled { cursor: url('/icons/cursors/cursor-not-allowed-locked.svg') 16 16, not-allowed; }
